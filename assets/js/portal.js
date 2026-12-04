@@ -374,18 +374,25 @@ function courseOverviewHTML(c) {
     <div class="course-overview-art">${c.coverImage?`<img src="${esc(asset(c.coverImage))}" alt="${esc(c.title)}">`:''}</div>
   </div>
   ${learningPath(c)}
+  ${c.id === 'ai-tech' ? `<a class="content-card showcase-link" href="${routeHref('san-pham-ai.html')}"><span class="eyebrow">${locale === 'en' ? 'AI SHOWCASE' : 'SẢN PHẨM AI MINH HỌA'}</span><strong>${locale === 'en' ? 'See sample work made with AI (opening soon)' : 'Xem các sản phẩm minh họa được làm cùng AI (sắp mở)'}</strong>${icon('lock')}</a>` : ''}
   <div class="section-heading simple course-content-heading"><div><h2>${esc(C('labels','courseContentTitle','Nội dung môn học'))}</h2><p>${esc(C('labels','courseContentIntro',C('course','sectionIntro',C('labels','courseContentIntro','Chọn nội dung cần xem trong chương trình học.'))))}</p></div></div>
-  <div class="section-link-grid">${cards.map(sx=>`<a class="section-link-card" href="${courseSectionUrl(c,sx.id)}"><span class="section-link-icon">${icon(sx.icon)}</span><span class="section-link-title">${esc(C('course',sx.id,sx.label))}</span><span class="section-link-desc">${esc(({syllabus:C('course','syllabusCardDescription','Xem mục tiêu, nội dung và kế hoạch học tập.'),slides:C('course','slidesCardDescription','Truy cập slide và tài liệu theo từng buổi.'),references:C('course','referencesCardDescription','Tra cứu các nguồn học liệu tiếng Việt và tiếng Anh.'),support:C('course','supportCardDescription','Sử dụng công cụ và kết nối với giảng viên.')})[sx.id])}</span><span class="section-link-arrow">${icon('arrow')}</span></a>`).join('')}</div>`;
+  <div class="section-link-grid">${cards.map(sx=>`<a class="section-link-card" href="${courseSectionUrl(c,sx.id)}"><span class="section-link-icon">${icon(sx.icon)}</span><span class="section-link-title">${esc(C('course',sx.id,sx.label))}</span><span class="section-link-desc">${esc(({syllabus:C('course','syllabusCardDescription','Xem mục tiêu, nội dung và kế hoạch học tập.'),slides:C('course','slidesCardDescription','Truy cập slide và tài liệu theo từng buổi.'),references:C('course','referencesCardDescription','Xem trước tài liệu của giảng viên và danh mục tài liệu cho học viên.'),support:C('course','supportCardDescription','Sử dụng công cụ và kết nối với giảng viên.')})[sx.id])}</span><span class="section-link-arrow">${icon('arrow')}</span></a>`).join('')}</div>`;
 }
 function bullets(items) {
   return `<ul class="check-list">${(items || []).map(x=>`<li>${icon('check')}<span>${esc(x)}</span></li>`).join('')}</ul>`;
+}
+function formatsHTML(c) {
+  const f = c.formats || [];
+  if (!f.length) return '';
+  const en = locale === 'en';
+  return `<section class="content-card formats-card"><h2>${en ? 'Choose a format' : 'Ba mức thời lượng'}</h2><p>${en ? 'The course is offered in three lengths, each designed for a different group of learners.' : 'Môn học được tổ chức theo ba mức, mỗi mức thiết kế cho một nhóm học viên.'}</p><div class="format-grid">${f.map(x=>`<article class="format-card"><span class="format-level">${esc(x.name)}</span><h3>${esc(x.audience)}</h3><strong>${esc(x.duration)}</strong><p>${esc(x.focus)}</p></article>`).join('')}</div></section>`;
 }
 function syllabusHTML(c) {
   const s = c.syllabus || {}, tracks = c.tracks || [];
   return `<div class="section-page-intro"><span class="eyebrow">${esc(C('labels','courseOutlineEyebrow','COURSE OUTLINE'))}</span><h1>${esc(C('course','syllabus','Đề cương môn học'))}</h1><p>${esc(C('course','syllabusIntro','Mục tiêu, nội dung, phương pháp và yêu cầu đánh giá của môn học.'))}</p></div>
     <section class="content-card"><h2>${esc(C('labels','syllabusOverviewTitle','Giới thiệu môn học'))}</h2>${String(s.overview || '').split(/\n\s*\n/).map(paragraph => `<p>${esc(paragraph)}</p>`).join('')}</section>
     <div class="two-col"><section class="content-card"><h2>${esc(C('labels','objectivesTitle','Mục tiêu học tập'))}</h2>${bullets(s.objectives)}</section><section class="content-card"><h2>${esc(C('labels','outcomesTitle','Kết quả cần đạt'))}</h2>${bullets(s.outcomes)}</section></div>
-    <section class="content-card"><h2>${esc(C('labels','sessionPlanTitle','Kế hoạch nội dung'))}</h2><div class="session-list">${(s.sessions || []).map(x=>`<article class="session"><div class="session-num">${String(x.number).padStart(2,'0')}</div><div class="session-main"><h3>${esc(x.title)}</h3><p>${esc(x.focus)}</p></div><div class="session-output"><small>${esc(C('labels','outputLabel','SẢN PHẨM / ĐẦU RA'))}</small><span>${esc(x.output)}</span></div></article>`).join('')}</div></section>
+    ${formatsHTML(c)}<section class="content-card"><h2>${esc(C('labels','sessionPlanTitle','Kế hoạch nội dung'))}</h2>${c.sessionPlanNote ? `<p class="plan-note">${esc(c.sessionPlanNote)}</p>` : ''}<div class="session-list">${(s.sessions || []).map(x=>`<article class="session"><div class="session-num">${String(x.number).padStart(2,'0')}</div><div class="session-main"><h3>${esc(x.title)}</h3><p>${esc(x.focus)}</p></div><div class="session-output"><small>${esc(C('labels','outputLabel','SẢN PHẨM / ĐẦU RA'))}</small><span>${esc(x.output)}</span></div></article>`).join('')}</div></section>
     ${tracks.length?`<section class="content-card" id="course-practice"><h2>${esc(c.tracksTitle || C('labels','tracksTitle','Thực hành theo chuyên ngành'))}</h2><p>${esc(c.tracksIntro || C('course','trackIntro','Cùng một nền tảng học tập, nhiệm vụ và sản phẩm được lựa chọn theo đặc thù từng chuyên ngành.'))}</p><div class="track-grid">${tracks.map(t=>`<article class="track-card">${t.image?`<img src="${esc(asset(t.image))}" alt="${esc(t.title)}" loading="lazy" decoding="async" width="900" height="600">`:''}<div class="track-copy"><small>${esc(t.short)}</small><h3>${esc(t.title)}</h3><p>${esc(t.subtitle)}</p><details><summary>${esc(C('course','trackDetails',C('labels','trackDetailsLabel','Xem nhiệm vụ và sản phẩm')))}</summary><p><b>${esc(C('labels','taskLabel','Nhiệm vụ'))}:</b> ${esc(t.task)}</p><p><b>${esc(C('labels','workflowLabel','Các bước'))}:</b> ${esc(t.workflow)}</p><p><b>${esc(C('labels','productLabel','Sản phẩm'))}:</b> ${esc(t.product)}</p><p><b>${esc(C('labels','toolsLabel','Công cụ'))}:</b> ${esc(t.tools)}</p></details></div></article>`).join('')}</div></section>`:''}
     <div class="two-col"><section class="content-card"><h2>${esc(C('labels','teachingApproachTitle','Phương pháp học tập'))}</h2>${bullets(s.teachingApproach)}</section><section class="content-card"><h2>${esc(C('labels','assessmentTitle','Đánh giá kết quả'))}</h2><div class="assessment-list">${(s.assessment || []).map(x=>`<div class="assessment-row"><strong>${esc(x.weight)}</strong><div><b>${esc(x.name)}</b><p>${esc(x.description)}</p></div></div>`).join('')}</div></section></div>
     ${(s.projectRubric || []).length?`<section class="content-card"><h2>${esc(C('labels','projectRubricTitle','Tiêu chí đánh giá Mini Project'))}</h2>${s.projectRubric.map(x=>`<div class="rubric-row"><span>${esc(x.name)}</span><strong>${esc(x.weight)}</strong></div>`).join('')}</section>`:''}`;
@@ -400,16 +407,23 @@ function slidesHTML(c) {
 }
 function resourceCard(x) {
   const languageKey = x.language === 'Tiếng Anh' ? 'English' : x.language;
-  return `<article class="resource-card" data-lang="${esc(languageKey || '')}" data-type="${esc(x.type || '')}"><div class="resource-meta"><span>${esc(languageKey === 'English' ? C('course','english','English') : languageKey === 'Tiếng Việt' ? C('course','vietnamese','Tiếng Việt') : languageKey === 'Tiếng Việt / English' ? C('labels','bilingualResource',languageKey) : languageKey || '')}</span><small>${esc(x.type || '')}</small></div><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p><small class="publisher">${esc(x.publisher || '')}</small><a href="${esc(asset(x.url || '#'))}" target="_blank" rel="noopener">${esc(x.access || C('course','defaultResourceAction',C('course','openResource','Mở tài liệu')))} ${icon('arrow')}</a></article>`;
+  return `<article class="resource-card" data-lang="${esc(languageKey || '')}" data-type="${esc(x.type || '')}"${x.locked ? ' data-locked="true"' : ''}><div class="resource-meta"><span>${esc(languageKey === 'English' ? C('course','english','English') : languageKey === 'Tiếng Việt' ? C('course','vietnamese','Tiếng Việt') : languageKey === 'Tiếng Việt / English' ? C('labels','bilingualResource',languageKey) : languageKey || '')}</span><small>${esc(x.type || '')}</small></div><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p><small class="publisher">${esc(x.publisher || '')}</small>${x.locked || !x.url ? `<span class="resource-locked">${icon('lock')} ${esc(x.access || (locale === 'en' ? 'For enrolled learners' : 'Dành cho học viên tham gia khóa học'))}</span>` : `<a href="${esc(asset(x.url))}" target="_blank" rel="noopener">${x.preview ? `<span class="preview-pill">${locale === 'en' ? 'Free' : 'Miễn phí'}</span>` : ''}${esc(x.access || C('course','defaultResourceAction',C('course','openResource','Mở tài liệu')))} ${icon('arrow')}</a>`}</article>`;
 }
 function referencesHTML(c) {
   const items = c.references || [];
-  const intro = `<div class="section-page-intro"><span class="eyebrow">${esc(C('labels','referenceLibraryEyebrow','REFERENCE LIBRARY'))}</span><h1>${esc(C('course','references','Tài liệu tham khảo'))}</h1><p>${esc(C('course','referencesIntro','Nguồn tài liệu công khai để học viên đọc, tra cứu và tải về.'))}</p></div>`;
+  const intro = `<div class="section-page-intro"><span class="eyebrow">${esc(C('labels','referenceLibraryEyebrow','REFERENCE LIBRARY'))}</span><h1>${esc(C('course','references','Tài liệu tham khảo'))}</h1><p>${esc(C('course','referencesIntro','Nguồn tài liệu công khai để học viên đọc, tra cứu và tải về.'))}</p>${c.referenceDisclosure ? `<p>${esc(c.referenceDisclosure)}</p>` : ''}</div>`;
   if (!items.length) return intro + `<div class="empty-state"><div class="empty-state-icon">${icon('reference')}</div><h2>${esc(C('course','emptyReferencesTitle','Tài liệu tham khảo đang được cập nhật'))}</h2></div>`;
   const types = [...new Set(items.map(x=>x.type).filter(Boolean))];
-  return intro + `<div class="resource-toolbar"><select id="langFilter" class="filter-select" aria-label="${locale === 'en' ? 'Filter by resource language' : 'Lọc theo ngôn ngữ tài liệu'}"><option value="all">${esc(C('course','allLanguages','Tất cả ngôn ngữ'))}</option><option value="Tiếng Việt">${esc(C('course','vietnamese','Tiếng Việt'))}</option><option value="English">${esc(C('course','english','English'))}</option></select><select id="typeFilter" class="filter-select" aria-label="${locale === 'en' ? 'Filter by resource type' : 'Lọc theo loại tài liệu'}"><option value="all">${esc(C('course','filterType','Tất cả loại tài liệu'))}</option>${types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('')}</select></div><p class="resource-filter-status" role="status"></p><div class="resource-grid" id="resourceGrid">${items.map(resourceCard).join('')}</div>`;
+  return intro + `<div class="resource-toolbar"><select id="langFilter" class="filter-select" aria-label="${locale === 'en' ? 'Filter by resource language' : 'Lọc theo ngôn ngữ tài liệu'}"><option value="all">${esc(C('course','allLanguages','Tất cả ngôn ngữ'))}</option><option value="Tiếng Việt">${esc(C('course','vietnamese','Tiếng Việt'))}</option><option value="English">${esc(C('course','english','English'))}</option></select><select id="typeFilter" class="filter-select" aria-label="${locale === 'en' ? 'Filter by resource type' : 'Lọc theo loại tài liệu'}"><option value="all">${esc(C('course','filterType','Tất cả loại tài liệu'))}</option>${types.map(t=>`<option value="${esc(t)}">${esc(t)}</option>`).join('')}</select></div><p class="resource-filter-status" role="status"></p><div class="resource-grid" id="resourceGrid">${items.map(resourceCard).join('')}</div>${items.some(x => x.locked) ? classMaterialNotice(c, 'support') : ''}`;
 }
 const classMaterialFolders = {
+  "marketing-ban-than": [
+    {
+      "code": "MKT-01",
+      "slides": "1XuYguQEihQ-JgDk9bnwS1LExYEFYmiV2",
+      "support": "1ASccLWvLj_oDRl7fGKwurRfqyhcQq60h"
+    }
+  ],
   "ai-tech": [
     {
       "code": "AI-01",
@@ -457,11 +471,12 @@ const classMaterialFolders = {
 function classMaterialNotice(course, section) {
   const english = locale === 'en';
   const classes = classMaterialFolders[course.id] || [];
-  const links = classes.filter(group => /^[A-Za-z0-9_-]+$/.test(group[section] || ''));
+  const pending = section === 'slides' && course.lectureAccess?.pending === true;
+  const links = pending ? [] : classes.filter(group => /^[A-Za-z0-9_-]+$/.test(group[section] || ''));
   return `<section class="content-card lecture-access-notice"><div class="locked-icon">${icon('lock')}</div>
     <h2>${english ? 'Learning materials for enrolled learners' : 'Tài liệu dành cho học viên tham gia khóa học'}</h2>
-    <p>${english ? 'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.' : 'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.'}</p>
-    ${links.length ? links.map(group => `<p><a class="btn" href="https://drive.google.com/drive/folders/${group[section]}" target="_blank" rel="noopener noreferrer">${english ? 'Sign in to open materials' : 'Đăng nhập để mở học liệu'} · ${esc(group.code)} ${icon('arrow')}</a></p>`).join('') : `<p>${english ? 'Contact the lecturer for your class link.' : 'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.'}</p>`}
+    <p>${pending ? esc(course.lectureAccess.pendingMessage) : (english ? 'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.' : 'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.')}</p>
+    ${pending ? '' : links.length ? links.map(group => `<p><a class="btn" href="https://drive.google.com/drive/folders/${group[section]}" target="_blank" rel="noopener noreferrer">${english ? 'Sign in to open materials' : 'Đăng nhập để mở học liệu'} · ${esc(group.code)} ${icon('arrow')}</a></p>`).join('') : `<p>${english ? 'Contact the lecturer for your class link.' : 'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.'}</p>`}
     <a class="btn" href="${routeHref('lien-he.html')}">${esc(C('navigation','contact','Liên hệ'))}</a>
   </section>`;
 }
@@ -473,7 +488,8 @@ function supportHTML(c) {
     const link = x.id === 'consult' ? contact.zaloUrl : '';
     const action = link
       ? `<a class="support-action" href="${esc(asset(link))}" target="_blank" rel="noopener">${esc(C('course','consult','Kết nối Zalo với giảng viên'))} ${icon('arrow')}</a>`
-      : `<span class="support-status">${locale === 'en' ? 'Contact the lecturer' : 'Liên hệ giảng viên'}</span>`;
+      : x.id === 'consult' ? `<span class="support-status">${locale === 'en' ? 'Contact the lecturer' : 'Liên hệ giảng viên'}</span>`
+      : `<span class="support-status is-locked">${icon('lock')} ${locale === 'en' ? 'For enrolled learners' : 'Dành cho học viên tham gia khóa học'}</span>`;
     return `<article class="support-card"><div class="support-icon">${icon(x.id==='consult'?'contact':x.id==='prompts'?'image':x.id==='tutorials'?'book':'support')}</div><div class="support-copy"><span class="support-category">${esc(x.category || '')}</span><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${action}</div></article>`;
   }).join('')}</div>`;
 }
@@ -502,10 +518,13 @@ function setupResourceFilters() {
   update();
 }
 function keepCoursePhrasesTogether() {
-  if (document.body.dataset.courseId !== 'effective-learning-entrepreneurship') return;
+  const courseId = document.body.dataset.courseId;
+  if (!['effective-learning-entrepreneurship', 'marketing-ban-than'].includes(courseId)) return;
   const article = $('#courseContent .course-page-main');
   if (!article) return;
-  const phrases = /(?<![\p{L}\p{N}])(vấn đề|học tập|khởi nghiệp|đổi mới sáng tạo|giải pháp|người dùng|mẫu thử|giả định|bằng chứng|phản hồi|đề xuất giá trị|thực hành|ôn giãn cách|tập trung|điều chỉnh|tài liệu|giảng viên|cộng đồng)(?![\p{L}\p{N}])/giu;
+  const phrases = courseId === 'marketing-ban-than'
+    ? /(?<![\p{L}\p{N}])(bản thân|vấn đề|cơ sở|trường nghề|cao đẳng|đại học|người nhận|minh chứng|thực tập|giảng viên|học viên|phản hồi|góp ý|hồ sơ|30 ngày)(?![\p{L}\p{N}])/giu
+    : /(?<![\p{L}\p{N}])(vấn đề|học tập|khởi nghiệp|đổi mới sáng tạo|giải pháp|người dùng|mẫu thử|giả định|bằng chứng|phản hồi|đề xuất giá trị|thực hành|ôn giãn cách|tập trung|điều chỉnh|tài liệu|giảng viên|cộng đồng)(?![\p{L}\p{N}])/giu;
   const walker = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     node.nodeValue = node.nodeValue.replace(phrases, phrase => phrase.replaceAll(' ', '\u00a0'));
