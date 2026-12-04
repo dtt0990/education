@@ -81,3 +81,19 @@ html:root main :is(thead,tr:nth-child(even)){background:var(--g2)!important}
 html:root .locked-panel a:first-of-type{background:var(--acc)!important;color:var(--accInk)!important;border-color:transparent!important}
 html:root main :is(details,blockquote,pre,code){background:var(--g2)!important;border-color:var(--line)!important}
 @media(prefers-reduced-motion:reduce){:root *{transition:none!important}}
+/* Khóa học liệu và ba mức thời lượng */
+html:root main .resource-locked{display:inline-flex;align-items:center;gap:6px;margin-top:auto;font-size:14px;font-weight:600;color:var(--ink);opacity:.72}
+html:root main .resource-locked svg,html:root main .support-status.is-locked svg{width:15px;height:15px}
+html:root main .resource-card[data-locked="true"]{border-style:dashed}
+html:root main .preview-pill{display:inline-block;margin-right:8px;padding:2px 8px;border-radius:999px;background:var(--acc,#c6ff3d);color:#0b1220;font-size:12px;font-weight:700}
+html:root main .support-status.is-locked{display:inline-flex;align-items:center;gap:6px}
+html:root main .plan-note{opacity:.78;margin:-4px 0 14px}
+html:root main .format-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+html:root main .format-card{background:var(--g2);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
+html:root main .format-card h3{margin:0;font-size:18px}
+html:root main .format-card strong{font-size:14px;color:var(--ink)}
+html:root main .format-card p{margin:4px 0 0;font-size:15px}
+html:root main .format-level{font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.7;font-weight:700}
+html:root main .showcase-link{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;text-decoration:none;color:var(--ink)}
+html:root main .showcase-link strong{flex:1;min-width:220px}
+html:root main .showcase-link svg{width:18px;height:18px}
