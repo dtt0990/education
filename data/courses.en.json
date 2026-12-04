@@ -71,7 +71,7 @@
         "sectionIntro": "Choose a section to explore.",
         "syllabusIntro": "Learning objectives, course content, teaching methods and assessment requirements.",
         "slidesIntro": "Slides and teaching materials are updated for each session.",
-        "referencesIntro": "Public resources to read, consult and download.",
+        "referencesIntro": "The lecturer's own study guide is free to preview. Other resources are for enrolled learners and open with the email you registered.",
         "supportIntro": "Tools, practice guides and ways to contact the lecturer.",
         "emptySlidesTitle": "Lectures coming soon",
         "emptySlidesText": "Course slides will appear here once the lecturer has prepared them and organized them by session.",
@@ -240,7 +240,7 @@
     "institutions": [
       {
         "name": "Ho Chi Minh City College of Culture and Arts",
-        "note": "Partner institution for Course 01."
+        "note": "Partner institution for the course Applying Technology in the AI Era."
       },
       {
         "name": "Ho Chi Minh City College of Economics and Technology",
@@ -272,7 +272,7 @@
       "format": "2 in-person sessions",
       "method": "20% theory · 80% practice",
       "classSize": "",
-      "audienceLabel": "Course materials designed for arts and culture students.",
+      "audienceLabel": "Designed for students of Ho Chi Minh City College of Culture and Arts, and open to anyone who wants to use AI well",
       "syllabus": {
         "overview": "Learn to apply AI to study, creative work and professional tasks. Practice defining a task, preparing inputs, briefing AI tools, checking the output, editing it and producing a finished deliverable.",
         "objectives": [
@@ -406,143 +406,85 @@
       ],
       "references": [
         {
+          "id": "mon01-tai-lieu-tac-gia",
+          "title": "Working with AI in study and artistic creation",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide that follows the eight sessions: what AI can and cannot do, writing a brief, checking and safe use, creative work by major, workflow and the mini project. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "unesco-ai-vn",
+          "title": "AI Competency Framework for Students (Vietnamese edition)",
           "type": "Competency framework · PDF",
-          "title": "AI Competency Framework for Students (official Vietnamese edition)",
-          "description": "UNESCO’s official Vietnamese edition outlines the skills students need to understand, use and create with AI responsibly. It replaces the reference translation previously linked via Zenodo.",
-          "access": "Read or download PDF",
-          "id": "unesco-ai-vn"
+          "publisher": "UNESCO · 2024",
+          "description": "Official Vietnamese edition covering a human-centred mindset, AI ethics, AI techniques and applications, and AI system design.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Framework",
-          "description": "The student AI competency framework covers a human-centered mindset, ethics, AI techniques and applications, and AI system design.",
-          "access": "Read resource",
-          "id": "unesco-framework"
-        },
-        {
-          "type": "Online learning material",
-          "description": "A guide to getting started, prompting, personalizing ChatGPT and working with files, search and research.",
-          "access": "Learn online",
-          "id": "openai-academy"
-        },
-        {
-          "type": "Guide",
-          "description": "Learn to write clear instructions, provide context and refine results through multiple turns.",
-          "access": "Read guide",
-          "id": "openai-prompt"
-        },
-        {
-          "type": "Online course",
-          "description": "Learn to design and refine prompts and use AI for study, analysis and work.",
-          "access": "View course",
-          "id": "google-prompting"
-        },
-        {
-          "type": "Online course",
-          "description": "Lessons on developing ideas and creating or editing images, content and designs with Canva AI.",
-          "access": "Learn online",
-          "id": "canva-ai"
-        },
-        {
-          "type": "Tutorial library",
-          "description": "Tutorials for Adobe’s creative, image and video tools.",
-          "access": "View tutorials",
-          "id": "adobe-learn"
-        },
-        {
-          "type": "Guide · Online / PDF",
-          "title": "Guide to Using AI in Teaching and Learning",
-          "description": "An introduction to AI and generative AI in education. It covers learner roles, data privacy and transparent assessment, and supports sessions on AI capabilities, task design and responsible use.",
-          "access": "Read online or open guide",
-          "id": "vnies-ai-guide",
-          "publisher": "Vietnam National Institute of Educational Sciences (VNIES)"
-        },
-        {
-          "type": "International guide · PDF",
+          "id": "unesco-genai-vn",
           "title": "Guidance for Generative AI in Education and Research (Vietnamese edition)",
-          "description": "UNESCO’s official Vietnamese edition covers opportunities and risks, human-centered use, ethics and privacy. Consult the relevant sections on verification, safety and responsible use.",
-          "access": "Read or download PDF",
-          "id": "unesco-genai-guidance-vn",
-          "publisher": "UNESCO · Fengchun Miao and Wayne Holmes · 2023"
+          "type": "International guidance · PDF",
+          "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
+          "description": "Vietnamese edition of UNESCO guidance on safe and responsible use of generative AI in learning and research.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Specialist report · PDF",
-          "description": "A report on AI in culture and creative industries, covering arts education, AI skills in arts curricula, creative work, cultural diversity, copyright and overreliance on automation.",
-          "access": "Download free PDF",
-          "id": "unesco-ai-culture-report"
-        },
-        {
-          "type": "Open access research article · PDF",
-          "description": "A scoping review of 57 studies on generative AI in visual arts, design, writing, literature and performance. Use it to discuss human judgment, prompting, evaluation and AI’s limits. Published online October 8, 2025, in volume 41 (2026).",
-          "access": "Read or download free PDF",
-          "id": "creative-genai-scoping-review"
-        },
-        {
-          "type": "Specialist guide · PDF",
-          "description": "WIPO principles and checklists for identifying intellectual property risks when using generative AI. Particularly relevant when using others’ reference images, voices, music or materials. For Vietnamese legal questions, seek advice that applies to Vietnam.",
-          "access": "Download free PDF",
-          "id": "wipo-genai-ip"
-        },
-        {
-          "type": "Practical video guide",
-          "description": "Learn to generate images from descriptions, refine prompts and edit the output. Use it for image creation, idea development and editing. Features can vary by account and plan.",
-          "access": "Watch guide",
-          "id": "adobe-firefly-image-tutorial"
-        },
-        {
-          "type": "Online user guide",
-          "title": "Generate Video FAQ: Text to Video and Image to Video",
-          "description": "FAQ on generating video from text or images. Make sure you have rights to uploaded images. Features may vary by region, account or plan.",
-          "access": "Read guide",
-          "id": "adobe-firefly-video-guide"
-        },
-        {
-          "type": "Online course · 7 lessons",
-          "description": "An introductory course on using AI to develop ideas, generate images, tell visual stories and interpret data. Suitable for independent study after class.",
-          "access": "Learn online",
-          "id": "canva-ai-skills-students"
-        },
-        {
-          "type": "Online user guide",
-          "description": "Explains ChatGPT data controls, including use of content to improve models and chat history. Use it to review privacy settings for ChatGPT specifically.",
-          "access": "Read guide",
-          "id": "openai-data-controls"
-        },
-        {
+          "id": "rmit-moet-ai-handbook",
+          "title": "Handbook for educators on using AI in teaching and education management",
           "type": "Handbook · PDF",
-          "title": "A Handbook for Educators on Using AI in Teaching and Education Management",
-          "description": "A 158-page handbook with six chapters on AI basics, prompting, responsible use, lesson design, digital media and professional development. An optional extended reference for teachers and education administrators.",
-          "access": "Read or download free PDF",
-          "id": "rmit-ai-handbook-educators-2026",
-          "publisher": "RMIT University Vietnam and the Department of Teachers and Education Administrators, Ministry of Education and Training · 2026"
+          "publisher": "Đại học RMIT Việt Nam và Cục Nhà giáo và Cán bộ quản lý giáo dục, Bộ GD&ĐT · 2026",
+          "description": "Vietnamese handbook with classroom examples of AI use, plus notes on ethics and data.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "wipo-genai-ip",
+          "title": "Generative AI: Navigating Intellectual Property",
+          "type": "Practical guide · PDF",
+          "publisher": "World Intellectual Property Organization (WIPO) · 2024",
+          "description": "Intellectual property risks of generative AI and how to reduce them, closely linked to the course session on checking and safe use.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "unesco-ai-culture",
+          "title": "Report of the Independent Expert Group on Artificial Intelligence and Culture",
+          "type": "Expert report · PDF",
+          "publisher": "UNESCO · 2025",
+          "description": "A report on how AI affects culture, the arts and creators, useful for students in the arts.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "tsao-2026-genai-creative",
+          "title": "Perceptions and integration of generative AI in creative practices and industries",
+          "type": "Open access article · PDF",
+          "publisher": "Tsao, Liang, Nogues và Wong · AI & Society · 2026",
+          "description": "A scoping review of how creative practitioners perceive and adopt generative AI.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
         {
           "category": "Toolkit",
-          "title": "AI Practice Skills",
-          "description": "Workflows and skill sets for creating videos, images and other material with AI.",
-          "label": "Coming soon",
+          "title": "AI practice workflow",
+          "description": "Five steps for working with AI on images, video and writing, with a brief template and a process log.",
           "id": "skills"
         },
         {
-          "category": "Prompts",
-          "title": "Practice Prompt Library",
-          "description": "Prompts for creating image sequences, keeping characters consistent, developing storyboards and telling visual stories.",
-          "label": "Coming soon",
+          "category": "Toolkit",
+          "title": "Practice prompt library",
+          "description": "Sample prompts for arts and culture fields and how to refine them after the first try.",
           "id": "prompts"
         },
         {
-          "category": "Guides",
-          "title": "In-depth Guides",
-          "description": "Step-by-step guides to practice independently and handle common situations.",
-          "label": "In preparation",
+          "category": "Guide",
+          "title": "In depth guide",
+          "description": "Fact checking, copyright, usage rights and how to present your final project.",
           "id": "tutorials"
         },
         {
           "category": "Contact",
           "title": "Contact the Lecturer",
           "description": "Ask about course content, practice exercises or materials via Zalo.",
-          "label": "Connect on Zalo",
           "id": "consult"
         }
       ]
@@ -558,11 +500,11 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Listen to understand, speak to connect and work through problems together.",
-      "duration": "8 periods · 360 minutes",
-      "format": "2 in-person sessions",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
       "method": "Blended instruction with an emphasis on practice",
       "classSize": "20–30 learners",
-      "audienceLabel": "For students and working professionals across disciplines",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "Learn to communicate with a clear purpose and adapt to the situation. Explore what affects a conversation and practice listening, confirming information, asking questions, structuring a message, giving feedback and handling disagreement. The course introduces enough theory to explain why an approach works in one situation and may be less effective in another. Most of the time is spent on pair and small-group practice, case analysis and feedback. The course is designed for 20 to 30 learners and runs for eight 45-minute periods over two in-person sessions.",
         "objectives": [
@@ -698,25 +640,52 @@
       ],
       "references": [
         {
-          "type": "Course syllabus · PDF",
-          "title": "Communication Skills Course Syllabus",
-          "description": "A public syllabus covering the communication process, verbal and nonverbal communication, listening, speaking, asking questions, praise and criticism, customer communication and intercultural communication.",
-          "access": "Open or download PDF",
-          "id": "huit-communication-outline",
-          "publisher": "Ho Chi Minh City University of Food Industry (HUFI, the name used in the document)"
+          "id": "mon02-tai-lieu-tac-gia",
+          "title": "Purposeful communication at school and at work",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide that follows the eight sessions: context and barriers, active listening, questioning, clear expression, SBI feedback, disagreement, email and meetings. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
         },
         {
-          "type": "Open textbook · PDF",
-          "description": "An open textbook on communication, listening, language, nonverbal cues, persuasion, public speaking, intercultural and group communication, and conflict. The book page offers a free PDF.",
-          "access": "Download free PDF",
-          "id": "communication-in-practice"
+          "id": "tnut-ky-nang-mem",
+          "title": "Basic Soft Skills (textbook)",
+          "type": "Textbook · PDF",
+          "publisher": "Trường Đại học Kỹ thuật Công nghiệp, Đại học Thái Nguyên",
+          "description": "Read chapter 1 on communication and chapter 2 on listening. In Vietnamese.",
+          "access": "For enrolled learners"
         },
         {
+          "id": "kgc-tam-ly-giao-tiep",
+          "title": "Teaching notes on the psychology of communication",
+          "type": "Teaching material · PDF",
+          "publisher": "Phạm Văn Tuấn",
+          "description": "Chapter 2 covers basic communication skills such as first impressions and listening. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "vbsp-giao-tiep-ung-xu",
+          "title": "Lesson 4. Interpersonal communication skills",
+          "type": "Training material · PDF",
+          "publisher": "Ngân hàng Chính sách xã hội Việt Nam · 2024",
+          "description": "A short training text on the communication process, feedback and workplace conduct. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "umn-communication-practice",
+          "title": "Communication in Practice",
           "type": "Open textbook · PDF",
-          "description": "An open textbook on interpersonal communication, perception, verbal and nonverbal communication, listening, relationships and small groups. Download the full book or individual chapters.",
-          "access": "Read or download",
-          "id": "touro-interpersonal-communication",
-          "publisher": "Gena Bardwell et al. · Open Touro · 2020"
+          "publisher": "Jeremy Rose · University of Minnesota Libraries Publishing · 2025",
+          "description": "An open textbook on communication in practice. Free PDF download from the book page.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "touro-interpersonal",
+          "title": "Interpersonal Communication",
+          "type": "Open textbook · PDF",
+          "publisher": "Gena Bardwell và cộng sự · Open Touro · 2020",
+          "description": "An open textbook on interpersonal communication, including listening and conflict.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
@@ -724,76 +693,89 @@
           "category": "Assessment",
           "title": "Communication Skills Before and After the Course",
           "description": "Use a self-assessment and an observed role-play to compare progress between the start and end of the course.",
-          "action": "Download assessment",
-          "label": "Available",
           "id": "comm-1"
         },
         {
           "category": "Workbook",
           "title": "Eight-period Practice Workbook",
           "description": "A summary of each period’s activities, practice instructions and space for notes after each session.",
-          "action": "Download workbook",
-          "label": "Available",
           "id": "comm-2"
         },
         {
           "category": "Scenarios",
           "title": "Communication Practice Scenarios",
           "description": "Ten scenarios for role-play, analysis and discussion in study, work and service settings.",
-          "action": "Download scenarios",
-          "label": "Available",
           "id": "comm-3"
         },
         {
           "category": "Tool",
           "title": "Listening and Questioning Toolkit",
           "description": "A framework for listening, reflecting, clarifying and confirming information before drawing conclusions.",
-          "action": "Download toolkit",
-          "label": "Available",
           "id": "comm-4"
         },
         {
           "category": "Practice",
           "title": "Constructive Feedback and Difficult Conversations",
           "description": "Prepare feedback, respond to suggestions and agree on the next step when disagreements arise.",
-          "action": "Download resource",
-          "label": "Available",
           "id": "comm-5"
         },
         {
           "category": "Tool",
           "title": "Communication by Email, Messaging and Meetings",
           "description": "Includes a channel selection chart, email template, status update message and way to confirm meeting outcomes.",
-          "action": "Download guide",
-          "label": "Available",
           "id": "comm-6"
         },
         {
           "category": "Assessment",
           "title": "Mini-project and Assessment Criteria",
           "description": "An integrated practice assignment, required deliverables and the published rubric.",
-          "action": "Download assignment",
-          "label": "Available",
           "id": "comm-7"
         },
         {
           "category": "Independent study",
           "title": "14-Day Communication Practice Plan",
           "description": "A short practice schedule for applying course skills in real situations.",
-          "action": "Download plan",
-          "label": "Available",
           "id": "comm-8"
         },
         {
           "category": "Consultation",
           "title": "Contact the Lecturer",
           "description": "Discuss communication scenarios, applying the skills or areas where you need more guidance via Zalo.",
-          "label": "Connect on Zalo",
           "id": "consult"
+        },
+        {
+          "id": "outline-3",
+          "title": "Syllabus in three formats",
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "category": "Course information"
         }
       ],
       "tracksTitle": "Applying the Skills in Different Settings",
-      "tracksIntro": "Practice the same core skills in study, work, service and digital communication."
+      "tracksIntro": "Practice the same core skills in study, work, service and digital communication.",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "Vocational, college and university students or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "The eight core topics in two sessions: listening, asking, expressing, feedback and email or meeting communication."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "Vocational, college and university students, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Four sessions, one skill group each, with time to practise again after feedback and a full mini project."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Two days built on the company's own situations and one full day on a real communication case."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "teamwork": {
       "title": "Teamwork Skills",
@@ -806,11 +788,11 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Agree on the goal, clarify responsibilities and coordinate the work.",
-      "duration": "8 periods · 360 minutes",
-      "format": "2 in-person sessions",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
       "method": "Blended instruction with team practice",
       "classSize": "20–30 learners",
-      "audienceLabel": "For students and working professionals across disciplines",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "Learn to coordinate work toward a shared goal. Explore what makes teams effective and practice setting objectives, defining roles, assigning responsibilities, planning, tracking progress, running meetings, making decisions and handling disagreement. The course introduces group processes and individual accountability, with most of the time spent on collaborative tasks, simulations and feedback. It is designed for 20 to 30 learners working in groups of four to five, with eight 45-minute periods over two in-person sessions.",
         "objectives": [
@@ -946,44 +928,44 @@
       ],
       "references": [
         {
+          "id": "mon03-tai-lieu-tac-gia",
+          "title": "Organising and coordinating teamwork",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide: stages of team development, SMART goals and team agreements, the RACI matrix, progress tracking, meetings, decisions, conflict and after action review. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "ufm-thuyet-trinh-lam-viec-nhom",
+          "title": "Lecture notes on presentation and teamwork skills",
           "type": "Lecture notes · PDF",
-          "title": "Presentation and Teamwork Skills",
-          "description": "Includes a chapter on teamwork, shared goals, stages of team development, roles, work assignments and conflict resolution.",
-          "access": "Download PDF",
-          "id": "ufm-teamwork-text",
-          "publisher": "Soft Skills Department · University of Finance and Marketing · 2020"
+          "publisher": "Bộ môn Kỹ năng mềm · Trường Đại học Tài chính Marketing · 2020",
+          "description": "Vietnamese lecture notes with a teamwork section and student examples.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Course syllabus · PDF",
-          "title": "Detailed Syllabus for Teamwork Skills",
-          "description": "A two-credit course outline with theory and practice. Topics include team formation, goal setting, planning, organizing, leading, monitoring and online teamwork.",
-          "access": "Open or download PDF",
-          "id": "iuh-teamwork-outline",
-          "publisher": "Industrial University of Ho Chi Minh City · 2018"
+          "id": "tdmu-lam-viec-nhom",
+          "title": "Module 4: High-performance teamwork",
+          "type": "Skills module · PDF",
+          "publisher": "Trường Đại học Thủ Dầu Một",
+          "description": "What a team is, why teamwork helps learning, and the core skills behind it. In Vietnamese.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Free course · Online material",
-          "description": "A free course on forming teams, roles, development stages, goals, assignments, conflict and evaluation. Read online or download Word, PDF or EPUB for offline study.",
-          "access": "Study or download",
-          "id": "openlearn-working-teams"
+          "id": "hust-lam-viec-nhom",
+          "title": "Lesson 3. Teamwork skills",
+          "type": "Lecture slides · PDF",
+          "publisher": "Lê Thanh Hương · Trường Đại học Bách khoa Hà Nội · 2020",
+          "description": "Concise lecture slides on teamwork with examples from engineering. In Vietnamese.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Practical guide",
-          "description": "Guidance on communication, accountability, feedback, decisions, conflict and self-assessment in group work.",
-          "access": "Read guide",
-          "id": "uwaterloo-teamwork"
-        },
-        {
-          "type": "Practical guide",
-          "description": "Prepare, facilitate and close a team meeting. Covers roles, agendas, decision records and action items.",
-          "access": "Read guide",
-          "id": "uwaterloo-meetings"
-        },
-        {
-          "type": "Assessment guide",
-          "description": "Assess group deliverables and teamwork using lecturer observation, self-assessment and peer assessment.",
-          "access": "Read guide",
-          "id": "uwaterloo-assessment"
+          "id": "openstax-ob-teams",
+          "title": "Organizational Behavior, chapters 9 and 10",
+          "type": "Open textbook · PDF",
+          "publisher": "OpenStax · Black, Bright và cộng sự · 2019",
+          "description": "Chapter 9 on group and intergroup relations, chapter 10 on managing work teams. Open textbook under CC BY 4.0. Free PDF download from OpenStax.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
@@ -991,84 +973,95 @@
           "category": "Assessment",
           "title": "Teamwork Skills Before and After the Course",
           "description": "A self-assessment and short group task to compare how learners coordinate before and after the course.",
-          "action": "Download assessment",
-          "label": "Available",
           "id": "team-1"
         },
         {
           "category": "Workbook",
           "title": "Eight-period Practice Workbook",
           "description": "Activities for each period, guidance on organizing teams and a reflection form for each activity.",
-          "action": "Download workbook",
-          "label": "Available",
           "id": "team-2"
         },
         {
           "category": "Organization tool",
           "title": "Team Working Agreement Template",
           "description": "Agree on goals, scope, roles, working rules and how to handle problems.",
-          "action": "Download template",
-          "label": "Available",
           "id": "team-3"
         },
         {
           "category": "Management tool",
           "title": "Task Assignment and Progress Tracker",
           "description": "Track tasks, owners, deadlines, statuses and decisions.",
-          "action": "Download tracker",
-          "label": "Available",
           "id": "team-4"
         },
         {
           "category": "Scenarios",
           "title": "Teamwork Practice Scenarios",
           "description": "Ten scenarios on goals, assignments, delays, disagreements, handoffs and post-project evaluation.",
-          "action": "Download scenarios",
-          "label": "Available",
           "id": "team-5"
         },
         {
           "category": "Coordination tool",
           "title": "Meetings, Decisions and Handoffs",
           "description": "Includes a meeting agenda, guidance on recording decisions and a handoff checklist.",
-          "action": "Download guide",
-          "label": "Available",
           "id": "team-6"
         },
         {
           "category": "Assessment",
           "title": "Mini-project and Assessment Criteria",
           "description": "The team assignment, expected deliverables and rubric for both results and teamwork.",
-          "action": "Download assignment",
-          "label": "Available",
           "id": "team-7"
         },
         {
           "category": "Assessment",
           "title": "Peer Assessment and Team Retrospective",
           "description": "Record contributions, reflect on how the team worked and agree on improvements.",
-          "action": "Download forms",
-          "label": "Available",
           "id": "team-8"
         },
         {
           "category": "Independent study",
           "title": "14-Day Teamwork Improvement Plan",
           "description": "A practice schedule to help the team maintain its working agreements after the course.",
-          "action": "Download plan",
-          "label": "Available",
           "id": "team-9"
         },
         {
           "category": "Consultation",
           "title": "Contact the Lecturer",
           "description": "Discuss team organization, assignments, coordination and real situations via Zalo.",
-          "label": "Connect on Zalo",
           "id": "consult"
+        },
+        {
+          "id": "outline-3",
+          "title": "Syllabus in three formats",
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "category": "Course information"
         }
       ],
       "tracksTitle": "Applying Teamwork in Different Settings",
-      "tracksIntro": "Practice teamwork in projects, operations, study groups and community activities."
+      "tracksIntro": "Practice teamwork in projects, operations, study groups and community activities.",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "Vocational, college and university students or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "Two sessions from team agreements, roles and tracking to meetings, decisions and a mini project."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "Vocational, college and university students, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Four sessions around one team project, with peer review and an after action review."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Two days learning in real department teams and one full day delivering a real project for the company."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "presentation-negotiation": {
       "title": "Presentation and Business Negotiation Skills",
@@ -1081,11 +1074,11 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Present a partnership proposal and negotiate its terms.",
-      "duration": "360 minutes including breaks",
-      "format": "Two in-person sessions",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
       "method": "Case-based practice",
       "lockedMessage": "Contact the administrator to request access.",
-      "audienceLabel": "For university students",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "This course is designed for university students. Each session lasts 180 minutes, including a 10-minute break. Pitch a business sponsorship for a career fair, then negotiate the budget, booth space and publicity benefits.",
         "objectives": [
@@ -1143,19 +1136,60 @@
       },
       "references": [
         {
-          "id": "reading-04",
-          "title": "Guide to the reference readings",
-          "type": "Reading guide",
-          "description": "Chapter 6: Creative IMC, and Chapter 11: Personal Selling. Includes self-check questions.",
-          "access": "Open reading guide"
+          "id": "mon04-tai-lieu-tac-gia",
+          "title": "Pitching a proposal and commercial negotiation",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "An eleven-page guide: decision makers, value proposition, evidence, the three-minute pitch, Q&A; positions and interests, limits and alternatives, conditional concessions, confirmation email. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "mpi-dam-phan-hop-dong",
+          "title": "Negotiating and signing contracts",
+          "type": "Training material · PDF",
+          "publisher": "Cục Phát triển doanh nghiệp, Bộ Kế hoạch và Đầu tư · Nguyễn Ngọc Điệp · 2012",
+          "description": "Training material for small businesses on negotiation basics, negotiation stages and contracts. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "vhu-ky-nang-thuyet-trinh",
+          "title": "Presentation skills",
+          "type": "Course material · PDF",
+          "publisher": "Nguyễn Đông Triều · Trường Đại học Văn Hiến",
+          "description": "Audience-led preparation, talk structure, slides, managing nerves and answering questions. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "huit-dien-dat-thuyet-trinh",
+          "title": "Expressing ideas and presenting at work",
+          "type": "Skills material · PDF",
+          "publisher": "Trường Đại học Công Thương TP.HCM",
+          "description": "Openings and closings, building an outline and ways to express ideas, with exercises. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "openstax-marketing-imc",
+          "title": "Principles of Marketing, chapters 13 and 15",
+          "type": "Open textbook · PDF",
+          "publisher": "OpenStax · Albrecht, Green và Hoffman · 2023",
+          "description": "Chapter 13 on integrated marketing communications, chapter 15 on personal selling. Open textbook under CC BY 4.0. Free PDF download from OpenStax.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "openstax-ob-negotiation",
+          "title": "Organizational Behavior, chapter 14",
+          "type": "Open textbook · PDF",
+          "publisher": "OpenStax · Black, Bright và cộng sự · 2019",
+          "description": "Chapter 14 on conflict and negotiation in organisations. Open textbook under CC BY 4.0. Free PDF download from OpenStax.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
         {
           "id": "outline-04",
-          "title": "Course syllabus",
+          "title": "Syllabus in three formats",
           "category": "Course information",
-          "description": "Learning outcomes, two-session plan and assessment criteria."
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list."
         },
         {
           "id": "case-04",
@@ -1168,8 +1202,50 @@
           "title": "Contact the lecturer",
           "category": "Academic support",
           "description": "Send your three-minute outline or a term you are struggling with for feedback."
+        },
+        {
+          "id": "self-04",
+          "title": "Self assessment at the start and end",
+          "description": "Thirteen presenting and negotiating behaviours rated from 1 to 4.",
+          "category": "Assessment"
+        },
+        {
+          "id": "rubric-04",
+          "title": "Grading criteria and examples",
+          "description": "A three level rubric, a sample opening and a sample negotiation summary.",
+          "category": "Assessment"
+        },
+        {
+          "id": "practice-04",
+          "title": "14 day practice plan",
+          "description": "One small task of about 15 minutes a day to keep the skills going.",
+          "category": "After the course"
         }
-      ]
+      ],
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "College and university students, and vocational students in business or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "One session on presenting a proposal and one on negotiating, both built on the same sponsorship or partnership case."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "College and university students, and vocational students in business, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Two sessions on presenting and two on negotiating, with video review and several rounds of practice."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Two days on presenting and negotiating with the company's own cases, then a full day on a real proposal and negotiation."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "critical-thinking": {
       "title": "Critical Thinking and Problem Solving",
@@ -1182,11 +1258,11 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Check evidence, diagnose causes and choose a response.",
-      "duration": "360 minutes including breaks",
-      "format": "Two in-person sessions",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
       "method": "Case-based practice",
       "lockedMessage": "Contact the administrator to request access.",
-      "audienceLabel": "For university students",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "This course is designed for university students. Each session lasts 180 minutes, including a 10-minute break. A workshop received 200 registrations and only 70 people attended. Test competing explanations and propose a response you can try and measure.",
         "objectives": [
@@ -1244,19 +1320,60 @@
       },
       "references": [
         {
-          "id": "reading-05",
-          "title": "Guide to the reference readings",
-          "type": "Reading guide",
-          "description": "Lesson 3: Collecting and Evaluating Secondary Data, and Lesson 8: Data Analysis. Includes self-check questions.",
-          "access": "Open reading guide"
+          "id": "mon05-tai-lieu-tac-gia",
+          "title": "Checking evidence and solving problems on solid ground",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide built on the seminar case: claims, evidence and assumptions, sources and denominators, problem statements, cause hypotheses, a decision matrix and a monitoring plan. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "hue-tu-duy-phan-bien",
+          "title": "Critical thinking skills",
+          "type": "Book · PDF",
+          "publisher": "Lê Thanh Sơn (chủ biên), Đoàn Đức Lương · NXB Đại học Huế · 2018",
+          "description": "A Vietnamese book on critical thinking, logic and problem solving. Read chapter 3.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "dinh-quynh-ha-2024",
+          "title": "Developing critical thinking for students in higher education",
+          "type": "Journal article · PDF",
+          "publisher": "Đinh Thị Quỳnh Hà · Tạp chí Khoa học Giáo dục Việt Nam · 2024",
+          "description": "An article on what critical thinking is and how to develop it at university. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "pham-hong-long-2024",
+          "title": "Promoting critical thinking education for university students",
+          "type": "Journal article · PDF",
+          "publisher": "Phạm Hồng Long và cộng sự · Tạp chí Thiết bị Giáo dục · 2024",
+          "description": "Current practice and ways to build critical thinking among Vietnamese students. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "openstax-college-success-thinking",
+          "title": "College Success, chapter 7",
+          "type": "Open textbook · PDF",
+          "publisher": "OpenStax · Amy Baldwin · 2020",
+          "description": "Chapter 7 on thinking, especially 7.4 critical thinking and 7.5 problem solving. Open textbook under CC BY 4.0. Free PDF download from OpenStax.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "van-cleave-logic",
+          "title": "Introduction to Logic and Critical Thinking",
+          "type": "Open textbook · PDF",
+          "publisher": "Matthew J. Van Cleave · bản thứ hai",
+          "description": "An open textbook on identifying and evaluating arguments. CC BY 4.0, PDF download from the book page.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
         {
           "id": "outline-05",
-          "title": "Course syllabus",
+          "title": "Syllabus in three formats",
           "category": "Course information",
-          "description": "Learning outcomes, two-session plan and assessment criteria."
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list."
         },
         {
           "id": "case-05",
@@ -1269,8 +1386,50 @@
           "title": "Contact the lecturer",
           "category": "Academic support",
           "description": "Send your problem statement, evidence and open questions for feedback."
+        },
+        {
+          "id": "self-05",
+          "title": "Self assessment at the start and end",
+          "description": "Twelve critical thinking and problem solving behaviours rated from 1 to 4.",
+          "category": "Assessment"
+        },
+        {
+          "id": "rubric-05",
+          "title": "Grading criteria and a sample proposal",
+          "description": "A three level rubric and a sample one page problem solving proposal.",
+          "category": "Assessment"
+        },
+        {
+          "id": "practice-05",
+          "title": "14 day practice plan",
+          "description": "Build the habit of checking evidence and solving problems on solid ground.",
+          "category": "After the course"
         }
-      ]
+      ],
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "Vocational, college and university students or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "One session on arguments and evidence, one on diagnosing and solving a problem, around a single case."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "Vocational, college and university students, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Four sessions adding fallacies, source checking and AI output review, ending with a peer reviewed proposal."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Two days of critical thinking with the company's own data, then a full day on a real open problem."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "effective-learning-entrepreneurship": {
       "title": "Effective Learning and Innovative Entrepreneurship",
@@ -1283,11 +1442,11 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Find a study routine that works for you and try solving a problem in your field.",
-      "duration": "8 periods (360 minutes)",
-      "format": "2 in-person sessions",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
       "method": "Discussion and practical exercises",
       "classSize": "20 to 30 learners",
-      "audienceLabel": "For vocational and college students",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "In the first session, you’ll try ways to study and review material independently, then choose an approach that fits your schedule. In the second session, you’ll work with a team to investigate a problem in your field, build a prototype and revise it after receiving feedback.\\\n\\\nThe course consists of eight 45-minute periods over two sessions. Each session includes 180 minutes of instruction, excluding breaks. Classes have 20 to 30 learners, working in teams of four to six.\\\n\\\nThe classroom test helps your team decide what to revise and investigate next. To see whether the solution meets a real need, test it further with the people who would use it. After the course, you can use your personal plan to track and maintain the study routine you chose.",
         "objectives": [
@@ -1425,53 +1584,60 @@
       ],
       "references": [
         {
-          "type": "Research review",
-          "description": "Reviews how retrieval practice and spaced review make learning more effective. Access to the article may be restricted.",
-          "access": "Open resource",
-          "id": "retrieval-science",
-          "publisher": "Carpenter et al., Nature Reviews Psychology (2022)"
+          "id": "mon06-tai-lieu-tac-gia",
+          "title": "Learning effectively and starting from a real problem",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide: 30, 60 and 90 day goals, retrieval and spaced practice, checked use of AI, the EntreComp framework, user interviews, value propositions and prototypes. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
         },
         {
-          "type": "Practical guide · PDF",
+          "id": "de-an-1665-khoi-nghiep",
+          "title": "Reference guide on startup support for students",
+          "type": "Reference guide · PDF",
+          "publisher": "Tổ công tác Đề án 1665 · Bộ Giáo dục và Đào tạo",
+          "description": "Part of the national student startup programme, covering how to start and innovate. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "unesco-genai-vn",
+          "title": "Guidance for Generative AI in Education and Research (Vietnamese edition)",
+          "type": "International guidance · PDF",
+          "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
+          "description": "For session 4: how to check information when learning with AI.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "retrieval-practice-guide",
           "title": "Retrieval Practice Guide",
-          "description": "Test yourself after studying, check your answers and correct errors.",
-          "access": "Open resource",
-          "id": "retrieval-guide"
+          "type": "Practice guide · PDF",
+          "publisher": "RetrievalPractice.org",
+          "description": "A short guide to retrieval practice: recalling rather than rereading.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Practical guide · PDF",
-          "title": "Spaced Review Guide",
-          "description": "Spread review across several sessions instead of doing it all at once.",
-          "access": "Open resource",
-          "id": "spacing-guide"
+          "id": "spacing-guide",
+          "title": "Spacing Guide",
+          "type": "Practice guide · PDF",
+          "publisher": "RetrievalPractice.org",
+          "description": "A short guide to spaced practice and scheduling reviews.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Competency framework",
-          "title": "EntreComp Entrepreneurship Competence Framework",
-          "description": "A framework published in 2016 with 15 competencies across three areas.",
-          "access": "Open resource",
-          "id": "entrecomp",
-          "publisher": "Joint Research Centre, European Commission (2016)"
+          "id": "entrecomp-framework",
+          "title": "EntreComp: The Entrepreneurship Competence Framework",
+          "type": "Competency framework · PDF",
+          "publisher": "Joint Research Centre, Ủy ban châu Âu · Bacigalupo và cộng sự · 2016",
+          "description": "The entrepreneurship competence framework with three areas and fifteen competences.",
+          "access": "For enrolled learners"
         },
         {
-          "type": "Educator guide",
-          "description": "Guidance for vocational institutions on organizing entrepreneurial learning activities.",
-          "access": "Open resource",
-          "id": "tvet"
-        },
-        {
-          "type": "Practical toolkit",
-          "title": "Design Kit and Human-Centered Design Methods",
-          "description": "Choose interviewing, prototyping and feedback methods that fit the project’s goals.",
-          "access": "Open resource",
-          "id": "designkit"
-        },
-        {
-          "type": "Guide",
-          "title": "Guidance for Generative AI in Education and Research",
-          "description": "Principles for responsible use in teaching and research, with learners and educators at the center.",
-          "access": "Open resource",
-          "id": "genai"
+          "id": "entrecomp-into-action",
+          "title": "EntreComp into Action: Get Inspired, Make It Happen",
+          "type": "User guide · PDF",
+          "publisher": "Joint Research Centre, Ủy ban châu Âu · McCallum và cộng sự · 2018",
+          "description": "Many examples of putting EntreComp into learning activities and real projects.",
+          "access": "For enrolled learners"
         }
       ],
       "support": [
@@ -1479,92 +1645,336 @@
           "category": "Assessment",
           "title": "Learning Skills Self-Assessment",
           "description": "Complete the form before the course to choose one habit to improve. Repeat after 14 days and review your work. The exercise at the end of session two shows what you can do so far. This classroom tool has not been validated as a measurement scale.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-1"
         },
         {
           "category": "Practice tool",
           "title": "30-, 60- and 90-Day Learning Plan",
           "description": "Pick a skill relevant to your field and realistic for your schedule. For design, one 30-day goal could be to make an event poster independently, at the right size, with all the details and text readable on a phone.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-2"
         },
         {
           "category": "Practice tool",
           "title": "Effective Learning Methods Toolkit",
           "description": "After studying a short section, close the material and recall three key points, solve a problem or repeat a task. Reopen the material to find and fix errors. Familiarity when rereading can differ from what you can do independently. This review can be ungraded.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-3"
         },
         {
           "category": "Practice tool",
           "title": "Time Management and Focus Workbook",
           "description": "For two days, log study, paid work, travel, rest and social media. Find a regular time for study. Account for family responsibilities, equipment and your study space.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-4"
         },
         {
           "category": "Practice tool",
           "title": "Independent Learning and Verifying AI Output",
           "description": "Before asking AI, write down what you understand and where you’re stuck. Use AI to suggest questions, explain a point or review a draft, then check the output against your materials. Close the chat and try a similar task independently.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-5"
         },
         {
           "category": "Practice tool",
           "title": "Problem and Opportunity Worksheet",
           "description": "Observe a situation in your field and record what happened, when, who was affected and how. “Students need an app” already proposes a solution. Start with something you can check, such as newcomers missing rehearsals because notices are spread across group chats.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-6"
         },
         {
           "category": "Practice tool",
           "title": "User Interview Questions",
           "description": "Choose someone who has experienced the situation. Explain the purpose, ask permission and let them stop at any time. Record only what you need, use codes instead of names and ask separately before recording or taking photos. Assign an interviewer and a note-taker.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-7"
         },
         {
           "category": "Practice tool",
           "title": "Value Proposition and Idea Template",
           "description": "Describe your users, their task, your solution and what it improves over their current approach. A backstage team that wants fewer prop mix-ups might test a location chart before building an app.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-8"
         },
         {
           "category": "Practice tool",
           "title": "Guide to Prototyping and Testing a Solution",
           "description": "Decide what you want to learn before choosing a prototype such as a screen sketch, service script or paper model. Observe how users understand and use it. An MVP is the simplest version that can deliver value and support learning from real use. A poster can help test a message.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-9"
         },
         {
           "category": "Assessment",
           "title": "Mini-project and Assessment Criteria",
           "description": "Teams of four to six choose a problem in their field, build a prototype and test one assumption. Submit a one-page analysis, evidence log, prototype and proposed revisions. Each person submits a 90-day learning plan and a short account of their contribution.",
-          "action": "Download PDF",
-          "label": "Available",
           "id": "learn-10"
         },
         {
           "category": "Consultation",
           "title": "Contact the Lecturer",
           "description": "Ask the lecturer about your learning plan or discuss issues that come up during the project.",
-          "label": "Connect on Zalo",
           "id": "consult"
+        },
+        {
+          "id": "outline-3",
+          "title": "Syllabus in three formats",
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "category": "Course information"
         }
       ],
       "tracksTitle": "Practice in Your Field",
-      "tracksIntro": "Choose a problem from your field that you can begin to address with the resources your team has."
+      "tracksIntro": "Choose a problem from your field that you can begin to address with the resources your team has.",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "Vocational, college and university students or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "One session on effective learning and checked use of AI, one on entrepreneurial thinking from a real problem."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "Vocational, college and university students, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Two sessions on effective learning and two on entrepreneurial thinking, with a small project tested with users."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Learning at work and in-house innovation, with a full day on a real improvement project."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+    },
+    "marketing-ban-than": {
+      "id": "marketing-ban-than",
+      "number": "07",
+      "status": "open",
+      "title": "Personal Marketing and Career Exploration",
+      "shortTitle": "Personal Marketing",
+      "subtitle": "Pick an opportunity you would genuinely like to try. Use what you have already done to introduce yourself to the people making the selection, then decide what to work on over the next 30 days.",
+      "description": "A workshop assignment, a class project or a time you helped a team finish its work can all give you something to show. Over two sessions, you will choose relevant experiences, put together an application for one opportunity and revise it after getting feedback.",
+      "category": "Learning and career development",
+      "duration": "8, 16 or 24 periods",
+      "format": "1 to 3 days in person",
+      "method": "Discussion and practice in class",
+      "audienceLabel": "For students, working professionals and companies",
+      "coverImage": "assets/images/course07-cover.webp",
+      "accent": "blue",
+      "tracksTitle": "Choose a practice activity",
+      "tracksIntro": "Each group has a different starting point. Choose an opportunity close to what you are studying or want to try.",
+      "syllabus": {
+        "overview": "Bring an internship posting, a call for project volunteers, an apprenticeship notice or a club application. If you have nothing in mind yet, choose a practice scenario that suits your age and the field you would like to explore.\n\nIn the first session, you will read the brief, look back on what you have done and consider a direction. In the second, you will prepare an application, practise talking about your work and make a 30-day plan to test that direction. The course consists of eight 45-minute periods, with 180 minutes of class time per session, excluding breaks.",
+        "objectives": [
+          "Recognise strengths by looking closely at work you actually did.",
+          "Work out what a reviewer needs to know and choose experiences that answer those questions.",
+          "Use feedback to revise an application and plan a manageable way to explore a career direction."
+        ],
+        "outcomes": [
+          "Explain why you picked an opportunity and what you still need to find out.",
+          "Complete a one-page profile with at least two pieces of evidence, a short introduction and a message or email suited to the recipient.",
+          "Tell an experience in about a minute and answer questions about your own contribution.",
+          "Write a 30-day plan with time set aside, something to share for feedback and a date to revisit your direction."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "Identify an opportunity and choose evidence",
+            "focus": "45 minutes. Pick an opportunity and read its description. Identify two requirements a reviewer could ask you about. 45 minutes. Tell a classmate about a task from school, a workshop or everyday life. Look for details that show your contribution. 45 minutes. Compare the requirements with your evidence. Draft an introduction that shows what you could contribute. 45 minutes. Compare two directions by looking at daily tasks, training requirements and what you want to try. Choose a question you can investigate over the next month.",
+            "output": "A chosen opportunity, two examples of your work and a short introduction.",
+            "duration": "180 minutes"
+          },
+          {
+            "number": 2,
+            "title": "Prepare your application and plan the next 30 days",
+            "focus": "45 minutes. Put the most relevant experience first. Write a message or email that makes clear what you are applying for and why you are getting in touch. 45 minutes. Take turns as applicant and reviewer. Describe one experience, then answer questions about what you decided and did. 45 minutes. Pick something small enough to fit around class. Set dates for a draft, a feedback conversation and a review. 45 minutes. Ask someone to read the file, test the attachment and clear up anything confusing. Write down the first action you will take after class.",
+            "output": "A one-page application, a practice response and a 30-day plan.",
+            "duration": "180 minutes"
+          }
+        ],
+        "teachingApproach": [
+          "Bring one opportunity to class and use it throughout both sessions.",
+          "Take turns as applicant and reviewer to find out what needs more explanation.",
+          "The lecturer adapts the examples to the group, from school activities to internship applications."
+        ],
+        "assessment": [
+          {
+            "name": "Application and practice conversation",
+            "weight": "70 points",
+            "description": "Choose evidence that fits the brief, prepare an application and practise talking about your own work."
+          },
+          {
+            "name": "30-day plan",
+            "weight": "20 points",
+            "description": "Schedule one task, make something and ask for feedback."
+          },
+          {
+            "name": "Revision after feedback",
+            "weight": "10 points",
+            "description": "Show one change in the revised work and explain why you made it."
+          }
+        ],
+        "projectRubric": [
+          {
+            "name": "Fit with the opportunity",
+            "weight": "20%"
+          },
+          {
+            "name": "Evidence and personal contribution",
+            "weight": "25%"
+          },
+          {
+            "name": "Application and communication",
+            "weight": "25%"
+          },
+          {
+            "name": "30-day plan",
+            "weight": "20%"
+          },
+          {
+            "name": "Revision after feedback",
+            "weight": "10%"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "short": "HIGH SCHOOL",
+          "title": "Try a role at school",
+          "subtitle": "Choose a school club, competition or volunteering project.",
+          "task": "Read the call for applicants and find a task you would like to take on.",
+          "workflow": "Pick an example from class or a group activity. Ask a teacher or teammate to read your draft.",
+          "product": "A one-page activity profile and a 30-day plan to try the role.",
+          "tools": "Use the worksheets in Learner Support."
+        },
+        {
+          "short": "VOCATIONAL STUDY",
+          "title": "Show someone how you work",
+          "subtitle": "Use a practical assignment with a finished product or a task your instructor observed.",
+          "task": "Choose an apprenticeship and decide which task to demonstrate.",
+          "workflow": "Explain what you did independently and how you checked quality. Include photos only if you have permission.",
+          "product": "A skills profile, a work sample and a plan to practise one task.",
+          "tools": "Use the worksheets in Learner Support."
+        },
+        {
+          "short": "COLLEGE AND UNIVERSITY",
+          "title": "Find a project to try",
+          "subtitle": "Choose a student group, a department project or a community activity with a specific role.",
+          "task": "Identify a task the organisers need help with and choose one you can take on.",
+          "workflow": "Review past assignments or projects. Pick a piece of work showing your part in it.",
+          "product": "A one-page project profile and a plan to make a sample for feedback.",
+          "tools": "Use the worksheets in Learner Support."
+        },
+        {
+          "short": "INTERNSHIP PREPARATION",
+          "title": "Prepare for a specific role",
+          "subtitle": "Choose an internship posting that explains the work and application requirements.",
+          "task": "Identify two important requirements and work out where you already have evidence.",
+          "workflow": "Prepare a CV and email for the role. Practise talking about something you did and a skill you are developing.",
+          "product": "A one-page CV, an application email, a work sample and a 30-day preparation plan.",
+          "tools": "Use the worksheets in Learner Support."
+        }
+      ],
+      "references": [
+        {
+          "id": "mon07-tai-lieu-tac-gia",
+          "title": "Presenting yourself through what you have done",
+          "type": "Author’s study guide · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A ten-page guide: reading an opportunity, finding evidence, the STAR structure, a short introduction, a one-page profile, an application email, informational interviews and a 30-day plan. Prepared with AI assistance, then reviewed and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "tdmu-tim-viec-cv",
+          "title": "Job search, CV writing and interview answers",
+          "type": "Skills material · PDF",
+          "publisher": "Trường Đại học Thủ Dầu Một",
+          "description": "Student guide to job search, CV writing and interview preparation. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "tnut-ky-nang-mem-phong-van",
+          "title": "Basic Soft Skills, chapter 4",
+          "type": "Textbook · PDF",
+          "publisher": "Trường Đại học Kỹ thuật Công nghiệp, Đại học Thái Nguyên",
+          "description": "Chapter 4 on interview skills. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "cv-therapy",
+          "title": "CV Therapy: a CV writing handbook",
+          "type": "Handbook · PDF",
+          "publisher": "CareerViet · chia sẻ trên trang Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM",
+          "description": "Common CV mistakes and how to fix them, with clear examples. In Vietnamese.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "harvard-resumes-letters",
+          "title": "Resumes and Cover Letters",
+          "type": "Guide · PDF",
+          "publisher": "Mignone Center for Career Success, Harvard University · 2023",
+          "description": "A guide to resumes and cover letters with many student examples.",
+          "access": "For enrolled learners"
+        }
+      ],
+      "support": [
+        {
+          "id": "m7-worksheets",
+          "title": "Worksheets",
+          "category": "Class resources",
+          "description": "Use these worksheets to read a brief, choose evidence, write an application and plan the next 30 days."
+        },
+        {
+          "id": "m7-cases",
+          "title": "Scenarios and a worked example",
+          "category": "Class resources",
+          "description": "Compare four scenarios and read a worked example before writing your own application."
+        },
+        {
+          "id": "consult",
+          "title": "Talk with the lecturer",
+          "category": "Class resources",
+          "description": "When asking for feedback, include the opportunity you chose and say where you are unsure."
+        },
+        {
+          "id": "outline-3",
+          "title": "Syllabus in three formats",
+          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "category": "Course information"
+        },
+        {
+          "id": "m7-rubric",
+          "title": "Self assessment and profile rubric",
+          "description": "Eight behaviours to rate yourself, the profile rubric and one achievement line before and after editing.",
+          "category": "Assessment"
+        }
+      ],
+      "slides": [],
+      "lectureAccess": {
+        "mode": "enrolled_only",
+        "title": "Lectures for enrolled learners",
+        "message": "Use the Google Account you registered with the lecturer to open the materials.",
+        "pendingMessage": "The lecturer will post the lectures here after uploading the materials for the class."
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "High school, vocational, college and university students or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day",
+          "focus": "Two sessions: pick an opportunity and find evidence, then finish your profile and a 30 day plan."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "High school, vocational, college and university students, working professionals or in-house corporate training",
+          "duration": "16 periods · 4 sessions, about 2 days",
+          "focus": "Four sessions from self review to profile, mock interviews and a 30 day plan, revised after feedback."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "24 periods · 6 sessions, about 3 days",
+          "focus": "Employees as brand representatives: introductions, online profiles, expert sharing, with a full day building a real campaign."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     }
   }
 }

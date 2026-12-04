@@ -59,7 +59,7 @@
       {
         "name": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
         "logo": "assets/images/logo-cd-van-hoa-nghe-thuat-tphcm.png",
-        "note": "Đơn vị triển khai Môn 01."
+        "note": "Đơn vị triển khai môn Kỹ năng ứng dụng công nghệ trong thời đại AI."
       },
       {
         "name": "Trường Cao đẳng Kinh tế Kỹ thuật TP.HCM",
@@ -151,7 +151,7 @@
         "sectionIntro": "Chọn nội dung cần xem trong chương trình học.",
         "syllabusIntro": "Mục tiêu, nội dung, phương pháp và yêu cầu đánh giá của môn học.",
         "slidesIntro": "Slide và tài liệu giảng dạy được cập nhật theo từng buổi học.",
-        "referencesIntro": "Nguồn tài liệu công khai để học viên đọc, tra cứu và tải về.",
+        "referencesIntro": "Bạn có thể xem trước miễn phí tài liệu do giảng viên biên soạn. Các tài liệu còn lại dành cho học viên tham gia khóa học và được mở theo email đã đăng ký.",
         "supportIntro": "Công cụ, hướng dẫn thực hành và kênh trao đổi với giảng viên.",
         "emptySlidesTitle": "Bài giảng sẽ được cập nhật",
         "emptySlidesText": "Slide của môn học sẽ được đăng tải tại đây sau khi giảng viên hoàn thiện và sắp xếp theo từng buổi.",
@@ -410,114 +410,45 @@
       "slides": [],
       "references": [
         {
+          "id": "mon01-tai-lieu-tac-gia",
+          "title": "Làm việc cùng AI trong học tập và sáng tạo nghệ thuật",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang đi theo tám buổi học: giới hạn của AI, cách viết brief, kiểm chứng và dùng an toàn, sáng tạo theo chuyên ngành, quy trình và Mini Project. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON01_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
           "id": "unesco-ai-vn",
-          "title": "AI Competency Framework for Students (bản tiếng Việt chính thức)",
+          "title": "Khung năng lực trí tuệ nhân tạo dành cho học sinh",
           "language": "Tiếng Việt",
           "type": "Khung năng lực · PDF",
           "publisher": "UNESCO · 2024",
-          "description": "Bản tiếng Việt chính thức của Khung năng lực AI dành cho học sinh, trình bày các năng lực nền tảng để hiểu, vận dụng và sáng tạo với AI một cách có trách nhiệm. Thay thế bản dịch tham khảo đang liên kết qua Zenodo để ưu tiên nguồn gốc từ UNESCO.",
-          "url": "https://unesdoc.unesco.org/ark:/48223/pf0000393795_vie",
-          "access": "Đọc / tải PDF"
+          "description": "Bản tiếng Việt chính thức. Bốn nhóm năng lực: tư duy lấy con người làm trung tâm, đạo đức AI, kỹ thuật và ứng dụng AI, thiết kế hệ thống AI.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "unesco-framework",
-          "title": "AI Competency Framework for Students",
-          "language": "English",
-          "type": "Framework",
-          "publisher": "UNESCO",
-          "description": "Khung năng lực AI cho người học, trình bày các năng lực theo tư duy lấy con người làm trung tâm, đạo đức AI, kỹ thuật và ứng dụng AI, thiết kế hệ thống AI.",
-          "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
-          "access": "Đọc tài liệu"
-        },
-        {
-          "id": "openai-academy",
-          "title": "Using ChatGPT",
-          "language": "English",
-          "type": "Học liệu trực tuyến",
-          "publisher": "OpenAI Academy",
-          "description": "Tài liệu hướng dẫn từ làm quen, viết yêu cầu, cá nhân hóa ChatGPT đến làm việc với tệp, tìm kiếm và nghiên cứu.",
-          "url": "https://openai.com/academy/using-chatgpt/",
-          "access": "Học trực tuyến"
-        },
-        {
-          "id": "openai-prompt",
-          "title": "Prompt Engineering Best Practices for ChatGPT",
-          "language": "English",
-          "type": "Hướng dẫn",
-          "publisher": "OpenAI Help Center",
-          "description": "Hướng dẫn cách viết yêu cầu rõ ràng, cung cấp bối cảnh và cải thiện kết quả qua nhiều vòng trao đổi.",
-          "url": "https://help.openai.com/en/articles/10032626-prompt-ingineering-best-practices-for-chatgpt",
-          "access": "Đọc hướng dẫn"
-        },
-        {
-          "id": "google-prompting",
-          "title": "Google Prompting Essentials",
-          "language": "English",
-          "type": "Khóa học trực tuyến",
-          "publisher": "Google Skills",
-          "description": "Khóa học về cách thiết kế yêu cầu, cải thiện prompt và ứng dụng AI vào các nhiệm vụ học tập, phân tích và công việc.",
-          "url": "https://www.skills.google/paths/2337",
-          "access": "Xem khóa học"
-        },
-        {
-          "id": "canva-ai",
-          "title": "AI Essentials",
-          "language": "English",
-          "type": "Khóa học trực tuyến",
-          "publisher": "Canva Design School",
-          "description": "Các bài học về phát triển ý tưởng, tạo và biên tập hình ảnh, nội dung và thiết kế với Canva AI.",
-          "url": "https://www.canva.com/design-school/courses/ai-essentials/",
-          "access": "Học trực tuyến"
-        },
-        {
-          "id": "adobe-learn",
-          "title": "Adobe Learn",
-          "language": "English",
-          "type": "Thư viện hướng dẫn",
-          "publisher": "Adobe",
-          "description": "Thư viện bài học và hướng dẫn sử dụng các công cụ sáng tạo, hình ảnh và video của Adobe.",
-          "url": "https://www.adobe.com/learn",
-          "access": "Xem tài liệu"
-        },
-        {
-          "id": "vnies-ai-guide",
-          "title": "Hướng dẫn sử dụng trí tuệ nhân tạo trong dạy và học",
-          "language": "Tiếng Việt",
-          "type": "Tài liệu hướng dẫn · trực tuyến / PDF",
-          "publisher": "Viện Khoa học Giáo dục Việt Nam (VNIES)",
-          "description": "Tài liệu nền tảng về AI và AI tạo sinh, cách ứng dụng trong dạy và học, vai trò của người học, quyền riêng tư dữ liệu và đánh giá minh bạch. Phù hợp tham khảo cho các tiết về khả năng, cách giao nhiệm vụ và sử dụng AI có trách nhiệm; bối cảnh chính là giáo dục.",
-          "url": "https://ai.vnies.edu.vn/",
-          "access": "Đọc trực tuyến / mở tài liệu"
-        },
-        {
-          "id": "unesco-genai-guidance-vn",
+          "id": "unesco-genai-vn",
           "title": "Hướng dẫn về AI tạo sinh trong giáo dục và nghiên cứu",
           "language": "Tiếng Việt",
           "type": "Hướng dẫn quốc tế · PDF",
           "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
-          "description": "Bản tiếng Việt chính thức của hướng dẫn UNESCO về cơ hội và rủi ro của AI tạo sinh, cách tiếp cận lấy con người làm trung tâm, đạo đức, quyền riêng tư dữ liệu và sử dụng phù hợp. Nên đọc chọn lọc ở phần sử dụng AI an toàn, kiểm chứng và trách nhiệm.",
-          "url": "https://unesdoc.unesco.org/ark:/48223/pf0000393269_vie",
-          "access": "Đọc / tải PDF"
+          "description": "Bản tiếng Việt của hướng dẫn UNESCO về cách dùng AI tạo sinh an toàn, có trách nhiệm trong học tập và nghiên cứu.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "unesco-ai-culture-report",
-          "title": "Report of the Independent Expert Group on Artificial Intelligence and Culture",
-          "language": "English",
-          "type": "Báo cáo chuyên đề · PDF",
-          "publisher": "UNESCO · Independent Expert Group on AI and Culture · 2025",
-          "description": "Báo cáo chuyên sâu về AI trong văn hóa và các ngành sáng tạo. Có phần riêng về giáo dục văn hóa trong thời đại AI, tích hợp năng lực AI vào chương trình nghệ thuật, nghề sáng tạo, đa dạng văn hóa, quyền tác giả và rủi ro của việc phụ thuộc quá mức vào tự động hóa. Rất phù hợp với bối cảnh khối Văn hóa Nghệ thuật.",
-          "url": "https://www.unesco.org/sites/default/files/medias/fichiers/2025/09/CULTAI_Report%20of%20the%20Independent%20Expert%20Group%20on%20Artificial%20Intelligence%20and%20Culture%20%28final%20online%20version%29%201.pdf",
-          "access": "Tải PDF miễn phí"
-        },
-        {
-          "id": "creative-genai-scoping-review",
-          "title": "Perceptions and integration of generative artificial intelligence in creative practices and industries: a scoping review and conceptual model",
-          "language": "English",
-          "type": "Bài báo khoa học truy cập mở · PDF",
-          "publisher": "Jack Tsao, Cindy Xinyi Liang, Collier Nogues & Alice Wong · AI & SOCIETY · 2026",
-          "description": "Bài tổng quan phạm vi phân tích 57 nghiên cứu về cách người làm nghề sáng tạo ứng dụng AI tạo sinh trong nghệ thuật thị giác, thiết kế, viết, văn học và nghệ thuật biểu diễn. Hữu ích để thảo luận vai trò của con người trong quá trình sáng tạo, prompt, đánh giá kết quả và giới hạn của AI. Bài được xuất bản trực tuyến ngày 08/10/2025, thuộc tập 41 năm 2026.",
-          "url": "https://doi.org/10.1007/s00146-025-02667-2",
-          "access": "Đọc / tải PDF miễn phí"
+          "id": "rmit-moet-ai-handbook",
+          "title": "Sổ tay hướng dẫn nhà giáo ứng dụng trí tuệ nhân tạo trong giảng dạy và quản lý giáo dục",
+          "language": "Tiếng Việt",
+          "type": "Sổ tay hướng dẫn · PDF",
+          "publisher": "Đại học RMIT Việt Nam và Cục Nhà giáo và Cán bộ quản lý giáo dục, Bộ GD&ĐT · 2026",
+          "description": "Sổ tay tiếng Việt với nhiều ví dụ ứng dụng AI trong lớp học, kèm lưu ý về đạo đức và dữ liệu.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
           "id": "wipo-genai-ip",
@@ -525,91 +456,58 @@
           "language": "English",
           "type": "Hướng dẫn chuyên đề · PDF",
           "publisher": "World Intellectual Property Organization (WIPO) · 2024",
-          "description": "Tài liệu của WIPO trình bày các nguyên tắc và bảng kiểm để nhận diện rủi ro sở hữu trí tuệ khi sử dụng AI tạo sinh. Đặc biệt hữu ích khi học viên dùng hình ảnh tham chiếu, giọng nói, âm nhạc hoặc chất liệu của người khác để tạo sản phẩm. Đây là hướng dẫn quốc tế, không thay thế tư vấn pháp luật Việt Nam.",
-          "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-rn2024-8-en-generative-ai-navigating-intellectual-property.pdf",
-          "access": "Tải PDF miễn phí"
+          "description": "Các rủi ro về sở hữu trí tuệ khi dùng AI tạo sinh và cách giảm thiểu, rất sát với phần kiểm chứng và sử dụng an toàn của môn học.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "adobe-firefly-image-tutorial",
-          "title": "Generate stunning images with prompts and quick edits",
+          "id": "unesco-ai-culture",
+          "title": "Report of the Independent Expert Group on Artificial Intelligence and Culture",
           "language": "English",
-          "type": "Hướng dẫn thực hành · video",
-          "publisher": "Adobe Learn · Adobe Firefly",
-          "description": "Hướng dẫn tạo hình ảnh từ mô tả, cải thiện prompt và chỉnh sửa kết quả bằng công cụ tạo sinh. Phù hợp cho phần thực hành tạo hình ảnh, phát triển ý tưởng và biên tập sản phẩm. Các tính năng có thể thay đổi theo tài khoản và gói dịch vụ.",
-          "url": "https://www.adobe.com/learn/firefly/web/create-stunning-images-gen-ai",
-          "access": "Xem hướng dẫn"
+          "type": "Báo cáo chuyên đề · PDF",
+          "publisher": "UNESCO · 2025",
+          "description": "Báo cáo về tác động của AI đối với văn hóa, nghệ thuật và người sáng tạo, hữu ích cho sinh viên khối Văn hóa Nghệ thuật.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "adobe-firefly-video-guide",
-          "title": "Generate Video FAQ: Text to Video và Image to Video",
-          "language": "Tiếng Việt / English",
-          "type": "Hướng dẫn sử dụng · trực tuyến",
-          "publisher": "Adobe Help Center · Firefly",
-          "description": "Hướng dẫn và giải đáp về tạo video từ câu lệnh hoặc từ hình ảnh. Tài liệu cũng lưu ý người dùng cần có quyền sử dụng hình ảnh tải lên và tính năng có thể khác nhau theo khu vực, loại tài khoản hoặc gói dịch vụ.",
-          "url": "https://helpx.adobe.com/vn_vi/firefly/web/work-with-audio-and-video/work-with-video/about-generate-video.html",
-          "access": "Đọc hướng dẫn"
-        },
-        {
-          "id": "canva-ai-skills-students",
-          "title": "AI Skills for Students",
+          "id": "tsao-2026-genai-creative",
+          "title": "Perceptions and integration of generative AI in creative practices and industries",
           "language": "English",
-          "type": "Khóa học trực tuyến · 7 bài học",
-          "publisher": "Canva Design School",
-          "description": "Khóa học nhập môn dành cho người học, gồm các nội dung về sử dụng AI để phát triển ý tưởng, tạo hình ảnh, kể chuyện bằng hình ảnh và diễn giải dữ liệu. Phù hợp để học viên tự học thêm sau buổi thực hành trên lớp.",
-          "url": "https://www.canva.com/design-school/courses/ai-skills-for-students-course/",
-          "access": "Học trực tuyến"
-        },
-        {
-          "id": "openai-data-controls",
-          "title": "Data Controls in ChatGPT",
-          "language": "English",
-          "type": "Hướng dẫn sử dụng · trực tuyến",
-          "publisher": "OpenAI Help Center",
-          "description": "Giải thích các tùy chọn kiểm soát dữ liệu trong ChatGPT, gồm việc sử dụng nội dung để cải thiện mô hình, lịch sử trò chuyện và các tùy chọn dữ liệu khác. Dùng để minh họa cách xem lại thiết lập quyền riêng tư khi sử dụng ChatGPT; chỉ áp dụng cho ChatGPT, không đại diện cho mọi nền tảng AI.",
-          "url": "https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt",
-          "access": "Đọc hướng dẫn"
-        },
-        {
-          "id": "rmit-ai-handbook-educators-2026",
-          "title": "Sổ tay hướng dẫn nhà giáo ứng dụng Trí tuệ nhân tạo (AI) trong giảng dạy và quản lý giáo dục",
-          "language": "Tiếng Việt",
-          "type": "Sổ tay hướng dẫn · PDF",
-          "publisher": "Đại học RMIT Việt Nam và Cục Nhà giáo và Cán bộ quản lý giáo dục, Bộ Giáo dục và Đào tạo · 2026",
-          "description": "Sổ tay 158 trang, gồm sáu chương về tổng quan AI, kỹ thuật viết câu lệnh, sử dụng AI có trách nhiệm, thiết kế bài dạy, học liệu số như hình ảnh và video, cùng phát triển chuyên môn. Đối tượng chính là nhà giáo và cán bộ quản lý giáo dục; nên xếp vào tài liệu tham khảo mở rộng dành cho giảng viên, không phải tài liệu bắt buộc của học viên.",
-          "url": "https://doi.org/10.5281/zenodo.24089916",
-          "access": "Đọc / tải PDF miễn phí"
+          "type": "Bài báo khoa học truy cập mở · PDF",
+          "publisher": "Tsao, Liang, Nogues và Wong · AI & Society · 2026",
+          "description": "Tổng quan nghiên cứu về cách người làm sáng tạo nhìn nhận và đưa AI tạo sinh vào công việc.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
         {
           "id": "skills",
-          "title": "Skill thực hành AI",
+          "title": "Bộ quy trình thực hành AI",
           "category": "Bộ công cụ",
-          "description": "Các quy trình và bộ skill hỗ trợ tạo video, hình ảnh và nội dung sáng tạo bằng AI.",
-          "status": "coming",
+          "description": "Năm bước làm việc cùng AI khi tạo hình ảnh, video và nội dung, kèm khuôn viết brief và bảng ghi chép quy trình.",
+          "status": "enrolled",
           "label": "Đang cập nhật",
-          "icon": "sparkles",
-          "url": ""
+          "icon": "sparkles"
         },
         {
           "id": "prompts",
           "title": "Thư viện prompt thực hành",
-          "category": "Prompt",
-          "description": "Prompt tạo chuỗi hình ảnh liên tục, duy trì nhân vật nhất quán, phát triển storyboard và kể chuyện bằng hình ảnh.",
-          "status": "coming",
+          "category": "Bộ công cụ",
+          "description": "Câu lệnh mẫu theo nhóm ngành văn hóa nghệ thuật và cách điều chỉnh sau lượt đầu.",
+          "status": "enrolled",
           "label": "Đang cập nhật",
-          "icon": "images",
-          "url": ""
+          "icon": "images"
         },
         {
           "id": "tutorials",
           "title": "Hướng dẫn chuyên sâu",
           "category": "Hướng dẫn",
-          "description": "Các hướng dẫn từng bước để học viên tự thực hành và xử lý những tình huống thường gặp.",
-          "status": "coming",
+          "description": "Kiểm chứng thông tin, bản quyền, quyền sử dụng và cách trình bày sản phẩm cuối khóa.",
+          "status": "enrolled",
           "label": "Đang biên soạn",
-          "icon": "book-open",
-          "url": ""
+          "icon": "book-open"
         },
         {
           "id": "consult",
@@ -618,8 +516,7 @@
           "description": "Trao đổi về nội dung học tập, bài thực hành và tài liệu qua Zalo.",
           "status": "contact",
           "label": "Kết nối qua Zalo",
-          "icon": "message-circle",
-          "url": ""
+          "icon": "message-circle"
         }
       ],
       "tracks": [
@@ -655,7 +552,7 @@
         }
       ],
       "lockedMessage": "Nội dung hiện đang tạm khóa, liên hệ quản trị viên để mở.",
-      "audienceLabel": "Giáo trình được xây dựng dành riêng cho sinh viên khối Văn hóa Nghệ thuật.",
+      "audienceLabel": "Xây dựng riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM, phù hợp với mọi người muốn học cách dùng AI hiệu quả",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Dành cho học viên tham gia học",
@@ -672,12 +569,12 @@
       "description": "Chương trình giúp người học giao tiếp có mục tiêu trong học tập, công việc. Người học rèn cách lắng nghe, đặt câu hỏi, diễn đạt, phản hồi và xử lý những cuộc trao đổi khó thông qua tình huống thực tế.",
       "status": "open",
       "category": "Kỹ năng cá nhân",
-      "duration": "08 tiết · 360 phút",
-      "format": "02 buổi trực tiếp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Thực hành là trọng tâm",
       "coverImage": "assets/images/course-advanced-communication.webp",
       "accent": "blue",
-      "audienceLabel": "Dành cho người học và người đi làm ở nhiều lĩnh vực",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
       "tracksTitle": "Vận dụng trong nhiều bối cảnh",
       "tracksIntro": "Cùng một nền tảng kỹ năng, người học thực hành trong bối cảnh học tập, công việc, dịch vụ và giao tiếp trên môi trường số.",
       "syllabus": {
@@ -806,46 +703,83 @@
       "slides": [],
       "references": [
         {
-          "id": "huit-communication-outline",
-          "title": "Đề cương học phần Kỹ năng giao tiếp",
+          "id": "mon02-tai-lieu-tac-gia",
+          "title": "Giao tiếp có mục tiêu trong học tập và công việc",
           "language": "Tiếng Việt",
-          "type": "Đề cương học phần · PDF",
-          "publisher": "Trường Đại học Công nghiệp Thực phẩm TP.HCM (HUFI, tên gọi trong tài liệu)",
-          "description": "Đề cương công khai trình bày quá trình giao tiếp, phương tiện ngôn ngữ và phi ngôn ngữ, lắng nghe, nói và đặt câu hỏi, khen và phê bình, giao tiếp với khách hàng và giao tiếp liên văn hóa.",
-          "url": "https://foodtech.huit.edu.vn/Upload/file/Chuong%20trinh%20dao%20tao/DE%20CUONG%20RUT%20GON%202020/Nga%CC%80nh%20CNTP_K11/24_%20Ky%20nang%20giao%20tiep.pdf",
-          "access": "Mở / tải PDF"
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang đi theo tám buổi học: bối cảnh và rào cản, lắng nghe chủ động, đặt câu hỏi, diễn đạt, phản hồi theo mô hình SBI, xử lý bất đồng, email và cuộc họp. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON02_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
         },
         {
-          "id": "communication-in-practice",
+          "id": "tnut-ky-nang-mem",
+          "title": "Giáo trình Những kỹ năng mềm cơ bản",
+          "language": "Tiếng Việt",
+          "type": "Giáo trình · PDF",
+          "publisher": "Trường Đại học Kỹ thuật Công nghiệp, Đại học Thái Nguyên",
+          "description": "Đọc chương 1 về kỹ năng giao tiếp và chương 2 về kỹ năng lắng nghe.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "kgc-tam-ly-giao-tiep",
+          "title": "Tài liệu giảng dạy môn Tâm lý giao tiếp ứng xử",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu giảng dạy · PDF",
+          "publisher": "Phạm Văn Tuấn",
+          "description": "Chương 2 trình bày các kỹ năng giao tiếp cơ bản như tạo ấn tượng ban đầu và lắng nghe.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "vbsp-giao-tiep-ung-xu",
+          "title": "Bài 4. Kỹ năng giao tiếp ứng xử",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu đào tạo · PDF",
+          "publisher": "Ngân hàng Chính sách xã hội Việt Nam · 2024",
+          "description": "Tài liệu đào tạo ngắn về quá trình giao tiếp, phản hồi và ứng xử trong công việc.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "umn-communication-practice",
           "title": "Communication in Practice",
           "language": "English",
-          "type": "Open textbook · PDF",
+          "type": "Giáo trình mở · PDF",
           "publisher": "Jeremy Rose · University of Minnesota Libraries Publishing · 2025",
-          "description": "Giáo trình mở về giao tiếp, lắng nghe, ngôn ngữ, giao tiếp phi ngôn ngữ, thuyết phục, nói trước công chúng, giao tiếp liên văn hóa, giao tiếp nhóm và xung đột. Trang sách có lựa chọn tải PDF miễn phí.",
-          "url": "https://open.lib.umn.edu/commpractice/",
-          "access": "Tải PDF miễn phí"
+          "description": "Giáo trình mở về giao tiếp trong thực tế. Tải bản PDF miễn phí từ trang sách.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "touro-interpersonal-communication",
+          "id": "touro-interpersonal",
           "title": "Interpersonal Communication",
           "language": "English",
-          "type": "Open textbook · PDF",
+          "type": "Giáo trình mở · PDF",
           "publisher": "Gena Bardwell và cộng sự · Open Touro · 2020",
-          "description": "Giáo trình mở gồm các nội dung về giao tiếp liên cá nhân, nhận thức, giao tiếp bằng lời và phi ngôn ngữ, lắng nghe, quan hệ và giao tiếp nhóm nhỏ. Có thể tải toàn văn hoặc từng chương.",
-          "url": "https://touroscholar.touro.edu/opentextbooks/1/",
-          "access": "Đọc / tải tài liệu"
+          "description": "Giáo trình mở về giao tiếp giữa các cá nhân, có phần lắng nghe và xử lý xung đột.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
+        {
+          "id": "outline-3",
+          "title": "Đề cương ba mức thời lượng",
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "category": "Thông tin môn học",
+          "status": "enrolled"
+        },
         {
           "id": "comm-1",
           "title": "Đánh giá năng lực giao tiếp trước và sau khóa học",
           "category": "Đánh giá",
           "description": "Phiếu tự đánh giá và bài mô phỏng quan sát được, dùng để so sánh tiến bộ đầu vào và cuối khóa.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-diagnostic.pdf",
           "action": "Tải phiếu đánh giá"
         },
         {
@@ -853,10 +787,9 @@
           "title": "Sổ tay thực hành 8 tiết",
           "category": "Sổ tay học tập",
           "description": "Tóm tắt hoạt động từng tiết, cách tổ chức thực hành và phần ghi chép sau mỗi buổi.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-eight-session-workbook.pdf",
           "action": "Tải sổ tay"
         },
         {
@@ -864,10 +797,9 @@
           "title": "Bộ tình huống thực hành giao tiếp",
           "category": "Tình huống",
           "description": "Mười tình huống dùng cho đóng vai, phân tích và trao đổi trong học tập, công việc và dịch vụ.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-scenario-bank.pdf",
           "action": "Tải bộ tình huống"
         },
         {
@@ -875,10 +807,9 @@
           "title": "Công cụ lắng nghe và đặt câu hỏi",
           "category": "Công cụ",
           "description": "Khung nghe, phản ánh, hỏi làm rõ và xác nhận thông tin trước khi đưa ra kết luận.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-listening-questioning.pdf",
           "action": "Tải công cụ"
         },
         {
@@ -886,10 +817,9 @@
           "title": "Phản hồi xây dựng và xử lý cuộc trao đổi khó",
           "category": "Thực hành",
           "description": "Hướng dẫn chuẩn bị góp ý, tiếp nhận phản hồi và thống nhất bước xử lý khi có bất đồng.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-feedback-difficult-talks.pdf",
           "action": "Tải tài liệu"
         },
         {
@@ -897,10 +827,9 @@
           "title": "Giao tiếp qua email, tin nhắn và cuộc họp",
           "category": "Công cụ",
           "description": "Bảng chọn kênh, mẫu email, mẫu tin nhắn cập nhật và cách xác nhận kết luận sau cuộc họp.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-digital-channels.pdf",
           "action": "Tải hướng dẫn"
         },
         {
@@ -908,10 +837,9 @@
           "title": "Mini Project và tiêu chí đánh giá",
           "category": "Đánh giá",
           "description": "Đề bài thực hành tổng hợp, sản phẩm cần nộp và rubric đánh giá đã công bố.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-mini-project.pdf",
           "action": "Tải đề bài"
         },
         {
@@ -919,10 +847,9 @@
           "title": "Kế hoạch rèn luyện giao tiếp trong 14 ngày",
           "category": "Tự học",
           "description": "Lịch thực hành ngắn để chuyển kỹ năng đã học thành hành vi trong tình huống thật.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/communication-14-day-practice-plan.pdf",
           "action": "Tải kế hoạch"
         },
         {
@@ -932,8 +859,7 @@
           "description": "Trao đổi về tình huống giao tiếp, cách vận dụng kỹ năng hoặc nội dung cần hướng dẫn thêm qua Zalo.",
           "status": "contact",
           "label": "Kết nối qua Zalo",
-          "icon": "message-circle",
-          "url": ""
+          "icon": "message-circle"
         }
       ],
       "tracks": [
@@ -974,7 +900,31 @@
         "title": "Dành cho học viên tham gia học",
         "message": "Chỉ học viên tham gia học mới được xem nội dung bài giảng. Sau khi bài giảng được hoàn thiện và cập nhật, giảng viên sẽ thông báo cách truy cập cho từng lớp.",
         "action": "Trao đổi với giảng viên"
-      }
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Tám chủ đề cốt lõi gói trong hai buổi: lắng nghe, đặt câu hỏi, diễn đạt, phản hồi và giao tiếp qua email, cuộc họp."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Bốn buổi, mỗi buổi một nhóm kỹ năng, có thời gian luyện lại sau phản hồi và một mini project hoàn chỉnh."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Hai ngày học theo tình huống của doanh nghiệp và một ngày xử lý trọn vẹn một tình huống giao tiếp thật."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "teamwork",
@@ -985,12 +935,12 @@
       "description": "Chương trình giúp người học tổ chức và phối hợp công việc trong nhóm. Người học rèn cách thống nhất mục tiêu, phân công, lập kế hoạch, theo dõi tiến độ, ra quyết định và xử lý bất đồng thông qua nhiệm vụ thực tế.",
       "status": "open",
       "category": "Kỹ năng hợp tác",
-      "duration": "08 tiết · 360 phút",
-      "format": "02 buổi trực tiếp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Thực hành theo nhóm",
       "coverImage": "assets/images/course-teamwork.webp",
       "accent": "green",
-      "audienceLabel": "Dành cho người học và người đi làm ở nhiều lĩnh vực",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
       "tracksTitle": "Vận dụng trong nhiều môi trường",
       "tracksIntro": "Các nguyên tắc làm việc nhóm được thực hành trong nhóm dự án, nhóm vận hành, nhóm học tập và hoạt động cộng đồng.",
       "syllabus": {
@@ -1119,76 +1069,73 @@
       "slides": [],
       "references": [
         {
-          "id": "ufm-teamwork-text",
-          "title": "Kỹ năng thuyết trình và làm việc nhóm",
+          "id": "mon03-tai-lieu-tac-gia",
+          "title": "Tổ chức và phối hợp công việc trong nhóm",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang: các giai đoạn phát triển nhóm, mục tiêu SMART và thỏa thuận làm việc, ma trận RACI, theo dõi tiến độ, họp nhóm, ra quyết định, xử lý xung đột và nhìn lại sau hoạt động. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON03_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
+          "id": "ufm-thuyet-trinh-lam-viec-nhom",
+          "title": "Bài giảng Kỹ năng thuyết trình và làm việc nhóm",
           "language": "Tiếng Việt",
           "type": "Bài giảng · PDF",
-          "publisher": "Bộ môn Kỹ năng mềm · Trường Đại học Tài chính – Marketing · 2020",
-          "description": "Tài liệu có chương riêng về làm việc nhóm, mục tiêu chung, các giai đoạn phát triển nhóm, vai trò, phân công công việc và giải quyết xung đột.",
-          "url": "https://thuvien.kgc.edu.vn/bitstream/123456789/2684/1/2.%20B%C3%A0i%20gi%E1%BA%A3ng_%20K%E1%BB%B9%20n%C4%83ng%20thuy%E1%BA%BFt%20tr%C3%ACnh%20v%C3%A0%20l%C3%A0m%20vi%E1%BB%87c%20nh%C3%B3m_1396936.pdf",
-          "access": "Tải PDF"
+          "publisher": "Bộ môn Kỹ năng mềm · Trường Đại học Tài chính Marketing · 2020",
+          "description": "Bài giảng tiếng Việt có phần làm việc nhóm với ví dụ dành cho sinh viên.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "iuh-teamwork-outline",
-          "title": "Đề cương chi tiết học phần Kỹ năng làm việc nhóm",
+          "id": "tdmu-lam-viec-nhom",
+          "title": "Chuyên đề 4: Kỹ năng làm việc nhóm hiệu suất cao",
           "language": "Tiếng Việt",
-          "type": "Đề cương học phần · PDF",
-          "publisher": "Trường Đại học Công nghiệp TP.HCM · 2018",
-          "description": "Đề cương học phần 2 tín chỉ, gồm lý thuyết và thực hành. Nội dung đề cập hình thành nhóm, thiết lập mục tiêu, lập kế hoạch, tổ chức, điều hành, kiểm soát và làm việc nhóm trực tuyến.",
-          "url": "https://ce.iuh.edu.vn/Upload/Files/de-cuong-chi-tiet-hoc-phan-nganh-ktxd-2018.pdf",
-          "access": "Mở / tải PDF"
+          "type": "Chuyên đề kỹ năng · PDF",
+          "publisher": "Trường Đại học Thủ Dầu Một",
+          "description": "Khái niệm nhóm, lợi ích của làm việc nhóm trong học tập và các kỹ năng nền tảng.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "openlearn-working-teams",
-          "title": "Working in groups and teams",
-          "language": "English",
-          "type": "Khóa học miễn phí · Tài liệu trực tuyến",
-          "publisher": "The Open University · OpenLearn",
-          "description": "Khóa học miễn phí về thành lập nhóm, vai trò, các giai đoạn phát triển, mục tiêu, phân công, quản lý xung đột và đánh giá kết quả. Có thể đọc trực tuyến hoặc tải bản Word, PDF và EPUB để học ngoại tuyến.",
-          "url": "https://www.open.edu/openlearn/money-business/leadership-management/working-groups-and-teams/content-section-0",
-          "access": "Học / tải tài liệu"
+          "id": "hust-lam-viec-nhom",
+          "title": "Bài 3. Kỹ năng làm việc nhóm",
+          "language": "Tiếng Việt",
+          "type": "Bài giảng · PDF",
+          "publisher": "Lê Thanh Hương · Trường Đại học Bách khoa Hà Nội · 2020",
+          "description": "Bài giảng ngắn gọn về làm việc nhóm với ví dụ từ môi trường kỹ thuật.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "uwaterloo-teamwork",
-          "title": "Teamwork Skills: Being an Effective Group Member",
+          "id": "openstax-ob-teams",
+          "title": "Organizational Behavior, chương 9 và 10",
           "language": "English",
-          "type": "Hướng dẫn thực hành",
-          "publisher": "Centre for Teaching Excellence · University of Waterloo",
-          "description": "Hướng dẫn về giao tiếp, trách nhiệm, phản hồi, ra quyết định, quản lý xung đột và tự đánh giá trong hoạt động nhóm.",
-          "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/teamwork-skills-being-effective-group-member",
-          "access": "Đọc hướng dẫn"
-        },
-        {
-          "id": "uwaterloo-meetings",
-          "title": "Meeting Strategies for Group Work",
-          "language": "English",
-          "type": "Hướng dẫn thực hành",
-          "publisher": "Centre for Teaching Excellence · University of Waterloo",
-          "description": "Hướng dẫn chuẩn bị, điều phối và kết thúc cuộc họp nhóm; có nội dung về vai trò, chương trình họp, ghi nhận quyết định và giao việc.",
-          "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/meeting-strategies-group-work",
-          "access": "Đọc hướng dẫn"
-        },
-        {
-          "id": "uwaterloo-assessment",
-          "title": "Methods for Assessing Group Work",
-          "language": "English",
-          "type": "Hướng dẫn đánh giá",
-          "publisher": "Centre for Teaching Excellence · University of Waterloo",
-          "description": "Trình bày cách đánh giá sản phẩm và quá trình làm việc nhóm, kết hợp quan sát của giảng viên, tự đánh giá và đánh giá đồng đẳng.",
-          "url": "https://uwaterloo.ca/centre-for-teaching-excellence/catalogs/tip-sheets/methods-assessing-group-work",
-          "access": "Đọc hướng dẫn"
+          "type": "Giáo trình mở · PDF",
+          "publisher": "OpenStax · Black, Bright và cộng sự · 2019",
+          "description": "Chương 9 về quan hệ trong nhóm và giữa các nhóm, chương 10 về quản lý đội làm việc. Giáo trình mở, giấy phép CC BY 4.0. Tải miễn phí bản PDF trên trang OpenStax.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
+        {
+          "id": "outline-3",
+          "title": "Đề cương ba mức thời lượng",
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "category": "Thông tin môn học",
+          "status": "enrolled"
+        },
         {
           "id": "team-1",
           "title": "Đánh giá năng lực làm việc nhóm trước và sau khóa học",
           "category": "Đánh giá",
           "description": "Phiếu tự đánh giá và nhiệm vụ nhóm ngắn, dùng để so sánh cách phối hợp ở đầu và cuối khóa.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-diagnostic.pdf",
           "action": "Tải phiếu đánh giá"
         },
         {
@@ -1196,10 +1143,9 @@
           "title": "Sổ tay thực hành 8 tiết",
           "category": "Sổ tay học tập",
           "description": "Tóm tắt hoạt động từng tiết, cách tổ chức nhóm và phiếu nhìn lại sau mỗi hoạt động.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-eight-session-workbook.pdf",
           "action": "Tải sổ tay"
         },
         {
@@ -1207,10 +1153,9 @@
           "title": "Mẫu thỏa thuận làm việc nhóm",
           "category": "Công cụ tổ chức",
           "description": "Biểu mẫu thống nhất mục tiêu, phạm vi, vai trò, nguyên tắc phối hợp và cách xử lý vấn đề.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-charter-template.pdf",
           "action": "Tải mẫu thỏa thuận"
         },
         {
@@ -1218,10 +1163,9 @@
           "title": "Bảng phân công và theo dõi tiến độ",
           "category": "Công cụ quản lý",
           "description": "Mẫu theo dõi đầu việc, người phụ trách, thời hạn, trạng thái và nhật ký quyết định.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-task-board.pdf",
           "action": "Tải bảng theo dõi"
         },
         {
@@ -1229,10 +1173,9 @@
           "title": "Bộ tình huống thực hành làm việc nhóm",
           "category": "Tình huống",
           "description": "Mười tình huống về mục tiêu, phân công, trễ hạn, bất đồng, bàn giao và đánh giá sau dự án.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-scenario-bank.pdf",
           "action": "Tải bộ tình huống"
         },
         {
@@ -1240,10 +1183,9 @@
           "title": "Hướng dẫn họp nhóm, ra quyết định và bàn giao",
           "category": "Công cụ phối hợp",
           "description": "Mẫu chương trình họp, cách ghi nhận quyết định và checklist bàn giao công việc.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-meetings-decisions-handover.pdf",
           "action": "Tải hướng dẫn"
         },
         {
@@ -1251,10 +1193,9 @@
           "title": "Mini Project và tiêu chí đánh giá",
           "category": "Đánh giá",
           "description": "Đề bài nhóm, sản phẩm cần bàn giao và rubric đánh giá kết quả lẫn quá trình phối hợp.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-mini-project.pdf",
           "action": "Tải đề bài"
         },
         {
@@ -1262,10 +1203,9 @@
           "title": "Phiếu đánh giá đồng đẳng và nhìn lại nhóm",
           "category": "Đánh giá",
           "description": "Phiếu ghi nhận đóng góp, nhìn lại quá trình và thống nhất việc cần cải thiện.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-peer-review-retrospective.pdf",
           "action": "Tải phiếu đánh giá"
         },
         {
@@ -1273,10 +1213,9 @@
           "title": "Kế hoạch cải thiện cách làm việc nhóm trong 14 ngày",
           "category": "Tự học",
           "description": "Lịch thực hành để nhóm duy trì các quy tắc phối hợp sau khi kết thúc khóa học.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/teamwork-14-day-improvement.pdf",
           "action": "Tải kế hoạch"
         },
         {
@@ -1286,8 +1225,7 @@
           "description": "Trao đổi về cách tổ chức nhóm, phân công, phối hợp và xử lý tình huống thực tế qua Zalo.",
           "status": "contact",
           "label": "Kết nối qua Zalo",
-          "icon": "message-circle",
-          "url": ""
+          "icon": "message-circle"
         }
       ],
       "tracks": [
@@ -1328,7 +1266,31 @@
         "title": "Dành cho học viên tham gia học",
         "message": "Chỉ học viên tham gia học mới được xem nội dung bài giảng. Sau khi bài giảng được hoàn thiện và cập nhật, giảng viên sẽ thông báo cách truy cập cho từng lớp.",
         "action": "Trao đổi với giảng viên"
-      }
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Hai buổi từ thỏa thuận nhóm, phân công, theo dõi tiến độ đến họp, ra quyết định và một mini project."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Bốn buổi với một dự án nhóm xuyên suốt, có đánh giá đồng đẳng và nhìn lại sau hoạt động."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Hai ngày học theo đúng nhóm làm việc của phòng ban và một ngày cùng thực hiện một dự án thật của đơn vị."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "presentation-negotiation",
@@ -1339,8 +1301,8 @@
       "description": "Bạn sẽ thử thuyết phục một doanh nghiệp tài trợ cho ngày hội nghề nghiệp, sau đó thương lượng về ngân sách, gian hàng và quyền lợi truyền thông.",
       "status": "open",
       "category": "Kỹ năng nghề nghiệp",
-      "duration": "360 phút, gồm thời gian nghỉ",
-      "format": "02 buổi trực tiếp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Thực hành theo tình huống",
       "coverImage": "assets/images/course-presentation-negotiation.webp",
       "accent": "orange",
@@ -1409,30 +1371,102 @@
       "slides": [],
       "references": [
         {
-          "id": "reading-04",
-          "title": "Hướng dẫn đọc tài liệu tham khảo",
+          "id": "mon04-tai-lieu-tac-gia",
+          "title": "Thuyết trình đề xuất và đàm phán thương mại",
           "language": "Tiếng Việt",
-          "type": "Hướng dẫn đọc",
-          "publisher": "Thanh Đoàn",
-          "description": "Chương 6. Sáng tạo IMC và Chương 11. Bán hàng cá nhân. Có câu hỏi tự kiểm tra.",
-          "url": "assets/resources/MON04_HUONG_DAN_DOC.pdf",
-          "access": "Mở hướng dẫn đọc"
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 11 trang: người ra quyết định, giá trị đề xuất, bằng chứng, bài nói ba phút, hỏi đáp; lập trường và lợi ích, giới hạn và phương án thay thế, nhượng bộ có điều kiện, email xác nhận. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON04_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
+          "id": "mpi-dam-phan-hop-dong",
+          "title": "Chuyên đề Đàm phán và ký kết hợp đồng",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu đào tạo · PDF",
+          "publisher": "Cục Phát triển doanh nghiệp, Bộ Kế hoạch và Đầu tư · Nguyễn Ngọc Điệp · 2012",
+          "description": "Tài liệu đào tạo cho doanh nghiệp nhỏ và vừa: những vấn đề cơ bản của đàm phán, các giai đoạn đàm phán và ký kết hợp đồng.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "vhu-ky-nang-thuyet-trinh",
+          "title": "Kỹ năng thuyết trình",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu môn học · PDF",
+          "publisher": "Nguyễn Đông Triều · Trường Đại học Văn Hiến",
+          "description": "Chuẩn bị theo người nghe, cấu trúc bài nói, slide, kiểm soát lo lắng và trả lời câu hỏi.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "huit-dien-dat-thuyet-trinh",
+          "title": "Kỹ năng diễn đạt ý tưởng và thuyết trình trong công việc",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu kỹ năng · PDF",
+          "publisher": "Trường Đại học Công Thương TP.HCM",
+          "description": "Cách mở đầu và kết thúc, xây dựng dàn bài và các phương pháp diễn đạt, kèm bài tập thực hành.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "openstax-marketing-imc",
+          "title": "Principles of Marketing, chương 13 và 15",
+          "language": "English",
+          "type": "Giáo trình mở · PDF",
+          "publisher": "OpenStax · Albrecht, Green và Hoffman · 2023",
+          "description": "Chương 13 về truyền thông marketing tích hợp, chương 15 về bán hàng cá nhân. Giáo trình mở, giấy phép CC BY 4.0. Tải miễn phí bản PDF trên trang OpenStax.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "openstax-ob-negotiation",
+          "title": "Organizational Behavior, chương 14",
+          "language": "English",
+          "type": "Giáo trình mở · PDF",
+          "publisher": "OpenStax · Black, Bright và cộng sự · 2019",
+          "description": "Chương 14 về xung đột và đàm phán trong tổ chức. Giáo trình mở, giấy phép CC BY 4.0. Tải miễn phí bản PDF trên trang OpenStax.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
         {
           "id": "outline-04",
-          "title": "Đề cương môn học",
+          "title": "Đề cương ba mức thời lượng",
           "category": "Thông tin môn học",
-          "description": "Chuẩn đầu ra, kế hoạch hai buổi và tiêu chí chấm.",
-          "status": "ready"
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "status": "enrolled"
         },
         {
           "id": "case-04",
           "title": "Tình huống và phiếu thực hành",
           "category": "Bài tập tình huống",
           "description": "Chuẩn bị bài nói, phiếu thương lượng và xác nhận kết quả.",
-          "status": "ready"
+          "status": "enrolled"
+        },
+        {
+          "id": "self-04",
+          "title": "Phiếu tự đánh giá đầu và cuối khóa",
+          "description": "Mười ba hành vi về thuyết trình và đàm phán, chấm theo thang 1 đến 4.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "rubric-04",
+          "title": "Tiêu chí chấm và bài mẫu",
+          "description": "Bảng tiêu chí ba mức, phần mở đầu mẫu và bản xác nhận kết quả đàm phán mẫu.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "practice-04",
+          "title": "Kế hoạch luyện tập 14 ngày",
+          "description": "Mỗi ngày một việc nhỏ khoảng 15 phút để giữ kỹ năng sau khóa học.",
+          "category": "Sau khóa học",
+          "status": "enrolled"
         },
         {
           "id": "consult",
@@ -1451,7 +1485,31 @@
         "message": "Giảng viên sẽ cập nhật bài giảng và thông báo cách truy cập cho từng lớp.",
         "action": "Trao đổi với giảng viên"
       },
-      "audienceLabel": "Dành cho sinh viên"
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Sinh viên cao đẳng, đại học, sinh viên trung cấp và cao đẳng nghề khối kinh tế hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Một buổi thuyết trình đề xuất và một buổi đàm phán, đi theo cùng một tình huống tài trợ hoặc hợp tác."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Sinh viên cao đẳng, đại học, sinh viên trung cấp và cao đẳng nghề khối kinh tế, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Hai buổi cho thuyết trình, hai buổi cho đàm phán, có quay video, xem lại và mô phỏng nhiều vòng."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Hai ngày luyện trình bày và đàm phán theo tình huống của doanh nghiệp, ngày thứ ba thực hiện một đề xuất và một cuộc thương lượng thật."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "critical-thinking",
@@ -1462,8 +1520,8 @@
       "description": "Một hội thảo có 200 lượt đăng ký nhưng chỉ 70 người đến. Bạn sẽ kiểm tra những cách giải thích khác nhau, rồi đề xuất một cách xử lý có thể thử và đo được.",
       "status": "open",
       "category": "Tư duy và Giải quyết vấn đề",
-      "duration": "360 phút, gồm thời gian nghỉ",
-      "format": "02 buổi trực tiếp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Thực hành theo tình huống",
       "coverImage": "assets/images/course-critical-thinking.webp",
       "accent": "purple",
@@ -1532,30 +1590,102 @@
       "slides": [],
       "references": [
         {
-          "id": "reading-05",
-          "title": "Hướng dẫn đọc tài liệu tham khảo",
+          "id": "mon05-tai-lieu-tac-gia",
+          "title": "Kiểm tra bằng chứng và xử lý vấn đề có căn cứ",
           "language": "Tiếng Việt",
-          "type": "Hướng dẫn đọc",
-          "publisher": "Thanh Đoàn",
-          "description": "Bài 3. Thu thập và đánh giá dữ liệu thứ cấp và Bài 8. Phân tích dữ liệu. Có câu hỏi tự kiểm tra.",
-          "url": "assets/resources/MON05_HUONG_DAN_DOC.pdf",
-          "access": "Mở hướng dẫn đọc"
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang dùng tình huống hội thảo: tách kết luận, bằng chứng và giả định, kiểm tra nguồn và mẫu số, phát biểu vấn đề, giả thuyết nguyên nhân, ma trận quyết định và kế hoạch theo dõi. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON05_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
+          "id": "hue-tu-duy-phan-bien",
+          "title": "Kỹ năng tư duy phản biện",
+          "language": "Tiếng Việt",
+          "type": "Sách · PDF",
+          "publisher": "Lê Thanh Sơn (chủ biên), Đoàn Đức Lương · NXB Đại học Huế · 2018",
+          "description": "Sách tiếng Việt về tư duy phản biện, logic và vận dụng vào giải quyết vấn đề. Đọc chương 3.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "dinh-quynh-ha-2024",
+          "title": "Phát triển tư duy phản biện cho sinh viên trong giáo dục đại học",
+          "language": "Tiếng Việt",
+          "type": "Bài báo khoa học · PDF",
+          "publisher": "Đinh Thị Quỳnh Hà · Tạp chí Khoa học Giáo dục Việt Nam · 2024",
+          "description": "Bài báo về khái niệm tư duy phản biện và cách phát triển kỹ năng này ở bậc đại học.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "pham-hong-long-2024",
+          "title": "Giải pháp đẩy mạnh giáo dục tư duy phản biện cho sinh viên trong các trường đại học",
+          "language": "Tiếng Việt",
+          "type": "Bài báo khoa học · PDF",
+          "publisher": "Phạm Hồng Long và cộng sự · Tạp chí Thiết bị Giáo dục · 2024",
+          "description": "Thực trạng và giải pháp rèn tư duy phản biện cho sinh viên Việt Nam.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "openstax-college-success-thinking",
+          "title": "College Success, chương 7",
+          "language": "English",
+          "type": "Giáo trình mở · PDF",
+          "publisher": "OpenStax · Amy Baldwin · 2020",
+          "description": "Chương 7 về tư duy, đặc biệt mục 7.4 tư duy phản biện và 7.5 giải quyết vấn đề. Giáo trình mở, giấy phép CC BY 4.0. Tải miễn phí bản PDF trên trang OpenStax.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "van-cleave-logic",
+          "title": "Introduction to Logic and Critical Thinking",
+          "language": "English",
+          "type": "Giáo trình mở · PDF",
+          "publisher": "Matthew J. Van Cleave · bản thứ hai",
+          "description": "Giáo trình mở về nhận diện và đánh giá lập luận. Giấy phép CC BY 4.0, tải bản PDF từ trang sách.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
         {
           "id": "outline-05",
-          "title": "Đề cương môn học",
+          "title": "Đề cương ba mức thời lượng",
           "category": "Thông tin môn học",
-          "description": "Chuẩn đầu ra, kế hoạch hai buổi và tiêu chí chấm.",
-          "status": "ready"
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "status": "enrolled"
         },
         {
           "id": "case-05",
           "title": "Tình huống và phiếu thực hành",
           "category": "Bài tập tình huống",
           "description": "Đọc số liệu hội thảo, kiểm tra lập luận và đề xuất cách xử lý.",
-          "status": "ready"
+          "status": "enrolled"
+        },
+        {
+          "id": "self-05",
+          "title": "Phiếu tự đánh giá đầu và cuối khóa",
+          "description": "Mười hai hành vi về phản biện và xử lý vấn đề, chấm theo thang 1 đến 4.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "rubric-05",
+          "title": "Tiêu chí chấm và đề xuất mẫu",
+          "description": "Bảng tiêu chí ba mức và một đề xuất xử lý vấn đề một trang làm mẫu.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "practice-05",
+          "title": "Kế hoạch luyện tập 14 ngày",
+          "description": "Tạo thói quen kiểm tra bằng chứng và xử lý vấn đề có căn cứ.",
+          "category": "Sau khóa học",
+          "status": "enrolled"
         },
         {
           "id": "consult",
@@ -1574,7 +1704,31 @@
         "message": "Giảng viên sẽ cập nhật bài giảng và thông báo cách truy cập cho từng lớp.",
         "action": "Trao đổi với giảng viên"
       },
-      "audienceLabel": "Dành cho sinh viên"
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Một buổi kiểm tra lập luận và bằng chứng, một buổi chẩn đoán và xử lý vấn đề, đi theo cùng một tình huống."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Bốn buổi có thêm ngụy biện, đánh giá nguồn tin, kiểm tra nội dung do AI tạo ra và một đề xuất có phản biện chéo."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Hai ngày rèn phản biện và xử lý vấn đề với dữ liệu của doanh nghiệp, ngày thứ ba giải quyết một vấn đề thật của bộ phận."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "effective-learning-entrepreneurship",
@@ -1585,12 +1739,12 @@
       "description": "Bạn sẽ tập tự học, sắp xếp thời gian và giữ tập trung. Sau đó, bạn cùng nhóm tìm hiểu một vấn đề thực tế, làm mẫu thử và sửa ý tưởng dựa trên phản hồi.",
       "status": "open",
       "category": "Học tập và phát triển nghề nghiệp",
-      "duration": "8 tiết (360 phút)",
-      "format": "2 buổi học trực tiếp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Kết hợp trao đổi và thực hành",
       "coverImage": "assets/images/course06-cover.webp",
       "accent": "blue",
-      "audienceLabel": "Dành cho học sinh trung cấp và sinh viên cao đẳng",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
       "tracksTitle": "Vận dụng theo ngành học",
       "tracksIntro": "Chọn một vấn đề gần với ngành mình học và có thể thử giải quyết bằng những gì nhóm đang có.",
       "syllabus": {
@@ -1722,86 +1876,93 @@
       "slides": [],
       "references": [
         {
-          "id": "retrieval-science",
-          "title": "The science of effective learning with spacing and retrieval practice",
-          "language": "Tiếng Anh",
-          "type": "Tổng quan nghiên cứu",
-          "publisher": "Carpenter và cộng sự, Nature Reviews Psychology (2022)",
-          "description": "Bài tổng quan về cách tự nhớ lại và ôn giãn cách giúp việc học hiệu quả hơn. Trang bài báo có thể yêu cầu quyền truy cập.",
-          "url": "https://doi.org/10.1038/s44159-022-00089-1",
-          "access": "Mở tài liệu"
+          "id": "mon06-tai-lieu-tac-gia",
+          "title": "Học cho hiệu quả và bắt đầu từ một vấn đề thật",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang: mục tiêu 30, 60, 90 ngày, tự kiểm tra và ôn giãn cách, dùng AI có kiểm chứng, khung EntreComp, phỏng vấn người dùng, đề xuất giá trị và mẫu thử. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON06_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
         },
         {
-          "id": "retrieval-guide",
-          "title": "Hướng dẫn thực hành tự nhớ lại",
-          "language": "Tiếng Anh",
-          "type": "Hướng dẫn thực hành (PDF)",
+          "id": "de-an-1665-khoi-nghiep",
+          "title": "Tài liệu tham khảo về hỗ trợ khởi nghiệp",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu tham khảo · PDF",
+          "publisher": "Tổ công tác Đề án 1665 · Bộ Giáo dục và Đào tạo",
+          "description": "Bộ tài liệu thuộc Đề án hỗ trợ học sinh, sinh viên khởi nghiệp, giúp nắm quy trình khởi sự và khởi nghiệp đổi mới sáng tạo.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "unesco-genai-vn",
+          "title": "Hướng dẫn về AI tạo sinh trong giáo dục và nghiên cứu",
+          "language": "Tiếng Việt",
+          "type": "Hướng dẫn quốc tế · PDF",
+          "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
+          "description": "Dùng cho buổi 4: cách kiểm tra thông tin khi học cùng AI.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "retrieval-practice-guide",
+          "title": "Retrieval Practice Guide",
+          "language": "English",
+          "type": "Hướng dẫn thực hành · PDF",
           "publisher": "RetrievalPractice.org",
-          "description": "Hướng dẫn tự kiểm tra sau khi học, đối chiếu câu trả lời và sửa những chỗ còn sai.",
-          "url": "https://pdf.retrievalpractice.org/RetrievalPracticeGuide.pdf",
-          "access": "Mở tài liệu"
+          "description": "Hướng dẫn ngắn về luyện tập truy xuất, tức tự nhớ lại thay vì đọc lại.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
           "id": "spacing-guide",
-          "title": "Hướng dẫn ôn giãn cách",
-          "language": "Tiếng Anh",
-          "type": "Hướng dẫn thực hành (PDF)",
+          "title": "Spacing Guide",
+          "language": "English",
+          "type": "Hướng dẫn thực hành · PDF",
           "publisher": "RetrievalPractice.org",
-          "description": "Gợi ý cách chia nội dung thành nhiều lượt ôn thay vì dồn vào một lần.",
-          "url": "https://pdf.retrievalpractice.org/SpacingGuide.pdf",
-          "access": "Mở tài liệu"
+          "description": "Hướng dẫn ngắn về ôn giãn cách và cách lên lịch ôn.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "entrecomp",
-          "title": "Khung năng lực khởi nghiệp EntreComp",
-          "language": "Tiếng Anh",
-          "type": "Khung năng lực",
-          "publisher": "Joint Research Centre, Ủy ban châu Âu (2016)",
-          "description": "Khung năng lực công bố năm 2016, gồm 15 năng lực thuộc ba lĩnh vực.",
-          "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/entrecomp-entrepreneurship-competence-framework_en",
-          "access": "Mở tài liệu"
+          "id": "entrecomp-framework",
+          "title": "EntreComp: The Entrepreneurship Competence Framework",
+          "language": "English",
+          "type": "Khung năng lực · PDF",
+          "publisher": "Joint Research Centre, Ủy ban châu Âu · Bacigalupo và cộng sự · 2016",
+          "description": "Khung năng lực khởi nghiệp gồm ba nhóm và mười lăm năng lực, cho phép tái bản khi ghi nguồn.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         },
         {
-          "id": "tvet",
-          "title": "Entrepreneurial learning for TVET institutions",
-          "language": "Tiếng Anh",
-          "type": "Hướng dẫn dành cho giảng viên",
-          "publisher": "UNESCO-UNEVOC (2020)",
-          "description": "Hướng dẫn các cơ sở giáo dục nghề nghiệp tổ chức hoạt động học tập về khởi nghiệp.",
-          "url": "https://connect.unevoc.unesco.org/home/interactive_entrepreneurial_learning_guide",
-          "access": "Mở tài liệu"
-        },
-        {
-          "id": "designkit",
-          "title": "Design Kit và phương pháp thiết kế lấy con người làm trung tâm",
-          "language": "Tiếng Anh",
-          "type": "Bộ công cụ thực hành",
-          "publisher": "IDEO.org",
-          "description": "Các phương pháp phỏng vấn, tạo mẫu và lấy phản hồi để chọn theo mục tiêu của dự án.",
-          "url": "https://www.designkit.org/methods.html",
-          "access": "Mở tài liệu"
-        },
-        {
-          "id": "genai",
-          "title": "Hướng dẫn AI tạo sinh trong giáo dục và nghiên cứu",
-          "language": "Tiếng Anh",
-          "type": "Hướng dẫn",
-          "publisher": "UNESCO (2023)",
-          "description": "Các nguyên tắc sử dụng AI có trách nhiệm trong dạy học và nghiên cứu, với người học và người dạy ở vị trí trung tâm.",
-          "url": "https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research",
-          "access": "Mở tài liệu"
+          "id": "entrecomp-into-action",
+          "title": "EntreComp into Action: Get Inspired, Make It Happen",
+          "language": "English",
+          "type": "Hướng dẫn sử dụng · PDF",
+          "publisher": "Joint Research Centre, Ủy ban châu Âu · McCallum và cộng sự · 2018",
+          "description": "Nhiều ví dụ đưa khung EntreComp vào hoạt động học tập và dự án thực tế.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
+        {
+          "id": "outline-3",
+          "title": "Đề cương ba mức thời lượng",
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "category": "Thông tin môn học",
+          "status": "enrolled"
+        },
         {
           "id": "learn-1",
           "title": "Phiếu tự đánh giá năng lực học tập",
           "category": "Đánh giá",
           "description": "Điền phiếu đầu khóa để chọn một thói quen muốn cải thiện. Sau 14 ngày, điền lại và xem những sản phẩm bạn đã làm. Bài thực hành cuối buổi thứ hai cho biết bạn đã hiểu và làm được gì bước đầu. Phiếu này dùng trong lớp và chưa được kiểm định như một thang đo.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-diagnostic.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1809,10 +1970,9 @@
           "title": "Kế hoạch học tập theo các mốc 30, 60 và 90 ngày",
           "category": "Công cụ thực hành",
           "description": "Chọn một kỹ năng có ích cho ngành học và vừa với quỹ thời gian của bạn. Nếu muốn học thiết kế, hãy đặt mục tiêu cụ thể. Ví dụ, sau 30 ngày bạn tự làm được một áp phích sự kiện đúng kích thước, đủ thông tin và dễ đọc trên điện thoại.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-plan-90-days.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1820,10 +1980,9 @@
           "title": "Bộ phương pháp học tập hiệu quả",
           "category": "Công cụ thực hành",
           "description": "Học xong một phần ngắn, hãy đóng tài liệu và thử viết ba ý chính, giải một bài hoặc làm lại một thao tác. Mở tài liệu để tìm chỗ sai rồi sửa. Cảm giác quen khi đọc lại có thể khác với khả năng tự làm. Bạn có thể dùng cách này để ôn mà không cần chấm điểm.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-study-methods.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1831,10 +1990,9 @@
           "title": "Sổ tay quản lý thời gian và sự tập trung",
           "category": "Công cụ thực hành",
           "description": "Trong hai ngày, ghi lại thời gian học, làm thêm, đi lại, nghỉ ngơi và dùng mạng xã hội. Nhìn lại lịch để chọn một khoảng bạn có thể dành đều đặn cho việc học. Tính cả trách nhiệm gia đình, thiết bị và nơi học khi lên lịch.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-focus.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1842,10 +2000,9 @@
           "title": "Hướng dẫn tự học và sử dụng AI có kiểm chứng",
           "category": "Công cụ thực hành",
           "description": "Trước khi hỏi AI, viết ra điều bạn đã hiểu và chỗ đang vướng. Bạn có thể nhờ AI gợi câu hỏi, giải thích lại hoặc góp ý bản nháp, rồi đối chiếu với tài liệu. Sau đó, tắt cuộc trò chuyện và tự làm một bài tương tự để xem mình đã hiểu đến đâu.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-ai-learning.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1853,10 +2010,9 @@
           "title": "Phiếu nhận diện vấn đề và cơ hội",
           "category": "Công cụ thực hành",
           "description": "Quan sát một tình huống trong ngành và ghi rõ chuyện gì xảy ra, vào lúc nào, ai bị ảnh hưởng và ảnh hưởng ra sao. Câu “Sinh viên cần ứng dụng” đã nêu một giải pháp. Hãy bắt đầu từ điều có thể kiểm tra, chẳng hạn người mới bỏ lỡ lịch tập vì thông báo nằm ở nhiều nhóm trò chuyện.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-problem.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1864,10 +2020,9 @@
           "title": "Bộ câu hỏi phỏng vấn người sử dụng",
           "category": "Công cụ thực hành",
           "description": "Chọn người từng trải qua tình huống bạn muốn tìm hiểu. Nói rõ mục đích, xin phép trước khi bắt đầu và để họ dừng bất cứ lúc nào. Chỉ ghi điều cần thiết, dùng mã thay tên và hỏi riêng trước khi ghi âm hoặc chụp ảnh. Nhóm nên cử một người hỏi và một người ghi chép.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-interview.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1875,10 +2030,9 @@
           "title": "Mẫu đề xuất giá trị và mô hình ý tưởng",
           "category": "Công cụ thực hành",
           "description": "Mô tả nhóm người dùng, việc họ cần làm, giải pháp của bạn và kết quả muốn cải thiện so với cách hiện tại. Chẳng hạn, nhóm hậu trường muốn giảm số lần lấy nhầm đạo cụ. Nhóm có thể thử một bảng chỉ vị trí trước khi quyết định làm ứng dụng.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-value-model.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1886,10 +2040,9 @@
           "title": "Hướng dẫn tạo mẫu thử và kiểm chứng giải pháp",
           "category": "Công cụ thực hành",
           "description": "Xác định điều muốn biết trước khi chọn mẫu thử, chẳng hạn phác thảo giao diện, kịch bản dịch vụ hoặc mô hình giấy. Dùng mẫu để xem người dùng hiểu và thao tác ra sao. MVP là phiên bản đơn giản nhất có thể đem lại giá trị để nhóm học từ việc sử dụng thực tế. Một áp phích giới thiệu có thể giúp thử thông điệp.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-prototype.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1897,10 +2050,9 @@
           "title": "Dự án nhỏ và tiêu chí đánh giá",
           "category": "Đánh giá",
           "description": "Nhóm từ 4 đến 6 người chọn một vấn đề gần với ngành đang học, làm mẫu và kiểm tra một giả định. Nhóm nộp một trang phân tích, nhật ký ghi bằng chứng, mẫu thử và đề xuất điều chỉnh. Mỗi người nộp kế hoạch học tập 90 ngày và viết ngắn về phần việc mình đã làm.",
-          "status": "ready",
+          "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
-          "url": "assets/resources/learning-project.pdf",
           "action": "Tải tài liệu PDF"
         },
         {
@@ -1910,8 +2062,7 @@
           "description": "Bạn có thể hỏi giảng viên về kế hoạch học tập hoặc trao đổi khi gặp vướng mắc trong dự án.",
           "status": "contact",
           "label": "Kết nối qua Zalo",
-          "icon": "message-circle",
-          "url": ""
+          "icon": "message-circle"
         }
       ],
       "tracks": [
@@ -1952,7 +2103,282 @@
         "title": "Bài giảng dành cho học viên của lớp",
         "message": "Giảng viên sẽ hướng dẫn cách xem bài giảng khi tài liệu sẵn sàng.",
         "action": "Trao đổi với giảng viên"
-      }
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh trung cấp, sinh viên cao đẳng nghề, cao đẳng và đại học hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Một buổi về cách học hiệu quả và dùng AI có kiểm chứng, một buổi tư duy khởi nghiệp từ một vấn đề thật."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Học sinh trung cấp, sinh viên cao đẳng nghề, cao đẳng và đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Hai buổi cho học tập hiệu quả và hai buổi cho tư duy khởi nghiệp, có dự án nhỏ được kiểm chứng với người dùng."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Học tập trong công việc và đổi mới trong nội bộ doanh nghiệp, ngày thứ ba thực hiện một dự án cải tiến thật."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+    },
+    {
+      "id": "marketing-ban-than",
+      "number": "07",
+      "status": "open",
+      "title": "Kỹ năng marketing bản thân và định hướng nghề nghiệp",
+      "shortTitle": "Marketing bản thân",
+      "subtitle": "Chọn một cơ hội bạn thật sự muốn thử. Từ những việc đã làm, bạn sẽ tìm cách giới thiệu mình với người tuyển chọn và quyết định nên luyện thêm điều gì trong 30 ngày tới.",
+      "description": "Một bài ở xưởng, một dự án trên lớp hay lần bạn đứng ra giúp nhóm hoàn thành công việc đều có thể đưa vào hồ sơ. Trong hai buổi, bạn chọn những trải nghiệm có liên quan, soạn hồ sơ cho một cơ hội cụ thể và sửa lại sau khi nghe góp ý.",
+      "category": "Học tập và phát triển nghề nghiệp",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
+      "method": "Trao đổi và thực hành tại lớp",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
+      "coverImage": "assets/images/course07-cover.webp",
+      "accent": "blue",
+      "tracksTitle": "Chọn bài thực hành phù hợp với bạn",
+      "tracksIntro": "Mỗi nhóm học viên có một bối cảnh khác nhau. Chọn cơ hội gần với việc bạn đang học hoặc muốn thử.",
+      "syllabus": {
+        "overview": "Bạn có thể mang đến lớp một thông báo tuyển thực tập, lời mời tham gia dự án, thông tin tuyển học việc hoặc đơn đăng ký vào câu lạc bộ. Nếu chưa có cơ hội cụ thể, bạn có thể chọn một tình huống mô phỏng phù hợp với lứa tuổi và ngành đang tìm hiểu.\n\nBuổi đầu dành cho việc đọc yêu cầu, xem lại những gì bạn từng làm và cân nhắc một hướng đi. Sang buổi hai, bạn viết hồ sơ, tập kể về công việc mình đã làm và chuẩn bị một kế hoạch 30 ngày để thử hướng đã chọn. Môn học gồm tám tiết, mỗi tiết 45 phút. Mỗi buổi có 180 phút học, chưa tính giờ nghỉ.",
+        "objectives": [
+          "Nhận ra một số thế mạnh qua những việc bạn đã trực tiếp thực hiện.",
+          "Hiểu người xét hồ sơ cần biết gì và chọn trải nghiệm phù hợp để trình bày.",
+          "Biết dùng phản hồi để sửa hồ sơ và thử một hướng nghề nghiệp trong phạm vi mình có thể làm được."
+        ],
+        "outcomes": [
+          "Giải thích được vì sao bạn chọn một cơ hội và còn cần tìm hiểu điều gì về nó.",
+          "Hoàn thành hồ sơ một trang, có ít nhất hai minh chứng, một đoạn giới thiệu và một tin nhắn hoặc email phù hợp với người nhận.",
+          "Kể được một trải nghiệm trong khoảng một phút và trả lời câu hỏi về phần mình thực sự làm.",
+          "Lập kế hoạch 30 ngày có lịch thực hiện, một sản phẩm để xin góp ý và ngày xem lại hướng đã chọn."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "Chọn cơ hội và tìm minh chứng",
+            "focus": "45 phút. Chọn một cơ hội và đọc phần mô tả. Tìm hai yêu cầu mà người xét hồ sơ có thể hỏi kỹ hơn. 45 phút. Kể cho bạn cùng lớp nghe về một việc ở trường, ở xưởng hoặc trong sinh hoạt. Tìm chi tiết cho thấy bạn đã đóng góp ra sao. 45 phút. Đọc lại yêu cầu của cơ hội và đối chiếu với minh chứng. Thử viết đoạn giới thiệu sao cho người đọc hiểu bạn có thể góp gì. 45 phút. So sánh hai hướng theo công việc hằng ngày, điều kiện học và phần bạn muốn thử. Chọn một điều có thể kiểm chứng trong tháng tới.",
+            "output": "Một cơ hội cụ thể, hai minh chứng và phần giới thiệu ngắn.",
+            "duration": "180 phút"
+          },
+          {
+            "number": 2,
+            "title": "Hoàn thiện hồ sơ và lập kế hoạch 30 ngày",
+            "focus": "45 phút. Đưa trải nghiệm có liên quan lên trước. Viết thêm một tin nhắn hoặc email để người nhận hiểu bạn đang ứng tuyển hoặc xin tham gia việc gì. 45 phút. Đổi vai người ứng tuyển và người tuyển chọn. Kể một trải nghiệm cụ thể rồi trả lời câu hỏi về quyết định và việc mình đã làm. 45 phút. Chọn một việc đủ nhỏ để làm ngoài giờ học. Đặt ngày cho bản nháp, buổi xin góp ý và lần xem lại. 45 phút. Nhờ một người đọc lại, thử mở tệp đính kèm và sửa chi tiết dễ gây hiểu nhầm. Ghi việc đầu tiên bạn sẽ làm sau buổi học.",
+            "output": "Hồ sơ một trang, một câu trả lời luyện tập và kế hoạch 30 ngày.",
+            "duration": "180 phút"
+          }
+        ],
+        "teachingApproach": [
+          "Mang một cơ hội vào lớp và dùng cùng cơ hội đó cho cả hai buổi.",
+          "Đổi vai người nộp hồ sơ và người xét hồ sơ để thấy chỗ cần giải thích thêm.",
+          "Giảng viên dùng ví dụ sát với nhóm học, từ hoạt động ở trường đến hồ sơ ứng tuyển thực tập."
+        ],
+        "assessment": [
+          {
+            "name": "Hồ sơ và trao đổi",
+            "weight": "70 điểm",
+            "description": "Chọn minh chứng sát với yêu cầu, soạn hồ sơ và tập trao đổi về phần bạn từng làm."
+          },
+          {
+            "name": "Kế hoạch 30 ngày",
+            "weight": "20 điểm",
+            "description": "Lên lịch thử một việc, làm sản phẩm và xin góp ý."
+          },
+          {
+            "name": "Sửa sau góp ý",
+            "weight": "10 điểm",
+            "description": "Chỉ ra một thay đổi trong bản sửa và giải thích lý do."
+          }
+        ],
+        "projectRubric": [
+          {
+            "name": "Mức độ phù hợp với cơ hội",
+            "weight": "20%"
+          },
+          {
+            "name": "Minh chứng và vai trò cá nhân",
+            "weight": "25%"
+          },
+          {
+            "name": "Hồ sơ và cách trao đổi",
+            "weight": "25%"
+          },
+          {
+            "name": "Kế hoạch 30 ngày",
+            "weight": "20%"
+          },
+          {
+            "name": "Điều chỉnh sau góp ý",
+            "weight": "10%"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "short": "THPT",
+          "title": "Thử một vai trò ở trường",
+          "subtitle": "Bạn có thể chọn một câu lạc bộ, cuộc thi hoặc dự án thiện nguyện của trường.",
+          "task": "Đọc lời mời của ban tổ chức và tìm phần việc bạn muốn đảm nhận.",
+          "workflow": "Chọn một trải nghiệm ở lớp hoặc trong hoạt động chung. Nhờ giáo viên hay bạn cùng nhóm đọc thử.",
+          "product": "Hồ sơ hoạt động một trang và kế hoạch 30 ngày để thử vai trò đã chọn.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        },
+        {
+          "short": "TRƯỜNG NGHỀ",
+          "title": "Cho người khác thấy cách bạn làm việc",
+          "subtitle": "Bạn có thể dùng một bài thực hành có sản phẩm hoặc phần việc đã được giáo viên quan sát.",
+          "task": "Chọn một vị trí học việc và xác định thao tác cần cho người hướng dẫn xem.",
+          "workflow": "Ghi lại mức độ tự làm và cách bạn kiểm tra chất lượng. Chỉ dùng ảnh được phép đưa vào hồ sơ.",
+          "product": "Hồ sơ tay nghề, mẫu việc và kế hoạch luyện một thao tác.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        },
+        {
+          "short": "CAO ĐẲNG, ĐẠI HỌC",
+          "title": "Tìm một dự án để thử sức",
+          "subtitle": "Chọn một nhóm sinh viên, dự án tại khoa hoặc hoạt động cộng đồng có vai trò cụ thể.",
+          "task": "Xác định nhóm đang thiếu người làm việc gì và chọn một việc bạn có thể đảm nhận.",
+          "workflow": "Đọc lại bài tập hoặc dự án từng làm. Chọn một sản phẩm giúp người đọc hiểu phần bạn đảm nhiệm.",
+          "product": "Hồ sơ dự án một trang và kế hoạch làm một mẫu việc để xin góp ý.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        },
+        {
+          "short": "CHUẨN BỊ THỰC TẬP",
+          "title": "Chuẩn bị cho một vị trí cụ thể",
+          "subtitle": "Chọn một thông báo thực tập có mô tả đầu việc và điều kiện ứng tuyển.",
+          "task": "Tìm hai yêu cầu quan trọng rồi xác định phần nào đã có minh chứng.",
+          "workflow": "Soạn CV và email cho vị trí đó. Tập trả lời câu hỏi về một việc bạn từng làm và một kỹ năng đang rèn.",
+          "product": "CV một trang, email ứng tuyển, mẫu việc và kế hoạch chuẩn bị 30 ngày.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        }
+      ],
+      "references": [
+        {
+          "id": "mon07-tai-lieu-tac-gia",
+          "title": "Giới thiệu bản thân bằng những việc mình đã làm",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 10 trang: đọc yêu cầu của cơ hội, tìm minh chứng, cấu trúc STAR, đoạn giới thiệu, hồ sơ một trang, email ứng tuyển, phỏng vấn thông tin và kế hoạch 30 ngày. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON07_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
+          "id": "tdmu-tim-viec-cv",
+          "title": "Tài liệu kỹ năng tìm việc, viết CV, trả lời phỏng vấn",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu kỹ năng · PDF",
+          "publisher": "Trường Đại học Thủ Dầu Một",
+          "description": "Hướng dẫn tiếng Việt về tìm việc, viết hồ sơ và chuẩn bị phỏng vấn dành cho sinh viên.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "tnut-ky-nang-mem-phong-van",
+          "title": "Giáo trình Những kỹ năng mềm cơ bản, chương 4",
+          "language": "Tiếng Việt",
+          "type": "Giáo trình · PDF",
+          "publisher": "Trường Đại học Kỹ thuật Công nghiệp, Đại học Thái Nguyên",
+          "description": "Chương 4 về kỹ năng phỏng vấn.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "cv-therapy",
+          "title": "CV Therapy: cẩm nang viết CV",
+          "language": "Tiếng Việt",
+          "type": "Cẩm nang · PDF",
+          "publisher": "CareerViet · chia sẻ trên trang Trường ĐH Khoa học Tự nhiên, ĐHQG TP.HCM",
+          "description": "Những lỗi thường gặp khi viết CV và cách sửa, nhiều ví dụ dễ hiểu.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "harvard-resumes-letters",
+          "title": "Resumes and Cover Letters",
+          "language": "English",
+          "type": "Hướng dẫn · PDF",
+          "publisher": "Mignone Center for Career Success, Harvard University · 2023",
+          "description": "Hướng dẫn viết hồ sơ và thư ứng tuyển, có nhiều mẫu cho sinh viên.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        }
+      ],
+      "support": [
+        {
+          "id": "outline-3",
+          "title": "Đề cương ba mức thời lượng",
+          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "category": "Thông tin môn học",
+          "status": "enrolled"
+        },
+        {
+          "id": "m7-worksheets",
+          "title": "Phiếu thực hành",
+          "category": "Học liệu của lớp",
+          "description": "Bộ phiếu để đọc một cơ hội, chọn minh chứng, viết hồ sơ và lên lịch 30 ngày.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m7-cases",
+          "title": "Tình huống và bài mẫu",
+          "category": "Học liệu của lớp",
+          "description": "So sánh bốn tình huống và đọc một bài đã làm mẫu trước khi viết hồ sơ của bạn.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m7-rubric",
+          "title": "Phiếu tự đánh giá và tiêu chí chấm hồ sơ",
+          "description": "Tám hành vi để tự đánh giá, bảng tiêu chí chấm hồ sơ và một dòng thành tích trước và sau khi sửa.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "consult",
+          "title": "Trao đổi với giảng viên",
+          "category": "Học liệu của lớp",
+          "description": "Khi xin góp ý, gửi kèm cơ hội bạn đã chọn và nói rõ phần bạn đang phân vân."
+        }
+      ],
+      "slides": [],
+      "lectureAccess": {
+        "mode": "enrolled_only",
+        "title": "Bài giảng dành cho học viên của lớp",
+        "message": "Dùng tài khoản Google đã đăng ký với giảng viên để mở tài liệu.",
+        "pending": true,
+        "pendingMessage": "Giảng viên sẽ cập nhật bài giảng tại đây sau khi tải học liệu lên cho lớp."
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh THPT, học viên trường nghề, sinh viên cao đẳng và đại học hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "focus": "Hai buổi: chọn một cơ hội và tìm minh chứng, rồi hoàn thiện hồ sơ và lập kế hoạch 30 ngày."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Học sinh THPT, học viên trường nghề, sinh viên cao đẳng và đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "focus": "Bốn buổi từ tìm hiểu bản thân đến hồ sơ, phỏng vấn thử và kế hoạch 30 ngày, có sửa sau góp ý."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "focus": "Nhân viên đại diện cho thương hiệu: giới thiệu bản thân, hồ sơ trực tuyến, chia sẻ chuyên môn, ngày thứ ba xây một chiến dịch thật."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     }
   ]
 }
