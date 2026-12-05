@@ -549,7 +549,6 @@ function renderCourse() {
     target.innerHTML = `<div class="container page-pad"><div class="empty-state"><h2>${esc(C('labels','courseNotFoundTitle','Không tìm thấy môn học'))}</h2><a class="btn" href="${routeHref('chuong-trinh.html')}">${esc(C('course','backToCatalog','Quay lại chương trình học'))}</a></div></div>`;
     return;
   }
-  document.title = `${c.title} | ${DB.portal.name}`;
   if (c.status !== 'open') {
     target.innerHTML = `<div class="container page-pad">${courseBreadcrumb(c)}<section class="locked-panel"><div class="locked-icon">${icon('lock')}</div><span class="eyebrow">${esc(C('labels','coursePrefixUpper','MÔN'))} ${esc(c.number)}</span><h1>${esc(c.title)}</h1><p>${esc(c.lockedMessage || C('course','lockedMessage','Nội dung hiện đang tạm khóa, liên hệ quản trị viên để mở.'))}</p><a class="btn" href="${routeHref('lien-he.html')}">${esc(C('navigation','connect','Kết nối Zalo'))} ${icon('arrow')}</a><a class="back-link" href="${routeHref('chuong-trinh.html')}">← ${esc(C('course','backToCatalog','Quay lại chương trình học'))}</a></section>${['slides', 'support'].includes(section) ? classMaterialNotice(c, section) : `<p><a href="${courseSectionUrl(c,'slides')}">${esc(C('course','slides','Nội dung bài giảng'))}</a> · <a href="${courseSectionUrl(c,'support')}">${esc(C('course','support','Hỗ trợ học viên'))}</a></p>`}</div>`;
     return;

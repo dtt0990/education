@@ -62,7 +62,7 @@ vi:{
  fBtn:'Sao chép lời nhắn',fHint:'Dán vào Zalo hoặc email',fOk:'Đã sao chép. Mở Zalo hoặc email và dán để gửi cho giảng viên',fFail:'Không sao chép tự động được. Hãy chọn nội dung và sao chép thủ công',
  msg:(n,t,b)=>`Chào thầy Thanh, em là ${n}.\nChủ đề: ${t}\n\n${b}`,
  photoAlt:'Giảng viên Đoàn Tuấn Thanh trình bày tại hội nghị',profile:'Xem hồ sơ giảng viên',home:'Trang chủ',
- titles:{home:'Cổng thông tin học tập | THANH',courses:'Chương trình học | THANH',about:'Giới thiệu | THANH',contact:'Liên hệ | THANH',showcase:'Sản phẩm AI minh họa | THANH'},
+ titles:{home:'Đoàn Tuấn Thanh | Giảng viên Marketing, Kỹ năng mềm và Ứng dụng AI',courses:'Khóa học kỹ năng mềm và ứng dụng AI cho sinh viên, doanh nghiệp | Đoàn Tuấn Thanh',about:'Giới thiệu giảng viên Đoàn Tuấn Thanh | Marketing và Truyền thông thương hiệu',contact:'Mời giảng dạy, đào tạo nội bộ doanh nghiệp và học kèm riêng | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa: hình ảnh và video marketing | Đoàn Tuấn Thanh'},
  langBtn:'Switch to English'
 },
 en:{
@@ -114,7 +114,7 @@ en:{
  fBtn:'Copy message',fHint:'Then paste it into Zalo or an email',fOk:'Copied. Open Zalo or your email and paste it to send',fFail:'Automatic copy did not work. Please select the text and copy it yourself',
  msg:(n,t,b)=>`Hello Mr Thanh, my name is ${n}.\nTopic: ${t}\n\n${b}`,
  photoAlt:'Lecturer Đoàn Tuấn Thanh speaking at a conference',profile:'View lecturer profile',home:'Home',
- titles:{home:'Learning Portal | THANH',courses:'Courses | THANH',about:'About | THANH',contact:'Contact | THANH',showcase:'AI showcase | THANH'},
+ titles:{home:'Doan Tuan Thanh | Marketing, Soft Skills and Applied AI Lecturer',courses:'Soft skills and applied AI courses | Doan Tuan Thanh',about:'About lecturer Doan Tuan Thanh | Marketing and Brand Communications',contact:'Invite to teach, in-house training and private coaching | Doan Tuan Thanh',showcase:'AI showcase: marketing images and videos | Doan Tuan Thanh'},
  langBtn:'Chuyển sang tiếng Việt'
 }};
 const t=k=>T[lang][k];
