@@ -385,7 +385,12 @@ function formatsHTML(c) {
   const f = c.formats || [];
   if (!f.length) return '';
   const en = locale === 'en';
-  return `<section class="content-card formats-card"><h2>${en ? 'Choose a format' : 'Ba mức thời lượng'}</h2><p>${en ? 'The course is offered in three lengths, each designed for a different group of learners.' : 'Môn học được tổ chức theo ba mức, mỗi mức thiết kế cho một nhóm học viên.'}</p><div class="format-grid">${f.map(x=>`<article class="format-card"><span class="format-level">${esc(x.name)}</span><h3>${esc(x.audience)}</h3><strong>${esc(x.duration)}</strong><p>${esc(x.focus)}</p></article>`).join('')}</div></section>`;
+  let audKey = '';
+  try { audKey = localStorage.getItem('thanh-audience') || ''; } catch (e) {}
+  const fit = {thpt: ['A', 'B'], nghe: ['A', 'B'], dh: ['A', 'B'], work: ['A', 'B'], org: ['B', 'C']}[audKey] || [];
+  const thptOnly = audKey === 'thpt' && !['ai-tech', 'marketing-ban-than'].includes(c.id);
+  const match = x => !thptOnly && fit.includes(x.id);
+  return `<section class="content-card formats-card"><h2>${en ? 'Choose a format' : 'Ba mức thời lượng'}</h2><p>${en ? 'The course is offered in three lengths, each designed for a different group of learners.' : 'Môn học được tổ chức theo ba mức, mỗi mức thiết kế cho một nhóm học viên.'}${fit.length ? ` <a href="${routeHref('chuong-trinh.html')}">${en ? 'Change your group' : 'Đổi nhóm của bạn'}</a>` : ''}</p><div class="format-grid">${f.map(x=>`<article class="format-card${match(x) ? ' is-match' : ''}"><span class="format-level">${esc(x.name)}${match(x) ? `<em class="fit-pill">${en ? 'For you' : 'Phù hợp với bạn'}</em>` : ''}</span><h3>${esc(x.audience)}</h3><strong>${esc(x.duration)}</strong><p>${esc(x.focus)}</p></article>`).join('')}</div></section>`;
 }
 function syllabusHTML(c) {
   const s = c.syllabus || {}, tracks = c.tracks || [];
@@ -519,9 +524,14 @@ function setupResourceFilters() {
 }
 function keepCoursePhrasesTogether() {
   const courseId = document.body.dataset.courseId;
-  if (!['effective-learning-entrepreneurship', 'marketing-ban-than'].includes(courseId)) return;
   const article = $('#courseContent .course-page-main');
   if (!article) return;
+  const common = /(?<![\p{L}\p{N}])(hoặc đào tạo nội bộ doanh nghiệp|hoặc người đi làm|học sinh THPT|học viên trường nghề|chủ đề|cốt lõi|lắng nghe|câu hỏi|diễn đạt|phản hồi|giao tiếp|cuộc họp|kỹ năng|luyện lại|hoàn chỉnh|trọn vẹn|thỏa thuận|phân công|theo dõi|tiến độ|quyết định|dự án|xuyên suốt|đồng đẳng|nhìn lại|hoạt động|làm việc|phòng ban|thực hiện|đơn vị|thuyết trình|đề xuất|đàm phán|tài trợ|hợp tác|quay video|xem lại|mô phỏng|nhiều vòng|trình bày|thứ ba|thương lượng|kiểm tra|lập luận|chẩn đoán|xử lý|vấn đề|ngụy biện|nguồn tin|nội dung|tạo ra|phản biện|dữ liệu|giải quyết|bộ phận|cách học|hiệu quả|kiểm chứng|tư duy|khởi nghiệp|học tập|người dùng|công việc|đổi mới|nội bộ|cải tiến|cơ hội|minh chứng|hoàn thiện|hồ sơ|tìm hiểu|bản thân|phỏng vấn|góp ý|nhân viên|đại diện|thương hiệu|giới thiệu|trực tuyến|chia sẻ|chuyên môn|chiến dịch|kinh tế|mini project|kế hoạch 30 ngày|sinh viên cao đẳng|cao đẳng và đại học|đào tạo nội bộ doanh nghiệp|người đi làm|đào tạo nội bộ|doanh nghiệp|học sinh|sinh viên|thời gian|luyện tập|trung cấp|cao đẳng nghề|cao đẳng|đại học|trường nghề|dự án thật|tình huống|quản lý|kế hoạch|đánh giá|mục tiêu|sản phẩm|bằng chứng|phương án|giảng viên|học viên|tài liệu|Mức ngắn|Mức chuẩn|Mức mở rộng|\d+ tiết|\d+ buổi|\d+ ngày|30 ngày)(?![\p{L}\p{N}])/giu;
+  const walk0 = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+  for (let node = walk0.nextNode(); node; node = walk0.nextNode()) {
+    node.nodeValue = node.nodeValue.replace(common, phrase => phrase.replaceAll(' ', '\u00a0'));
+  }
+  if (!['effective-learning-entrepreneurship', 'marketing-ban-than'].includes(courseId)) return;
   const phrases = courseId === 'marketing-ban-than'
     ? /(?<![\p{L}\p{N}])(bản thân|vấn đề|cơ sở|trường nghề|cao đẳng|đại học|người nhận|minh chứng|thực tập|giảng viên|học viên|phản hồi|góp ý|hồ sơ|30 ngày)(?![\p{L}\p{N}])/giu
     : /(?<![\p{L}\p{N}])(vấn đề|học tập|khởi nghiệp|đổi mới sáng tạo|giải pháp|người dùng|mẫu thử|giả định|bằng chứng|phản hồi|đề xuất giá trị|thực hành|ôn giãn cách|tập trung|điều chỉnh|tài liệu|giảng viên|cộng đồng)(?![\p{L}\p{N}])/giu;

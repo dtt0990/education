@@ -30,6 +30,20 @@ vi:{
  priLbl:'Học riêng',priH:'Muốn học riêng cùng giảng viên?',priP:'Các chương trình chủ yếu được tổ chức theo đặt hàng của nhà trường và doanh nghiệp. Nếu bạn muốn học riêng, hãy nhắn trực tiếp để trao đổi nội dung và lịch học.',priChips:['Tối đa 3 người','Online hoặc trực tiếp','Hiệu quả nhất khi kèm 1:1'],priBtn:'Nhắn Zalo',
  orgLbl:'Nhà trường, doanh nghiệp',orgH:'Mời giảng dạy theo nhu cầu',orgP:'Chọn môn và mức 1, 2 hoặc 3 ngày. Giáo trình được điều chỉnh theo đối tượng và mục tiêu của đơn vị.',orgBtn:'Liên hệ trao đổi',
  shLbl:'Thư viện tham khảo',shH:'Sản phẩm AI minh họa',shP:'Hình ảnh, video và nội dung được tạo cùng AI, để bạn tham khảo cách làm và chất lượng có thể đạt được.',shLocked:'Tạm khóa',shSoon:'Bộ sản phẩm đang được chuẩn bị và sẽ mở sớm',shBtn:'Xem trang sản phẩm',shTypes:['Hình ảnh','Video ngắn','Áp phích','Nội dung','Âm thanh','Quy trình'],shCourse:'Gắn với môn Kỹ năng ứng dụng công nghệ trong thời đại AI',
+ audLbl:'Bạn là ai?',audPick:'Chọn đối tượng',audAll:'Tất cả',audFit:'Môn phù hợp',audLevel:'Mức phù hợp',audHint:'Chọn nhóm của bạn để xem môn học và mức thời lượng phù hợp',
+ aud:{thpt:['Học sinh THPT','THPT','Các môn được tổ chức qua nhà trường. Môn 7 giúp bạn định hướng nghề nghiệp và làm hồ sơ hoạt động, môn 1 giúp bạn dùng AI để học hiệu quả.','Xem các môn'],
+  nghe:['Học viên trường nghề','Trường nghề','Học qua chương trình của trường, ít lý thuyết, nhiều tình huống gần với nghề bạn đang học.','Xem các môn'],
+  dh:['Sinh viên cao đẳng, đại học','Cao đẳng, đại học','Học qua chương trình của trường, có đánh giá theo thang điểm. Mức chuẩn 16 tiết cho bạn thêm thời gian luyện tập.','Xem các môn'],
+  work:['Người đi làm','Người đi làm','Muốn học riêng, bạn nhắn trực tiếp giảng viên. Mỗi nhóm tối đa 3 người, online hoặc trực tiếp, hiệu quả nhất khi kèm 1:1.','Nhắn Zalo'],
+  org:['Nhà trường, doanh nghiệp','Nhà trường, doanh nghiệp','Chọn môn và mức 1, 2 hoặc 3 ngày. Mức mở rộng có một ngày làm trọn một dự án thật của đơn vị.','Liên hệ trao đổi']},
+ lvl:{A:'8 tiết · 1 ngày',B:'16 tiết · 2 ngày',C:'24 tiết · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân'},
+ qzLbl:'Thử nhanh 60 giây',qzH:'Mini test IQ và EQ',qzP:'Năm câu hỏi vui về tư duy logic và cách ứng xử, chỉ để giải trí chứ không phải bài đo chính thức.',qzStart:'Bắt đầu',qzAgain:'Chơi lại',qzOf:'Câu',qzLogic:'Tư duy logic',qzEmo:'Ứng xử',qzGo:'Xem môn gợi ý',
+ qzRes:[[5,'Sắc bén cả lý lẫn tình','Bạn vừa suy luận nhanh vừa ứng xử khéo. Thử sức với một tình huống thật trong môn học xem sao.'],[4,'Rất ổn','Bạn chỉ hụt một chút, một môn học ngắn sẽ giúp bạn hoàn thiện nốt phần còn lại.'],[2,'Khá thú vị','Bạn có nền tảng tốt, luyện thêm một chút sẽ thấy khác ngay.'],[0,'Khởi động thôi','Câu hỏi nhanh rất dễ khiến mình vội, bạn thử lại lần nữa và chậm hơn một nhịp nhé.']],
+ rqLbl:'Giáo trình theo yêu cầu',rqH:'Chưa có môn bạn cần?',rqP:'Giảng viên nhận xây dựng giáo trình riêng cho cá nhân, nhà trường và doanh nghiệp. Bạn chỉ cần mô tả ngắn nhu cầu, giảng viên sẽ liên hệ lại để trao đổi chi tiết.',rqOpen:'Gửi nhu cầu',
+ rqName:'Họ tên',rqContact:'Email hoặc số điện thoại',rqRole:'Bạn là',rqRoles:['Cá nhân','Nhà trường','Doanh nghiệp','Khác'],rqTopic:'Chủ đề mong muốn',rqLearners:'Người học và số lượng',rqLearnersPh:'Ví dụ: 30 nhân viên kinh doanh',rqLen:'Thời lượng mong muốn',rqLens:['1 ngày','2 ngày','3 ngày','Học riêng theo buổi','Chưa rõ'],
+ rqNeed:'Mô tả nhu cầu',rqNeedPh:'Bạn muốn người học làm được gì sau khóa học? Có tình huống cụ thể nào không?',rqLink:'Link nội dung tham khảo (nếu có)',rqLinkPh:'Dán link bài viết, video hoặc khóa học bạn thấy hợp ý',rqFile:'File minh họa (tùy chọn, tối đa 2 MB)',rqFileHint:'Ảnh, PDF, Word, PowerPoint hoặc Excel',
+ rqSend:'Gửi yêu cầu',rqSending:'Đang gửi…',rqOk:'Đã nhận yêu cầu của bạn. Giảng viên sẽ liên hệ lại sớm.',rqErr:'Chưa gửi được. Bạn thử lại hoặc nhắn Zalo nhé.',rqBig:'File lớn hơn 2 MB. Bạn chọn file nhỏ hơn hoặc dán link thay thế.',rqMiss:'Bạn điền giúp các ô có dấu *.',rqFallback:'Nội dung đã được sao chép. Bạn dán vào Zalo để gửi giảng viên nhé.',
+ rqMsg:(d)=>`Chào thầy Thanh, tôi muốn đặt giáo trình riêng.\nHọ tên: ${d.name}\nLiên hệ: ${d.contact}\nBạn là: ${d.role}\nChủ đề: ${d.topic}\nNgười học: ${d.learners}\nThời lượng: ${d.length}\nNhu cầu: ${d.need}\nLink: ${d.link}`,
  catLbl:'Danh mục chương trình',catH:'Danh mục môn học',catP:'Mở theo kế hoạch đào tạo',catSearch:'Tìm theo tên hoặc nhóm kỹ năng',filterAria:'Lọc trạng thái',
  none:'Chưa có môn học phù hợp',noneQ:q=>`Chưa có môn học phù hợp với “${q}”`,
  abLbl:'Về giảng viên',abP:'Kết nối kinh nghiệm marketing thực tiễn với nghiên cứu và giảng dạy',contactBtn:'Liên hệ giảng viên',
@@ -67,6 +81,20 @@ en:{
  priLbl:'One to one',priH:'Want to learn with the lecturer privately?',priP:'Most courses run at the request of schools and companies. If you would like to learn on your own, send a message to agree on topics and schedule.',priChips:['Up to 3 people','Online or in person','Works best one to one'],priBtn:'Message on Zalo',
  orgLbl:'Schools and companies',orgH:'Invite the lecturer to teach',orgP:'Pick a course and a 1, 2 or 3 day format. Materials are adapted to your learners and goals.',orgBtn:'Start a conversation',
  shLbl:'Showcase',shH:'AI showcase',shP:'Images, videos and writing made with AI, so you can see how they were made and what quality is possible.',shLocked:'Locked',shSoon:'The collection is being prepared and will open soon',shBtn:'View the showcase',shTypes:['Images','Short video','Posters','Writing','Audio','Workflows'],shCourse:'Linked to the course Applying Technology in the AI Era',
+ audLbl:'Who are you?',audPick:'Choose your group',audAll:'All',audFit:'Courses for you',audLevel:'Formats for you',audHint:'Pick your group to see the courses and formats that fit',
+ aud:{thpt:['High school students','High school','Courses run through your school. Course 7 helps you plan a career path and build an activity profile, course 1 helps you learn better with AI.','See courses'],
+  nghe:['Vocational students','Vocational','Taught through your school, with less theory and more cases close to your trade.','See courses'],
+  dh:['College and university students','College, university','Taught through your school with graded work. The 16 period format gives you more time to practise.','See courses'],
+  work:['Working professionals','Professionals','To learn privately, message the lecturer. Groups of up to 3, online or in person, best one to one.','Message on Zalo'],
+  org:['Schools and companies','Schools, companies','Pick a course and a 1, 2 or 3 day format. The extended format includes a full day on a real project.','Start a conversation']},
+ lvl:{A:'8 periods · 1 day',B:'16 periods · 2 days',C:'24 periods · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing'},
+ qzLbl:'60 second challenge',qzH:'Mini IQ and EQ test',qzP:'Five light questions on logic and people skills. It is just for fun, not a formal test.',qzStart:'Start',qzAgain:'Play again',qzOf:'Question',qzLogic:'Logic',qzEmo:'People skills',qzGo:'See suggested course',
+ qzRes:[[5,'Sharp on both fronts','You reason quickly and handle people well. Try a real case in one of the courses.'],[4,'Very good','You slipped on just one. A short course will round off the rest.'],[2,'Nice start','You have a good base, and a little practice will show quickly.'],[0,'Warming up','Quick questions make anyone rush, so try again and take it a little slower.']],
+ rqLbl:'Custom courses',rqH:'Looking for a course that is not listed?',rqP:'The lecturer designs custom courses for individuals, schools and companies. Describe what you need in a few lines and the lecturer will get back to you to talk it through.',rqOpen:'Send your request',
+ rqName:'Full name',rqContact:'Email or phone',rqRole:'You are',rqRoles:['An individual','A school','A company','Other'],rqTopic:'Topic you want',rqLearners:'Learners and group size',rqLearnersPh:'For example: 30 sales staff',rqLen:'Preferred length',rqLens:['1 day','2 days','3 days','Private sessions','Not sure yet'],
+ rqNeed:'What you need',rqNeedPh:'What should learners be able to do after the course? Any specific situations?',rqLink:'Reference link (optional)',rqLinkPh:'Paste a link to an article, video or course you like',rqFile:'Sample file (optional, up to 2 MB)',rqFileHint:'Image, PDF, Word, PowerPoint or Excel',
+ rqSend:'Send request',rqSending:'Sending…',rqOk:'Request received. The lecturer will get back to you soon.',rqErr:'Could not send. Please try again or message on Zalo.',rqBig:'The file is over 2 MB. Pick a smaller file or paste a link instead.',rqMiss:'Please fill in the fields marked *.',rqFallback:'Your request has been copied. Paste it into Zalo to send it to the lecturer.',
+ rqMsg:(d)=>`Hello, I would like a custom course.\nName: ${d.name}\nContact: ${d.contact}\nI am: ${d.role}\nTopic: ${d.topic}\nLearners: ${d.learners}\nLength: ${d.length}\nNeeds: ${d.need}\nLink: ${d.link}`,
  catLbl:'Course catalog',catH:'All courses',catP:'Courses open in line with the teaching schedule',catSearch:'Search by name or skill area',filterAria:'Filter by status',
  none:'No matching courses yet',noneQ:q=>`No courses match “${q}”`,
  abLbl:'About the lecturer',abP:'Bringing hands on marketing experience into research and the classroom',contactBtn:'Contact the lecturer',
@@ -117,7 +145,8 @@ const SCHOOL_LOGOS=['logo-cd-van-hoa-nghe-thuat-tphcm.png','logo-cd-kinh-te-ky-t
 /* Giữ các cụm từ tiếng Việt trên cùng một dòng */
 const RESEARCH_FOLDER='1woXY5xK4isM3NiFzk5e_vWbDSeFThmTh';
 const KEEP=['Đoàn Tuấn Thanh','marketing bản thân','cơ hội','Môn 07','Course 07','kết quả','định hướng','học tập','công nghệ','thời đại','giảng viên','thỉnh giảng','chương trình','bài giảng','thực hành','môn học','mục tiêu','trách nhiệm','phối hợp','giao tiếp','nâng cao','làm việc','thuyết trình','đàm phán','thương mại','phản biện','xử lý','vấn đề','hiệu quả','tư duy','khởi nghiệp','đổi mới','sáng tạo','ứng dụng','năng lực','kỹ năng','cá nhân','hợp tác','nghề nghiệp','giải quyết','phát triển','theo dõi','kết nối','chia sẻ','trải nghiệm','nghiên cứu','Tomas Bata','Cộng hòa Séc','Kinh tế','Quản trị','bán lẻ','thương hiệu','truyền thông','doanh nghiệp','sự kiện','triển lãm','quốc tế','lý thuyết','trực tiếp','nguyên nhân','điều khoản','đề xuất','thương lượng','kiểm chứng','lắng nghe','diễn đạt','tài liệu','tham khảo','đào tạo','cơ sở','báo cáo viên','cố vấn','chuyên môn','Cao đẳng','Đại học','Văn hóa','Nghệ thuật','Kỹ thuật','Văn Lang','TP.HCM','Co.opmart','Tâm lý','Giáo dục','khoa học','bài báo','công bố','truy cập','mở khóa','học thuật','Thạc sĩ','Cử nhân','Tiến sĩ','Nghiên cứu sinh','thực tiễn','tình huống','thực tế','vận dụng','công việc','người học','quan sát','15+ năm','8 năm','6 năm','Môn 01','Trang chủ','Liên hệ','Giới thiệu','lời nhắn','Đang mở','Tạm khóa','Tomas Bata University','Czech Republic','Van Lang','Ho Chi Minh City','15+ years','8 years','6 years','Course 01','Mr Thanh'];
-const KRE=new RegExp('('+KEEP.map(k=>k.replace(/[.+]/g,'\\$&')).join('|')+')','gi');
+const KEEP2=["thời gian", "luyện tập", "người đi làm", "học sinh", "sinh viên", "cốt lõi", "nắm nhanh", "dự án thật", "dự án", "nội bộ", "Mức chuẩn", "Mức ngắn", "Mức mở rộng", "học riêng", "kèm 1:1", "1 kèm 1", "nhà trường", "giáo trình", "đối tượng", "mục tiêu", "hình ảnh", "video ngắn", "chất lượng", "tham khảo", "sản phẩm", "mở sớm", "chuẩn bị", "lịch học", "nội dung", "trao đổi", "tối đa", "Tối đa", "đặt hàng", "trực tuyến", "đơn vị", "theo nhu cầu", "giảng dạy", "có thể", "đạt được", "đánh giá", "luyện tập sâu", "Thư viện", "Tạm khóa", "tạm khóa", "trường nghề", "Áp dụng", "môn 02 đến 07", "đến 07", "1 ngày", "2 ngày", "3 ngày", "4 buổi", "6 buổi", "2 buổi", "8 tiết", "16 tiết", "24 tiết", "Nhắn Zalo", "Xem chương trình", "Liên hệ trao đổi", "muốn học", "âm thanh", "áp phích", "quy trình", "one to one", "Up to 3 people", "Online or in person", "in person", "in-house"];
+const KRE=new RegExp('('+[...new Set([...KEEP,...KEEP2])].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.+]/g,'\\$&')).join('|')+')','gi');
 function keep(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const L=[];let n;while(n=w.nextNode())L.push(n);for(const x of L){const v=x.nodeValue.replace(KRE,m=>m.replace(/ /g,' '));if(v!==x.nodeValue)x.nodeValue=v}}
 
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
@@ -147,6 +176,7 @@ function shell(){
 <header class="top glass">${logo}
  <div class="who"><a href="${PAGES.home}"><b>${esc(t('portal'))}</b></a><span>${esc(t('who'))}</span></div>
  <label class="search">${svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')}<input id="q" type="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}"></label>
+ ${audSelect()}
  <button class="lang" id="lang" type="button" aria-label="${esc(t('langBtn'))}" title="${esc(t('langBtn'))}">${lang==='vi'?'<b>VI</b><span>/EN</span>':'<b>EN</b><span>/VI</span>'}</button>
  <a class="btn pri zbtn" href="${PAGES.contact}" aria-label="${esc(t('zalo'))}">${svg(ICON.contact)}<span class="t">${esc(t('zalo'))}</span></a>
 </header>
@@ -163,8 +193,8 @@ const card=c=>`<a class="course glass span4" href="${c.href}" style="--t:${c.c}"
  <div class="row top-row" style="justify-content:space-between"><span class="grp">${esc(t('course'))} ${c.n}</span><span class="status"><span class="dot"></span>${esc(c.open?t('open'):t('locked'))}</span></div>
  <div class="body"><h3>${esc(L(c)[1])}</h3><p>${esc(L(c)[2])}</p></div>
  <div class="go"><span>${esc(L(c)[0])}</span><span class="arrow" aria-hidden="true">→</span></div></a>`;
-const courseGrid=()=>{const ql=q.toLowerCase();const l=COURSES.filter(c=>(filter==='all'||(filter==='open')===c.open)&&(!ql||(c.vi.join(' ')+' '+c.en.join(' ')).toLowerCase().includes(ql)));
- return l.length?l.map(card).join(''):`<div class="glass empty span12">${esc(q?t('noneQ')(q):t('none'))}</div>`};
+const courseGrid=()=>{const ql=q.toLowerCase();const l=COURSES.filter(c=>(!aud||AUDS[aud].c.includes(c.n))&&(filter==='all'||(filter==='open')===c.open)&&(!ql||(c.vi.join(' ')+' '+c.en.join(' ')).toLowerCase().includes(ql)));
+ return l.length?l.map(card).join(''):`<div class="glass empty span12">${esc(q?t('noneQ')(q):t('none'))}</div>${q?reqCard('span12',false,q):''}`};
 const ring=p=>`<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(t('ringAria'))}"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="12"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${p*3.14} 314" transform="rotate(-90 60 60)"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">${p}%</text><text x="60" y="78" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">${esc(t('practice'))}</text></svg>`;
 const portrait=(cap=true)=>`<div class="portrait"><img src="${PHOTO}" alt="${esc(t('photoAlt'))}">${cap?`<div class="cap"><div><b>Đoàn Tuấn Thanh</b><span>${esc(t('role'))}</span></div><a class="btn pri" href="${PAGES.about}" style="min-height:40px;padding:0 14px" aria-label="${esc(t('profile'))}">→</a></div>`:''}</div>`;
 
@@ -173,6 +203,70 @@ const priCard=sp=>`<section class="glass w cont ${sp} pri-card"><div class="lbl"
 const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t('orgLbl'))}</div><h2 style="font-size:23px">${esc(t('orgH'))}</h2><p class="muted">${esc(t('orgP'))}</p><a class="btn" href="${PAGES.contact}" style="align-self:start;margin-top:auto">${esc(t('orgBtn'))} →</a></section>`;
 const shTiles=n=>`<div class="sh-tiles">${t('shTypes').slice(0,n).map((x,i)=>`<div class="sh-tile" style="--d:${i*0.4}s"><span>${esc(x)}</span><i aria-hidden="true">🔒</i></div>`).join('')}</div>`;
 const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2>${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></a>`;
+const AUD_KEY='thanh-audience';
+const AUDS={thpt:{c:['01','07'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07'],l:['B','C'],cta:'contact'}};
+let aud=AUDS[store.get(AUD_KEY)]?store.get(AUD_KEY):'';
+const setAud=k=>{aud=AUDS[k]?k:'';store.set(AUD_KEY,aud);render()};
+const audSelect=()=>`<label class="aud-pick">${svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>')}<select id="aud" aria-label="${esc(t('audLbl'))}"><option value="">${esc(t('audPick'))}</option>${Object.keys(AUDS).map(k=>`<option value="${k}"${k===aud?' selected':''}>${esc(t('aud')[k][0])}</option>`).join('')}</select></label>`;
+const audChips=withAll=>`<div class="aud-chips" role="group" aria-label="${esc(t('audLbl'))}">${withAll?`<button type="button" data-aud="" aria-pressed="${!aud}">${esc(t('audAll'))}</button>`:''}${Object.keys(AUDS).map(k=>`<button type="button" data-aud="${k}" aria-pressed="${k===aud}">${esc(t('aud')[k][1])}</button>`).join('')}</div>`;
+const audCta=()=>{const a=AUDS[aud],x=t('aud')[aud];return a.cta==='zalo'?`<a class="btn pri" href="${ZALO}">${esc(x[3])} ↗</a>`:`<a class="btn ink" href="${a.cta==='contact'?PAGES.contact:PAGES.courses}">${esc(x[3])} →</a>`};
+let QZ=null;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let QB=null;
+const mix=q=>{const o=shuffle(q[1].map((x,j)=>[x,j]));return[q[0],o.map(x=>x[0]),o.findIndex(x=>x[1]===q[2])]};
+const qzNew=()=>{const B=QB[lang];const iq=shuffle(B.iq).slice(0,3).map(q=>({q:mix(q),k:'iq'})),eq=shuffle(B.eq).slice(0,2).map(q=>({q:mix(q),k:'eq'}));return{list:shuffle([...iq,...eq]),i:0,iq:0,eq:0,lock:false}};
+const qzStart=async()=>{if(!QB){try{QB=await fetch('data/quiz.json').then(r=>r.json())}catch(_){return}}QZ=qzNew();qzPaint()};
+const qzBody=()=>{
+ if(!QZ)return `<p class="muted">${esc(t('qzP'))}</p><div class="qz-orbs" aria-hidden="true"><span>?</span><span>!</span><span>✦</span></div><button type="button" class="btn pri" data-qz="start" style="align-self:start;margin-top:auto">${esc(t('qzStart'))} →</button>`;
+ if(QZ.i>=QZ.list.length){const sc=QZ.iq+QZ.eq,r=t('qzRes').find(x=>sc>=x[0]);const n=QZ.eq<QZ.iq*2/3?'02':QZ.iq*2/3<QZ.eq?'05':'03';const c=COURSES.find(x=>x.n===n);
+  return `<div class="qz-done"><div class="qz-score"><b>${sc}</b><span>/5</span></div><h3>${esc(r[1])}</h3><p class="muted">${esc(r[2])}</p>
+  <div class="qz-bars"><div><span>${esc(t('qzLogic'))}</span><i style="--w:${QZ.iq/3*100}%"></i><b>${QZ.iq}/3</b></div><div><span>${esc(t('qzEmo'))}</span><i style="--w:${QZ.eq/2*100}%"></i><b>${QZ.eq}/2</b></div></div>
+  <div class="row" style="gap:8px;margin-top:auto;flex-wrap:wrap"><button type="button" class="btn" data-qz="start">${esc(t('qzAgain'))} ↻</button><a class="btn ink" href="${c.href}">${esc(t('qzGo'))}: ${esc(t('short')[n])} →</a></div></div>`}
+ const {q,k}=QZ.list[QZ.i];
+ return `<div class="qz-top"><span class="small muted">${esc(t('qzOf'))} ${QZ.i+1}/5 · ${esc(k==='iq'?t('qzLogic'):t('qzEmo'))}</span><div class="qz-dots">${QZ.list.map((_,j)=>`<i class="${j<QZ.i?'done':j===QZ.i?'now':''}"></i>`).join('')}</div></div>
+ <h3 class="qz-q">${esc(q[0])}</h3><div class="qz-opts">${q[1].map((o,j)=>`<button type="button" data-qa="${j}">${esc(o)}</button>`).join('')}</div>`};
+const quizCard=()=>`<section class="glass w cont span4 qz-card"><div class="lbl">${esc(t('qzLbl'))}</div><h2 style="font-size:23px;margin:0">${esc(t('qzH'))}</h2><div class="qz-body" id="qzb">${qzBody()}</div></section>`;
+const qzPaint=()=>{const b=document.getElementById('qzb');if(b){b.innerHTML=qzBody();keep(b);b.classList.remove('swap');void b.offsetWidth;b.classList.add('swap')}};
+const qzAnswer=btn=>{if(!QZ||QZ.lock)return;QZ.lock=true;const {q,k}=QZ.list[QZ.i],j=+btn.dataset.qa,ok=j===q[2];
+ const all=[...document.querySelectorAll('[data-qa]')];all.forEach(x=>x.disabled=true);all[q[2]].classList.add('ok');if(!ok)btn.classList.add('no');
+ if(ok)QZ[k]++;setTimeout(()=>{QZ.i++;QZ.lock=false;qzPaint()},ok?700:1300)};
+// Điền địa chỉ ứng dụng web Apps Script sau khi triển khai; để trống thì biểu mẫu chuyển sang Zalo
+const REQUEST_ENDPOINT='https://script.google.com/macros/s/AKfycbxBupFISqkPBbqjfAzdKvfXs4HxethvkMuASw-m7Lh_WADmI4PtvR8BuYmozG5zZPhe/exec';
+const reqForm=topic=>`<form class="rq-form" id="rqf" novalidate>
+ <input class="rq-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+ <div class="rq-grid">
+ <label>${esc(t('rqName'))} *<input name="name" required maxlength="120"></label>
+ <label>${esc(t('rqContact'))} *<input name="contact" required maxlength="160"></label>
+ <label>${esc(t('rqRole'))}<select name="role">${t('rqRoles').map(r=>`<option>${esc(r)}</option>`).join('')}</select></label>
+ <label>${esc(t('rqLen'))}<select name="length">${t('rqLens').map(r=>`<option>${esc(r)}</option>`).join('')}</select></label>
+ <label class="wide">${esc(t('rqTopic'))} *<input name="topic" required maxlength="200" value="${esc(topic||'')}"></label>
+ <label class="wide">${esc(t('rqLearners'))}<input name="learners" maxlength="200" placeholder="${esc(t('rqLearnersPh'))}"></label>
+ <label class="wide">${esc(t('rqNeed'))} *<textarea name="need" required maxlength="3000" rows="4" placeholder="${esc(t('rqNeedPh'))}"></textarea></label>
+ <label class="wide">${esc(t('rqLink'))}<input name="link" type="url" maxlength="500" placeholder="${esc(t('rqLinkPh'))}"></label>
+ <label class="wide rq-file">${esc(t('rqFile'))}<input name="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.webp,.gif,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt"><span class="small muted">${esc(t('rqFileHint'))}</span></label>
+ </div>
+ <div class="row" style="gap:12px;align-items:center;flex-wrap:wrap"><button class="btn pri" type="submit">${esc(t('rqSend'))} →</button><span class="rq-status small" role="status"></span></div></form>`;
+const reqCard=(sp,open,topic)=>`<section class="glass w cont ${sp} rq-card" id="rq"><div class="lbl">${esc(t('rqLbl'))}</div><h2 style="font-size:23px;margin:0">${esc(t('rqH'))}</h2><p class="muted" style="margin:0">${esc(t('rqP'))}</p>
+ <div id="rqslot">${open?reqForm(topic):`<button type="button" class="btn pri" data-req style="align-self:start">${esc(t('rqOpen'))} →</button>`}</div></section>`;
+let rqT0=0;
+const openReq=()=>{const sl=document.getElementById('rqslot');if(!sl)return;sl.innerHTML=reqForm(q);keep(sl);rqT0=Date.now();const f=sl.querySelector('input[name=name]');f&&f.focus()};
+const fileB64=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(',')[1]);r.onerror=no;r.readAsDataURL(f)});
+const sendReq=async form=>{const st=form.querySelector('.rq-status'),btn=form.querySelector('button[type=submit]');const v=n=>(form.elements[n].value||'').trim();
+ const d={name:v('name'),contact:v('contact'),role:v('role'),length:v('length'),topic:v('topic'),learners:v('learners'),need:v('need'),link:v('link'),website:v('website'),lang,page:location.pathname,elapsed:Date.now()-(rqT0||Date.now())};
+ if(!d.name||!d.contact||!d.topic||!d.need){st.textContent=t('rqMiss');return}
+ const f=form.elements.file.files[0];if(f&&f.size>2*1024*1024){st.textContent=t('rqBig');return}
+ if(!REQUEST_ENDPOINT){try{await navigator.clipboard.writeText(t('rqMsg')(d)+(f?'\n(File: '+f.name+')':''))}catch(_){}st.textContent=t('rqFallback');window.open(ZALO,'_blank','noopener');return}
+ btn.disabled=true;st.textContent=t('rqSending');
+ try{if(f)d.file={name:f.name,type:f.type,data:await fileB64(f)};
+  const r=await fetch(REQUEST_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});
+  const j=await r.json();if(!j.ok)throw new Error(j.error);form.innerHTML=`<p class="rq-ok">✓ ${esc(t('rqOk'))}</p>`}
+ catch(err){btn.disabled=false;st.innerHTML=`${esc(err.message==='size'?t('rqBig'):t('rqErr'))} <a href="${ZALO}" target="_blank" rel="noopener">Zalo ↗</a>`}};
+const audCard=()=>{const body=!aud?`<p class="muted aud-hint">${esc(t('audHint'))}</p>`:(()=>{const a=AUDS[aud],x=t('aud')[aud];
+ return `<div class="aud-res"><p class="aud-msg">${esc(x[2])}</p>
+ <div class="small muted">${esc(t('audLevel'))}</div><div class="chips">${a.l.map(k=>`<span>${esc(t('lvl')[k])}</span>`).join('')}</div>
+ <div class="small muted">${esc(t('audFit'))}</div><div class="aud-courses">${COURSES.filter(c=>a.c.includes(c.n)).map(c=>`<a href="${c.href}" style="--t:${c.c}"><b>${c.n}</b>${esc(t('short')[c.n])}</a>`).join('')}</div>
+ <div style="margin-top:auto">${audCta()}</div></div>`})();
+ return `<section class="glass w cont span4 aud-card"><div class="lbl">${esc(t('audLbl'))}</div>${audChips(false)}${body}</section>`};
 const VIEW={
 home:()=>{const a=COURSES[0];return `<div class="grid">
 <section class="glass w hero span8"><div class="txt">
@@ -181,14 +275,7 @@ home:()=>{const a=COURSES[0];return `<div class="grid">
  <p class="lead">${esc(t('lead'))}</p>
  <div class="row"><a class="btn pri" href="${PAGES.courses}">${esc(t('explore'))} <span aria-hidden="true">→</span></a><a class="btn" href="${PAGES.about}">${esc(t('aboutBtn'))}</a></div>
  </div>${portrait()}</section>
-<section class="glass w cont span4 fmt" data-i="0">
- <div class="lbl">${esc(t('cont'))}</div>
- <div class="fmt-tabs" role="tablist">${t('fmts').map((f,i)=>`<button type="button" role="tab" class="fmt-tab${i?'':' on'}" data-fmt="${i}" aria-selected="${i?'false':'true'}">${esc(f[0])}</button>`).join('')}</div>
- <div class="row fmt-body" style="gap:16px;flex-wrap:nowrap"><svg class="ring fmt-ring" viewBox="0 0 120 120" role="img" aria-label="${esc(t('ringAria'))}"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="12"/><circle class="fmt-arc" cx="60" cy="60" r="50" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${8/24*314} 314" transform="rotate(-90 60 60)"/><text class="fmt-num" x="60" y="62" text-anchor="middle" font-size="34" font-weight="700" fill="currentColor">8</text><text x="60" y="82" text-anchor="middle" font-size="12" fill="currentColor" opacity=".6">${esc(t('periods'))}</text></svg>
- <div class="fmt-copy"><div class="small muted fmt-name">${esc(t('fmts')[0][1])} · ${esc(t('fmts')[0][3])}</div><h2 class="fmt-desc" style="font-size:19px;line-height:1.3">${esc(t('fmts')[0][4])}</h2></div></div>
- <div class="fmt-bar" aria-hidden="true"><i></i></div>
- <div class="row" style="justify-content:space-between;margin-top:auto;gap:10px"><span class="small muted">${esc(t('fmtNote'))}</span><a class="btn ink" href="${PAGES.courses}">${esc(t('fmtBtn'))} <span aria-hidden="true">→</span></a></div>
-</section></div>
+${quizCard()}</div>
 <div class="sechead"><div><div class="lbl">${esc(t('progLbl'))}</div><h2>${esc(t('progH'))}</h2></div><a class="btn" href="${PAGES.courses}">${esc(t('seeAll'))} →</a></div>
 <div class="grid">${COURSES.map(card).join('')}</div>
 <div class="grid" style="margin-top:18px">${priCard('span6')}${shTeaser('span6')}</div>
@@ -204,9 +291,11 @@ courses:()=>`${crumb('courses')}
 <section class="glass w page-h"><div class="lbl">${esc(t('catLbl'))}</div><h1>${esc(t('catH'))}</h1><p>${esc(t('catP'))}</p>
  <div class="row" style="justify-content:space-between;margin-top:8px"><div class="seg" role="group" aria-label="${esc(t('filterAria'))}">
  ${[['all',t('all')],['open',t('open')],['locked',t('locked')]].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${filter===k}">${esc(l)}</button>`).join('')}</div>
- <label class="search" style="display:flex;width:min(340px,100%)">${svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')}<input id="q2" type="search" placeholder="${esc(t('catSearch'))}" value="${esc(q)}" aria-label="${esc(t('catSearch'))}"></label></div></section>
+ <label class="search" style="display:flex;width:min(340px,100%)">${svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')}<input id="q2" type="search" placeholder="${esc(t('catSearch'))}" value="${esc(q)}" aria-label="${esc(t('catSearch'))}"></label></div>
+ <div class="aud-bar"><span class="small muted">${esc(t('audLbl'))}</span>${audChips(true)}</div>${aud?`<div class="aud-note"><span>${esc(t('aud')[aud][2])}</span>${AUDS[aud].cta==='courses'?'':audCta()}</div>`:''}</section>
+${aud==='work'||aud==='org'?`<div class="grid" style="margin-top:18px">${aud==='work'?priCard('span12'):orgCard('span12')}</div>`:''}
 <div class="grid" id="cg" style="margin-top:18px">${courseGrid()}</div>
-<div class="grid" style="margin-top:18px">${orgCard('span6')}${priCard('span6')}</div>${footer()}`,
+<div class="grid" style="margin-top:18px">${aud==='work'?orgCard('span12'):aud==='org'?priCard('span12'):orgCard('span6')+priCard('span6')}</div>${footer()}`,
 
 about:()=>`${crumb('about')}
 <div class="grid">
@@ -238,6 +327,7 @@ contact:()=>`${crumb('contact')}
 <div class="grid">
 <section class="glass w page-h span12"><div class="lbl">${esc(t('ctLbl'))}</div><h1>${esc(t('ctH'))}</h1><p>${esc(t('ctP'))}</p></section>
 ${orgCard('span6')}${priCard('span6')}
+${reqCard('span12',false,'')}
 <section class="glass w span5"><div class="lbl" style="margin-bottom:6px">${esc(t('infoLbl'))}</div>
  <div class="contact-row"><div class="prof"><img class="avatar" src="${PHOTO}" alt=""><div><div class="small muted">${esc(t('lecturer'))}</div><b>Đoàn Tuấn Thanh</b></div></div></div>
  <div class="contact-row"><div><div class="small muted">${esc(t('email'))}</div><b style="overflow-wrap:anywhere">${MAIL}</b></div><button type="button" data-copy="${MAIL}">${esc(t('copy'))}</button></div>
@@ -277,13 +367,16 @@ function render(){
  document.title=t('titles')[page];
  document.body.innerHTML=shell();
  keep(document.body);
- setupFormats();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
 const refresh=()=>{const g=document.getElementById('cg');if(g){g.innerHTML=courseGrid();keep(g)}};
 
 document.addEventListener('click',async e=>{
- if(e.target.closest('#lang')){lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
+ if(e.target.closest('#lang')){QZ=null;lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
+ if(e.target.closest('[data-req]')){openReq();return}
+ const qs=e.target.closest('[data-qz]');if(qs){qzStart();return}
+ const qa=e.target.closest('[data-qa]');if(qa){qzAnswer(qa);return}
+ const au=e.target.closest('[data-aud]');if(au){setAud(au.dataset.aud);return}
  const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===f));refresh();return}
  const cp=e.target.closest('[data-copy]');if(cp){try{await navigator.clipboard.writeText(cp.dataset.copy);cp.textContent=t('copied')}catch(_){cp.textContent=t('copyFail')}}
 });
@@ -292,8 +385,8 @@ document.addEventListener('input',e=>{
  if(e.target.id==='q'){q=e.target.value.trim();sess.set('thanh-q',q);if(page==='courses'){const i=document.getElementById('q2');if(i)i.value=q;refresh()}}
 });
 document.addEventListener('keydown',e=>{if(e.target.id==='q'&&e.key==='Enter'&&page!=='courses'){location.href=PAGES.courses}});
-document.addEventListener('change',e=>{if(e.target.id==='q'&&page!=='courses'&&q)location.href=PAGES.courses});
-document.addEventListener('submit',async e=>{if(e.target.id!=='msg')return;e.preventDefault();
+document.addEventListener('change',e=>{if(e.target.id==='aud'){const k=e.target.value;if(page!=='courses'&&k){store.set(AUD_KEY,k);location.href=PAGES.courses;return}setAud(k);return}if(e.target.id==='q'&&page!=='courses'&&q)location.href=PAGES.courses});
+document.addEventListener('submit',async e=>{if(e.target.id==='rqf'){e.preventDefault();sendReq(e.target);return}if(e.target.id!=='msg')return;e.preventDefault();
  const text=t('msg')(document.getElementById('mn').value,document.getElementById('ms').value,document.getElementById('mb').value);
  const ok=document.getElementById('mok');try{await navigator.clipboard.writeText(text);ok.textContent=t('fOk')}catch(_){ok.textContent=t('fFail')}ok.style.display='block'});
 
