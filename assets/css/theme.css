@@ -124,3 +124,4 @@ html:root .brand img{object-fit:contain;background:radial-gradient(circle at 30%
 :root .idea-panel .idea-note{font-style:italic;color:var(--muted)}
 :root .idea-panel p{margin-left:0!important;margin-right:0!important;max-width:none!important;text-align:left}
 :root .idea-panel .idea-cover{width:100%;aspect-ratio:16/8;object-fit:cover;border-radius:18px;margin-bottom:18px;display:block}
+:root p,:root li,:root small{text-wrap:pretty}

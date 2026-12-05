@@ -442,3 +442,14 @@ a.sh-item.is-ph{cursor:pointer}
 @media (max-width:900px){.cmp-pick.big{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.cmp-grid{grid-template-columns:1fr}.cmp-pick.big .cmp-opt{min-height:0}}
 .sh-box.cmp-modal{background:light-dark(#fbf6f2,#1b0d1e);-webkit-backdrop-filter:none;backdrop-filter:none}
+/* Ngắt dòng gọn, cỡ chữ vừa phải */
+p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
+.quote{font-size:clamp(17px,1.45vw,19px);font-weight:400;line-height:1.65;max-width:46ch}
+.quote::before{font-size:52px}
+.page-h p{font-size:17px;max-width:52ch}
+.hero p.lead{font-size:17px}
+.post-body{font-size:16.5px;line-height:1.75}
+.post-lead{font-size:17px}
+@media (max-width:640px){.page-h p,.hero p.lead,.post-lead{font-size:16px}.quote{font-size:17px}}
+.hero h1 .script{font-size:1.27em;margin-left:.1em}
+:lang(en) .hero h1 .script{font-size:1.18em}
