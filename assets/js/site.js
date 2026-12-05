@@ -1,3 +1,4 @@
+try{if(localStorage.getItem('thanh-theme')==='light')document.documentElement.dataset.theme='light'}catch(_){}
 /* Cổng thông tin học tập THANH · giao diện mới
    Dùng cho: index.html, chuong-trinh.html, gioi-thieu.html, lien-he.html
    Các trang trong mon-hoc/ vẫn dùng assets/css/portal.css và assets/js/portal.js như cũ */
@@ -64,6 +65,7 @@ vi:{
  msg:(n,t,b)=>`Chào thầy Thanh, em là ${n}.\nChủ đề: ${t}\n\n${b}`,
  photoAlt:'Giảng viên Đoàn Tuấn Thanh trình bày tại hội nghị',profile:'Xem hồ sơ giảng viên',home:'Trang chủ',
  titles:{home:'Đoàn Tuấn Thanh | Chia sẻ và phụng sự cho cộng đồng',courses:'Chương trình học | Đoàn Tuấn Thanh',about:'Giới thiệu | Đoàn Tuấn Thanh',contact:'Liên hệ | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa | Đoàn Tuấn Thanh',blog:'Blog | Đoàn Tuấn Thanh'},
+ themeL:'Chuyển sang nền sáng',themeD:'Chuyển sang nền tối',
  langBtn:'Switch to English'
 },
 en:{
@@ -117,6 +119,7 @@ en:{
  msg:(n,t,b)=>`Hello Mr Thanh, my name is ${n}.\nTopic: ${t}\n\n${b}`,
  photoAlt:'Lecturer Đoàn Tuấn Thanh speaking at a conference',profile:'View lecturer profile',home:'Home',
  titles:{home:'Doan Tuan Thanh | Giving Back to the Community',courses:'Courses | Doan Tuan Thanh',about:'About | Doan Tuan Thanh',contact:'Contact | Doan Tuan Thanh',showcase:'AI showcase | Doan Tuan Thanh',blog:'Blog | Doan Tuan Thanh'},
+ themeL:'Switch to light mode',themeD:'Switch to dark mode',
  langBtn:'Chuyển sang tiếng Việt'
 }};
 const t=k=>T[lang][k];
@@ -190,7 +193,7 @@ function shell(){
  <div class="who"><a href="${PAGES.home}"><b>${esc(t('portal'))}</b></a><span>${esc(t('who'))}</span></div>
  <label class="search">${svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')}<input id="q" type="search" placeholder="${esc(t('search'))}" aria-label="${esc(t('search'))}"></label>
  ${audSelect()}
- <button class="lang" id="lang" type="button" aria-label="${esc(t('langBtn'))}" title="${esc(t('langBtn'))}">${lang==='vi'?'<b>VI</b><span>/EN</span>':'<b>EN</b><span>/VI</span>'}</button>
+ ${themeBtn()}<button class="lang" id="lang" type="button" aria-label="${esc(t('langBtn'))}" title="${esc(t('langBtn'))}">${lang==='vi'?'<b>VI</b><span>/EN</span>':'<b>EN</b><span>/VI</span>'}</button>
  <a class="btn pri zbtn" href="${PAGES.contact}" aria-label="${esc(t('zalo'))}">${svg(ICON.contact)}<span class="t">${esc(t('zalo'))}</span></a>
 </header>
 <main id="view" tabindex="-1">${VIEW[page]()}</main>
@@ -517,6 +520,8 @@ function render(){
  shPaint();blogPaint();postFx();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
+const isLight=()=>document.documentElement.dataset.theme==='light';
+const themeBtn=()=>`<button class="lang theme-t" id="themet" type="button" aria-label="${esc(isLight()?t('themeD'):t('themeL'))}" title="${esc(isLight()?t('themeD'):t('themeL'))}">${isLight()?'<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z\"/></svg>':'<svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4.2\"/><path d=\"M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6\"/></svg>'}</button>`;
 const blogVid=()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData;return `<div class="bh-media" aria-hidden="true">${calm?'<img src="assets/media/blog-bg.jpg" alt="">':'<video autoplay muted loop playsinline preload="metadata" poster="assets/media/blog-bg.jpg"><source src="assets/media/blog-bg.mp4" type="video/mp4"></video>'}</div>`};
 const postFx=()=>{const els=document.querySelectorAll('.fx');const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;const run=el=>{el.classList.add('in');el.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;if(calm){n.textContent=to;return}const t0=performance.now();const st=k=>{const q=Math.min(1,(k-t0)/1100);n.textContent=Math.round(to*(1-Math.pow(1-q,3))).toLocaleString('vi-VN');if(q<1)requestAnimationFrame(st)};requestAnimationFrame(st)});if(el.matches('[data-count]'))0};
  if(!('IntersectionObserver' in window)){els.forEach(run);return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target)}}),{threshold:.25});els.forEach(el=>io.observe(el))};
@@ -529,6 +534,7 @@ document.addEventListener('click',async e=>{
  const ck=e.target.closest('[data-cmp]');if(ck){cmpSet(ck.dataset.cmp);return}
  if(e.target.closest('[data-cmpz]')){cmpCopy(true);return}
  if(e.target.closest('[data-cmpc]')){cmpCopy(false);return}
+ if(e.target.closest('#themet')){const L=!isLight();if(L)document.documentElement.dataset.theme='light';else delete document.documentElement.dataset.theme;try{localStorage.setItem('thanh-theme',L?'light':'dark')}catch(_){}const b=document.getElementById('themet');if(b)b.outerHTML=themeBtn();return}
  if(e.target.closest('#lang')){QZ=null;lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
  const shb=e.target.closest('[data-sh]');if(shb){shOpen(+shb.dataset.sh);return}
  const shf=e.target.closest('[data-shf]');if(shf){shFmt=shf.dataset.shf;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
