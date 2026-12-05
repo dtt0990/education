@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Chấm điểm | Lớp học Thanh Đoàn</title>
+<link rel="icon" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="lop.css">
+</head>
+<body>
+<header class="top"><div class="mark">TĐ</div><div><b>Chấm điểm Mini Project</b><small id="hdSub">Trang giảng viên</small></div><div class="sp"></div>
+  <select id="selLop" class="hide" style="width:auto;max-width:200px"></select></header>
+<main class="wrap">
+
+<section id="vPin" class="card" style="max-width:420px;margin:40px auto">
+  <h1>Trang giảng viên</h1>
+  <label for="iPin">Mã PIN giảng viên</label><input type="password" id="iPin" inputmode="numeric" autocomplete="off">
+  <div id="mPin" class="msg hide"></div>
+  <div class="row" style="margin-top:14px"><button class="btn" id="btnPin">Vào</button></div>
+</section>
+
+<section id="vApp" class="hide">
+  <div class="tabs" id="tabs">
+    <button data-t="cham" class="on">Chấm</button><button data-t="trinhbay">Trình bày</button><button data-t="giay">Nộp giấy</button><button data-t="lop">Lớp và danh sách</button>
+  </div>
+  <div id="mApp" class="msg hide"></div>
+
+  <!-- CHẤM -->
+  <div id="tCham">
+    <div class="card">
+      <div class="row"><b class="grow">Mốc đang mở cho sinh viên nộp</b><span class="mut small" id="qInfo"></span><button class="btn alt sm" id="btnProcess">Chấm AI ngay</button></div>
+      <div class="chips" id="mocOpen" style="margin-top:10px"></div>
+    </div>
+    <div class="row" style="margin:6px 0 10px">
+      <div class="chips" id="filt"></div><div class="grow"></div>
+      <button class="btn pur sm" id="btnBulk">Đồng ý hàng loạt</button>
+    </div>
+    <div class="legend" style="margin-bottom:8px"><span><i style="background:rgba(255,255,255,.08)"></i>Chờ AI</span><span><i style="background:rgba(200,138,36,.5)"></i>AI đã gợi ý</span><span><i style="background:var(--pur)"></i>Đã xác nhận</span><span><i style="background:var(--red)"></i>Lỗi hoặc cảnh báo</span></div>
+    <div class="card scroll" style="padding:6px 10px"><table id="grid"></table></div>
+  </div>
+
+  <!-- TRÌNH BÀY -->
+  <div id="tTrinhbay" class="hide">
+    <div class="msg info">Bấm điểm ngay khi sinh viên trình bày xong. Tiêu chí 6 gồm 2 ý, mỗi ý tối đa 0,5. Cần sinh viên đã nộp mốc 4.</div>
+    <div class="row" style="margin-bottom:8px"><button class="btn alt sm" id="btnPick">Bốc thăm 1 sinh viên</button><span id="picked" class="mut"></span></div>
+    <div class="card scroll" style="padding:6px 10px"><table id="tbTB"></table></div>
+  </div>
+
+  <!-- GIẤY -->
+  <div id="tGiay" class="hide">
+    <div class="card" style="max-width:640px">
+      <h2>Tải bài viết tay</h2>
+      <p class="mut small">Chụp rõ, đủ sáng, mỗi trang một ảnh. AI sẽ đọc chữ viết tay, chép ra văn bản và gợi ý điểm như bài nộp trực tuyến.</p>
+      <label for="gSV">Sinh viên</label><input type="text" id="gSV" list="dlSV" placeholder="Gõ mã hoặc tên">
+      <datalist id="dlSV"></datalist>
+      <label for="gMoc">Mốc</label><select id="gMoc"></select>
+      <label for="gFile">Ảnh bài làm</label><input type="file" id="gFile" accept="image/*" capture="environment" multiple>
+      <div class="files" id="gList"></div>
+      <div id="mGiay" class="msg hide"></div>
+      <div class="row" style="margin-top:12px"><button class="btn" id="btnGiay">Tải lên và chấm</button></div>
+    </div>
+  </div>
+
+  <!-- LỚP -->
+  <div id="tLop" class="hide">
+    <div class="card">
+      <h2>Thông tin lớp</h2>
+      <div class="row"><div class="grow"><label for="cMa">Mã lớp (viết liền, không dấu)</label><input type="text" id="cMa" placeholder="VD: VHNT_DA01"></div>
+        <div class="grow"><label for="cTen">Tên lớp</label><input type="text" id="cTen" placeholder="VD: Điện ảnh K15"></div></div>
+      <div class="row"><div class="grow"><label for="cNganh">Ngành</label><select id="cNganh"></select></div>
+        <div class="grow"><label for="cNgay">Ngày học</label><input type="text" id="cNgay" placeholder="VD: 12/01/2027"></div></div>
+      <div class="row" style="margin-top:12px"><button class="btn" id="btnSaveLop">Lưu lớp</button><button class="btn alt" id="btnNewLop">Tạo lớp mới</button></div>
+    </div>
+    <div class="card" id="cardDS">
+      <h2>Danh sách sinh viên</h2>
+      <p class="mut small">Dán từ Excel, mỗi dòng một sinh viên theo thứ tự cột: Mã SV, Họ và tên, Email, Nhóm (nhóm có thể để trống). Dán lại sẽ cập nhật, không tạo trùng.</p>
+      <textarea id="dsPaste" rows="6" placeholder="2112345&#9;Nguyễn Văn An&#9;an@gmail.com&#9;Nhóm 1"></textarea>
+      <div class="row" style="margin-top:10px"><button class="btn" id="btnImport">Nhập danh sách</button>
+        <span class="mut small">Chia nhóm tự động, mỗi nhóm</span><input type="number" id="gSize" value="5" min="2" max="10" style="width:70px"><button class="btn alt sm" id="btnGroups">Chia nhóm</button></div>
+      <div class="scroll" style="margin-top:12px"><table id="tbDS"></table></div>
+    </div>
+    <div class="card" id="cardPub">
+      <h2>Công bố và xuất điểm</h2>
+      <div class="row"><label style="margin:0"><input type="checkbox" id="pub"> Công bố toàn bộ điểm lên màn hình chiếu và trang sinh viên</label></div>
+      <div class="row" style="margin-top:8px"><span class="mut small">Tên hiển thị trên màn hình chiếu</span><select id="hienTen" style="width:auto"><option value="short">Viết tắt (N.V. An)</option><option value="full">Họ tên đầy đủ</option></select></div>
+      <div class="row" style="margin-top:12px"><button class="btn" id="btnExport">Xuất bảng điểm</button><span id="expOut" class="small"></span></div>
+      <h3 style="margin-top:16px">Đường dẫn</h3>
+      <div class="small" id="links"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="drawer hide" id="drawer"><div class="pane" id="dPane"></div><div class="foot" id="dFoot"></div></div>
+
+<script src="lop.js"></script>
+<script>
+let PIN = '', META = null, LOP = '', ST = null, filt = 'all', tab = 'cham', timer = null, openId = null;
+const RB = () => META.rubric;
+const itemsOf = m => RB().filter(c => c.moc === m).flatMap(c => c.items);
+const maxOf = m => itemsOf(m).reduce((a, i) => a + i.max, 0);
+const sumOf = (sc, m) => sc ? itemsOf(m).reduce((a, i) => a + (sc[i.k] !== undefined ? Number(sc[i.k]) : 0), 0) : null;
+const subOf = (sv, m) => ST.subs.find(s => s.maSV === sv && s.moc === m);
+const svName = sv => (ST.students.find(s => s.maSV === sv) || {}).hoTen || sv;
+const say = (t, k) => { msg($('#mApp'), t, k); if (t) setTimeout(() => msg($('#mApp'), ''), 5000); };
+
+async function enter() {
+  PIN = $('#iPin').value.trim();
+  try {
+    META = await api({a: 'ad_classes', pin: PIN});
+    try { sessionStorage.setItem('gv_pin', PIN); } catch (e) {}
+    $('#vPin').classList.add('hide'); $('#vApp').classList.remove('hide'); $('#selLop').classList.remove('hide');
+    $('#cNganh').innerHTML = Object.entries(META.nganh).map(([k, v]) => `<option value="${k}">${v.ten}</option>`).join('');
+    $('#gMoc').innerHTML = [1, 2, 3, 4].map(m => `<option value="${m}">Mốc ${m}: ${META.moc[m].ten}</option>`).join('');
+    fillLop(store.get('gv_lop', '') || (META.lop[0] && META.lop[0].maLop) || '');
+    if (!LOP) setTab('lop');
+  } catch (e) { msg($('#mPin'), esc(e.message), 'err'); }
+}
+
+function fillLop(sel) {
+  $('#selLop').innerHTML = META.lop.length ? META.lop.map(l => `<option value="${l.maLop}">${esc(l.tenLop || l.maLop)}</option>`).join('') : '<option value="">Chưa có lớp</option>';
+  if (sel && META.lop.some(l => l.maLop === sel)) $('#selLop').value = sel;
+  LOP = $('#selLop').value;
+  store.set('gv_lop', LOP);
+  load();
+}
+
+async function load(quiet) {
+  if (!LOP) { ST = null; paint(); return; }
+  try { ST = await api({a: 'ad_state', pin: PIN, lop: LOP}); paint(); }
+  catch (e) { if (!quiet) say(esc(e.message), 'err'); }
+}
+
+function paint() {
+  const L = ST && ST.lop;
+  $('#hdSub').textContent = L ? `${L.tenLop}${L.ngay ? ' | ' + L.ngay : ''} | ${ST.students.length} sinh viên` : 'Trang giảng viên';
+  if (L) { $('#cMa').value = L.maLop; $('#cTen').value = L.tenLop; $('#cNganh').value = L.nganh; $('#cNgay').value = L.ngay; $('#cMa').disabled = true; }
+  $('#cardDS').classList.toggle('hide', !L); $('#cardPub').classList.toggle('hide', !L);
+  if (!L) return;
+  $('#pub').checked = L.congBo; $('#hienTen').value = L.hienTen;
+  $('#mocOpen').innerHTML = [1, 2, 3, 4].map(m => `<button class="chip ${L.mocMo.includes(m) ? 'on' : ''}" data-m="${m}">Mốc ${m} | ${META.moc[m].gio}</button>`).join('');
+  $$('#mocOpen .chip').forEach(b => b.onclick = () => toggleMoc(+b.dataset.m));
+  $('#qInfo').textContent = ST.hangDoi ? `${ST.hangDoi} bài đang chờ AI` : 'Hàng đợi trống';
+  const n = st => ST.subs.filter(s => s.trangThai === st).length;
+  $('#filt').innerHTML = [['all', 'Tất cả'], ['goiy', `Chờ xác nhận (${n('goiy')})`], ['loi', `Lỗi (${n('loi')})`], ['thieu', 'Chưa nộp đủ']]
+    .map(([k, t]) => `<button class="chip ${filt === k ? 'on' : ''}" data-f="${k}">${t}</button>`).join('');
+  $$('#filt .chip').forEach(b => b.onclick = () => { filt = b.dataset.f; paint(); });
+  paintGrid(); paintTB(); paintDS(); paintLinks();
+  $('#dlSV').innerHTML = ST.students.map(s => `<option value="${s.maSV} | ${esc(s.hoTen)}">`).join('');
+}
+
+function cell(sv, m) {
+  const s = subOf(sv, m);
+  if (!s) return '<span class="st">·</span>';
+  let label = {cho: 'Chờ AI', dang: 'AI đang chấm', loi: 'Lỗi'}[s.trangThai] || '';
+  if (s.trangThai === 'goiy') label = fmt(sumOf(s.aiDiem, m)) + ' AI';
+  if (s.trangThai === 'xacnhan') label = fmt(sumOf(s.gvDiem, m));
+  return `<span class="st ${s.trangThai} ${s.aiCanhBao ? 'warn' : ''}" data-id="${s.id}" title="${s.nguon === 'giay' ? 'Bài viết tay' : ''}">${label}${s.nguon === 'giay' ? ' ✎' : ''}</span>`;
+}
+
+function paintGrid() {
+  const L = ST.lop;
+  let rows = ST.students.slice().sort((a, b) => (a.nhom || '').localeCompare(b.nhom || '', 'vi', {numeric: true}) || a.maSV.localeCompare(b.maSV));
+  if (filt === 'goiy') rows = rows.filter(s => [1, 2, 3, 4].some(m => (subOf(s.maSV, m) || {}).trangThai === 'goiy'));
+  if (filt === 'loi') rows = rows.filter(s => [1, 2, 3, 4].some(m => (subOf(s.maSV, m) || {}).trangThai === 'loi'));
+  if (filt === 'thieu') rows = rows.filter(s => L.mocMo.some(m => !subOf(s.maSV, m)));
+  const total = sv => { let t = 0, ok = true; RB().forEach(c => { const s = subOf(sv, c.moc); if (s && s.trangThai === 'xacnhan') t += c.items.reduce((a, i) => a + Number(s.gvDiem[i.k] || 0), 0); else ok = false; }); return {t, ok}; };
+  $('#grid').innerHTML = `<tr><th>Sinh viên</th><th class="hide-m">Nhóm</th>${[1, 2, 3, 4].map(m => `<th class="num">M${m}<br><small>/${fmt(maxOf(m))}</small></th>`).join('')}<th class="num">Tổng</th></tr>` +
+    rows.map(s => { const T = total(s.maSV); return `<tr><td><b>${esc(s.hoTen)}</b><br><small class="mut">${s.maSV}</small></td><td class="hide-m small">${esc(s.nhom)}</td>${[1, 2, 3, 4].map(m => `<td class="num">${cell(s.maSV, m)}</td>`).join('')}<td class="num"><b>${fmt(T.t)}</b>${T.ok ? '' : '<br><small class="mut">tạm</small>'}</td></tr>`; }).join('') +
+    (rows.length ? '' : `<tr><td colspan="7" class="mut">Không có sinh viên phù hợp.</td></tr>`);
+  $$('#grid .st[data-id]').forEach(el => el.onclick = () => openSub(el.dataset.id));
+}
+
+async function toggleMoc(m) {
+  const cur = ST.lop.mocMo, next = cur.includes(m) ? cur.filter(x => x !== m) : [...cur, m].sort();
+  try { const r = await api({a: 'ad_set', pin: PIN, lop: LOP, mocMo: next.length ? next : [0]}); ST.lop = r.lop; paint(); say(`Mốc ${m} đã ${next.includes(m) ? 'mở' : 'đóng'}.`, 'ok'); }
+  catch (e) { say(esc(e.message), 'err'); }
+}
+
+/* ---------- Ngăn chấm chi tiết ---------- */
+async function openSub(id) {
+  const s = ST.subs.find(x => x.id === id); if (!s) return;
+  openId = id;
+  const its = itemsOf(s.moc), base = s.gvDiem || {}, ai = s.aiDiem || {};
+  const fields = META.moc[s.moc].fields.filter(([k]) => s.noiDung[k]).map(([k, t]) => `<div class="fld"><b>${esc(t)}</b><div>${esc(s.noiDung[k])}</div></div>`).join('');
+  $('#dPane').innerHTML = `
+    <div class="row"><div class="grow"><h2 style="margin:0">${esc(svName(s.maSV))}</h2><div class="mut small">${s.maSV} | Mốc ${s.moc}: ${META.moc[s.moc].ten} | nộp ${timeVN(s.thoiGian)}${s.nguon === 'giay' ? ' | bài viết tay' : ''}</div></div><button class="btn alt sm" id="dClose">Đóng</button></div>
+    ${s.aiCanhBao ? `<div class="msg err"><b>Cảnh báo:</b> ${esc(s.aiCanhBao)}</div>` : ''}
+    ${s.aiLoi ? `<div class="msg err"><b>Lỗi AI:</b> ${esc(s.aiLoi)}</div>` : ''}
+    ${['cho', 'dang'].includes(s.trangThai) ? `<div class="msg info">AI chưa chấm xong bài này. Bạn vẫn có thể tự nhập điểm.</div>` : ''}
+    <h3 style="margin-top:14px">Điểm</h3>
+    ${its.map(i => `<div class="item"><div class="hd"><div class="t">${esc(i.ten)} <span class="mut">(tối đa ${fmt(i.max)})</span>${i.live ? '<br><small class="mut">Chỉnh sau phần trình bày</small>' : ''}</div>
+      <input type="text" inputmode="decimal" data-k="${i.k}" data-max="${i.max}" value="${fmt(base[i.k] !== undefined ? base[i.k] : ai[i.k] !== undefined ? ai[i.k] : '')}"></div>
+      ${i.live ? `<div class="q" data-k="${i.k}">${[0, 0.25, 0.5].map(v => `<button type="button" data-v="${v}">${fmt(v)}</button>`).join('')}</div>` : ''}
+      ${s.aiLyDo && s.aiLyDo[i.k] ? `<div class="why">AI gợi ý ${fmt(ai[i.k])}: ${esc(s.aiLyDo[i.k])}</div>` : ''}</div>`).join('')}
+    <div class="row"><b class="grow">Tổng mốc ${s.moc}</b><b id="dSum" class="big" style="font-size:22px"></b></div>
+    ${s.aiNhanXet ? `<div class="fld"><b>Góp ý AI soạn cho sinh viên</b><div>${esc(s.aiNhanXet)}</div></div>` : ''}
+    <h3 style="margin-top:16px">Bài làm</h3>
+    ${s.noiDung._vanBan ? `<div class="fld"><b>AI chép lại từ bài viết tay</b><div>${esc(s.noiDung._vanBan)}</div></div>` : ''}
+    ${fields || (s.noiDung._vanBan ? '' : '<p class="mut small">Không có phần viết.</p>')}
+    ${s.tep.length ? `<h3 style="margin-top:12px">Tệp đính kèm</h3>${s.tep.map(f => `<div class="item"><div class="row"><span class="grow small">${esc(f.name)} <span class="mut">${(f.size / 1048576).toFixed(1)}MB</span></span><button class="btn alt sm" data-f="${f.id}">Xem</button></div><div class="pv" id="pv_${f.id}"></div></div>`).join('')}` : ''}`;
+  $('#dFoot').innerHTML = `<button class="btn" id="dOk">Đồng ý điểm</button><button class="btn alt" id="dRe">Cho AI chấm lại</button><span class="grow"></span><button class="btn alt sm" id="dNext">Bài kế</button>`;
+  $('#drawer').classList.remove('hide');
+  const upd = () => { let t = 0; $$('#dPane input[data-k]').forEach(x => { const v = parseFloat(x.value.replace(',', '.')); if (!isNaN(v)) t += v; }); $('#dSum').textContent = fmt(t) + ' / ' + fmt(maxOf(s.moc)); $$('#dPane .q').forEach(q => { const v = parseFloat($(`#dPane input[data-k="${q.dataset.k}"]`).value.replace(',', '.')); $$('button', q).forEach(b => b.classList.toggle('on', Number(b.dataset.v) === v)); }); };
+  $$('#dPane input[data-k]').forEach(x => x.oninput = upd);
+  $$('#dPane .q button').forEach(b => b.onclick = () => { $(`#dPane input[data-k="${b.parentNode.dataset.k}"]`).value = fmt(b.dataset.v); upd(); });
+  upd();
+  $('#dClose').onclick = closeD;
+  $$('#dPane [data-f]').forEach(b => b.onclick = () => preview(b.dataset.f, b));
+  $('#dOk').onclick = () => confirmSub(s);
+  $('#dRe').onclick = async () => { try { await api({a: 'ad_rescore', pin: PIN, id: s.id}); say('Đã đưa bài vào hàng đợi chấm lại.', 'ok'); closeD(); load(true); } catch (e) { say(esc(e.message), 'err'); } };
+  $('#dNext').onclick = () => { const nx = ST.subs.find(x => x.trangThai === 'goiy' && x.id !== s.id); if (nx) openSub(nx.id); else { say('Hết bài chờ xác nhận.', 'ok'); closeD(); } };
+}
+
+function closeD() { $('#drawer').classList.add('hide'); openId = null; }
+$('#drawer').onclick = e => { if (e.target.id === 'drawer') closeD(); };
+
+async function preview(id, btn) {
+  btn.disabled = true; btn.innerHTML = '<span class="spin"></span>';
+  try {
+    const r = await api({a: 'ad_file', pin: PIN, id});
+    $('#pv_' + id).innerHTML = (r.data ? `<img src="data:${r.mime};base64,${r.data}" alt="">` : '') + `<div class="small" style="margin-top:6px"><a href="${r.url}" target="_blank" rel="noopener">Mở tệp gốc trên Google Drive</a>${r.thumb ? ' (ảnh trên là hình thu nhỏ)' : ''}</div>`;
+    btn.remove();
+  } catch (e) { btn.disabled = false; btn.textContent = 'Xem'; say(esc(e.message), 'err'); }
+}
+
+async function confirmSub(s) {
+  const scores = {}; let bad = false;
+  $$('#dPane input[data-k]').forEach(x => { const v = x.value.trim(); if (v === '') return; const n = parseFloat(v.replace(',', '.')); if (isNaN(n) || n < 0 || n > Number(x.dataset.max)) bad = true; scores[x.dataset.k] = n; });
+  if (bad) return say('Có điểm ngoài khoảng cho phép.', 'err');
+  const missing = itemsOf(s.moc).filter(i => scores[i.k] === undefined);
+  try {
+    const r = await api({a: 'ad_confirm', pin: PIN, id: s.id, scores});
+    Object.assign(s, r.sub);
+    say(missing.length ? 'Đã lưu. Còn ý chưa có điểm nên bài chưa tính là xác nhận.' : 'Đã xác nhận.', 'ok');
+    paint();
+    const nx = ST.subs.find(x => x.trangThai === 'goiy' && x.id !== s.id);
+    if (nx && !missing.length) openSub(nx.id); else closeD();
+  } catch (e) { say(esc(e.message), 'err'); }
+}
+
+$('#btnBulk').onclick = async () => {
+  const list = ST.subs.filter(s => s.trangThai === 'goiy' && !s.aiCanhBao && s.aiDiem);
+  if (!list.length) return say('Không có bài nào để đồng ý hàng loạt.', 'info');
+  if (!confirm(`Đồng ý điểm AI gợi ý cho ${list.length} bài không có cảnh báo? Tiêu chí 6 (trình bày) vẫn để anh chấm riêng.`)) return;
+  let ok = 0;
+  for (const s of list) {
+    const sc = {}; itemsOf(s.moc).forEach(i => { if (!i.live) sc[i.k] = s.aiDiem[i.k]; else if (s.gvDiem && s.gvDiem[i.k] !== undefined) sc[i.k] = s.gvDiem[i.k]; });
+    try { await api({a: 'ad_confirm', pin: PIN, id: s.id, scores: sc}); ok++; } catch (e) {}
+  }
+  say(`Đã đồng ý ${ok} bài.`, 'ok'); load(true);
+};
+
+$('#btnProcess').onclick = async () => {
+  const b = $('#btnProcess'); b.disabled = true; b.innerHTML = '<span class="spin"></span> Đang chấm';
+  try { const r = await api({a: 'ad_process', pin: PIN}); say(r.done ? `AI vừa chấm xong ${r.done} bài.` : 'Hàng đợi trống hoặc đang có lượt chấm tự động chạy.', 'ok'); } catch (e) { say(esc(e.message), 'err'); }
+  b.disabled = false; b.textContent = 'Chấm AI ngay'; load(true);
+};
+
+/* ---------- Trình bày ---------- */
+function paintTB() {
+  const live = itemsOf(4).filter(i => i.live);
+  const rows = ST.students.slice().sort((a, b) => (a.nhom || '').localeCompare(b.nhom || '', 'vi', {numeric: true}) || a.maSV.localeCompare(b.maSV));
+  $('#tbTB').innerHTML = `<tr><th>Sinh viên</th>${live.map(i => `<th>${esc(i.ten)}</th>`).join('')}</tr>` + rows.map(st => {
+    const s = subOf(st.maSV, 4), g = (s && s.gvDiem) || {};
+    return `<tr id="tb_${st.maSV}"><td><b>${esc(st.hoTen)}</b><br><small class="mut">${st.maSV} | ${esc(st.nhom)}</small></td>${live.map(i => s ? `<td><div class="q" data-id="${s.id}" data-k="${i.k}">${[0, 0.25, 0.5].map(v => `<button type="button" data-v="${v}" class="${g[i.k] !== undefined && Number(g[i.k]) === v ? 'on' : ''}">${fmt(v)}</button>`).join('')}</div></td>` : `<td class="mut small">Chưa nộp mốc 4</td>`).join('')}</tr>`;
+  }).join('');
+  $$('#tbTB .q button').forEach(b => b.onclick = async () => {
+    const q = b.parentNode, v = Number(b.dataset.v);
+    $$('button', q).forEach(x => x.classList.toggle('on', x === b));
+    try { const r = await api({a: 'ad_confirm', pin: PIN, id: q.dataset.id, scores: {[q.dataset.k]: v}}); const s = ST.subs.find(x => x.id === q.dataset.id); Object.assign(s, r.sub); paintGrid(); }
+    catch (e) { say(esc(e.message), 'err'); }
+  });
+}
+$('#btnPick').onclick = () => {
+  const pool = ST.students.filter(st => { const s = subOf(st.maSV, 4); return s && !(s.gvDiem && s.gvDiem.c6a !== undefined && s.gvDiem.c6b !== undefined); });
+  if (!pool.length) return $('#picked').textContent = 'Không còn sinh viên nào chờ trình bày.';
+  const p = pool[Math.floor(Math.random() * pool.length)];
+  $('#picked').innerHTML = `<b style="color:var(--gold)">${esc(p.hoTen)}</b> (${esc(p.nhom)})`;
+  const tr = $('#tb_' + p.maSV); if (tr) { tr.scrollIntoView({block: 'center', behavior: 'smooth'}); tr.style.outline = '2px solid var(--gold)'; setTimeout(() => tr.style.outline = '', 4000); }
+};
+
+/* ---------- Nộp giấy ---------- */
+let gFiles = [];
+$('#gFile').onchange = e => { for (const f of e.target.files) gFiles.push(f); e.target.value = ''; gList(); };
+function gList() {
+  $('#gList').innerHTML = gFiles.map((f, i) => `<div class="f"><img src="${URL.createObjectURL(f)}" alt=""><span>Trang ${i + 1}</span><button type="button" data-i="${i}">×</button></div>`).join('');
+  $$('#gList button').forEach(b => b.onclick = () => { gFiles.splice(+b.dataset.i, 1); gList(); });
+}
+$('#btnGiay').onclick = async () => {
+  const maSV = $('#gSV').value.split('|')[0].trim().toUpperCase();
+  if (!ST.students.some(s => s.maSV === maSV)) return msg($('#mGiay'), 'Chọn sinh viên trong danh sách.', 'err');
+  if (!gFiles.length) return msg($('#mGiay'), 'Chưa có ảnh.', 'err');
+  const b = $('#btnGiay'); b.disabled = true; b.innerHTML = '<span class="spin"></span> Đang tải';
+  try {
+    const files = []; for (const f of gFiles) files.push(await readFile(f));
+    await api({a: 'ad_paper', pin: PIN, lop: LOP, maSV, moc: +$('#gMoc').value, files}, 2);
+    msg($('#mGiay'), `Đã tải bài viết tay của ${esc(svName(maSV))}, mốc ${$('#gMoc').value}. AI sẽ chấm trong ít phút.`, 'ok');
+    gFiles = []; gList(); $('#gSV').value = ''; load(true);
+  } catch (e) { msg($('#mGiay'), esc(e.message), 'err'); }
+  b.disabled = false; b.textContent = 'Tải lên và chấm';
+};
+
+/* ---------- Lớp ---------- */
+function paintDS() {
+  $('#tbDS').innerHTML = `<tr><th>Mã SV</th><th>Họ và tên</th><th class="hide-m">Email</th><th>Nhóm</th><th>PIN</th></tr>` + ST.students.map(s => `<tr><td>${s.maSV}</td><td>${esc(s.hoTen)}</td><td class="hide-m small">${esc(s.email)}</td><td>${esc(s.nhom)}</td><td>${s.coPin ? `<button class="btn alt sm" data-r="${s.maSV}">Đặt lại</button>` : '<span class="mut small">chưa đặt</span>'}</td></tr>`).join('');
+  $$('#tbDS [data-r]').forEach(b => b.onclick = async () => { if (!confirm('Xóa PIN để sinh viên đặt lại?')) return; try { await api({a: 'ad_resetpin', pin: PIN, lop: LOP, maSV: b.dataset.r}); say('Đã xóa PIN. Sinh viên vào lại và tự đặt PIN mới.', 'ok'); load(true); } catch (e) { say(esc(e.message), 'err'); } });
+}
+function paintLinks() {
+  const sv = studentLink(LOP), ch = new URL('chieu.html?l=' + encodeURIComponent(LOP), location.href).href;
+  $('#links').innerHTML = `Trang nộp bài cho sinh viên: <a href="${sv}" target="_blank">${sv}</a><br>Màn hình chiếu: <a href="${ch}" target="_blank">${ch}</a>`;
+}
+$('#btnSaveLop').onclick = async () => {
+  try {
+    const r = await api({a: 'ad_class_save', pin: PIN, maLop: $('#cMa').value, tenLop: $('#cTen').value, nganh: $('#cNganh').value, ngay: $('#cNgay').value});
+    META = await api({a: 'ad_classes', pin: PIN}); fillLop(r.lop.maLop); say('Đã lưu lớp.', 'ok');
+  } catch (e) { say(esc(e.message), 'err'); }
+};
+$('#btnNewLop').onclick = () => { ['#cMa', '#cTen', '#cNgay'].forEach(s => $(s).value = ''); $('#cMa').disabled = false; $('#cMa').focus(); };
+$('#btnImport').onclick = async () => {
+  const rows = $('#dsPaste').value.split(/\r?\n/).map(l => l.split(/\t|;|,(?=\s*\S+@)|\s{2,}/).map(x => x.trim())).filter(r => r[0] && !/^(mã|ma|stt)/i.test(r[0]));
+  if (!rows.length) return say('Chưa có dòng nào hợp lệ.', 'err');
+  try { const r = await api({a: 'ad_students', pin: PIN, lop: LOP, rows}); say(`Thêm ${r.added}, cập nhật ${r.updated} sinh viên.`, 'ok'); $('#dsPaste').value = ''; load(); } catch (e) { say(esc(e.message), 'err'); }
+};
+$('#btnGroups').onclick = async () => {
+  if (ST.students.some(s => s.nhom) && !confirm('Chia lại sẽ ghi đè nhóm hiện có. Tiếp tục?')) return;
+  try { const r = await api({a: 'ad_groups', pin: PIN, lop: LOP, size: $('#gSize').value}); say(`Đã chia ${r.groups} nhóm.`, 'ok'); load(); } catch (e) { say(esc(e.message), 'err'); }
+};
+$('#pub').onchange = async e => {
+  if (e.target.checked && !confirm('Công bố toàn bộ điểm lên màn hình chiếu và trang sinh viên?')) { e.target.checked = false; return; }
+  try { const r = await api({a: 'ad_set', pin: PIN, lop: LOP, congBo: e.target.checked}); ST.lop = r.lop; say(r.lop.congBo ? 'Đã công bố điểm.' : 'Đã ẩn điểm.', 'ok'); } catch (er) { say(esc(er.message), 'err'); }
+};
+$('#hienTen').onchange = async e => { try { const r = await api({a: 'ad_set', pin: PIN, lop: LOP, hienTen: e.target.value}); ST.lop = r.lop; } catch (er) { say(esc(er.message), 'err'); } };
+$('#btnExport').onclick = async () => {
+  const b = $('#btnExport'); b.disabled = true;
+  try { const r = await api({a: 'ad_export', pin: PIN, lop: LOP}); $('#expOut').innerHTML = `Xong ${r.soSV} sinh viên: <a href="${r.xlsx}" target="_blank">Tải Excel</a> | <a href="${r.url}" target="_blank">Mở Google Sheet</a>`; }
+  catch (e) { say(esc(e.message), 'err'); }
+  b.disabled = false;
+};
+
+/* ---------- Chung ---------- */
+function setTab(t) {
+  tab = t;
+  $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+  ['cham', 'trinhbay', 'giay', 'lop'].forEach(x => $('#t' + x[0].toUpperCase() + x.slice(1)).classList.toggle('hide', x !== t));
+}
+$$('#tabs button').forEach(b => b.onclick = () => setTab(b.dataset.t));
+$('#selLop').onchange = () => fillLop($('#selLop').value);
+$('#btnPin').onclick = enter;
+$('#iPin').onkeydown = e => { if (e.key === 'Enter') enter(); };
+try { const p = sessionStorage.getItem('gv_pin'); if (p) { $('#iPin').value = p; enter(); } } catch (e) {}
+setInterval(() => { if (PIN && LOP && !document.hidden && !openId) load(true); }, 15000);
+</script>
+</body>
+</html>

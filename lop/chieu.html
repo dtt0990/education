@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Màn hình lớp | Thanh Đoàn</title>
+<link rel="icon" href="../assets/images/favicon.svg">
+<link rel="stylesheet" href="lop.css">
+<style>
+body{font-size:17px}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.hero .grow h1{font-size:clamp(26px,3.2vw,44px);margin:0}
+.mocs{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.mocs span{padding:6px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px}
+.mocs span.on{background:var(--gold);color:#1a0f05;border-color:var(--gold);font-weight:800}
+.rank td,.rank th{font-size:16px;padding:10px 8px}
+.rank td.tong{font-weight:800;color:var(--gold);font-size:19px}
+.gcard h3{font-size:24px}.grid-g{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}.mrow{grid-template-columns:44px 1fr 92px;font-size:18px;margin:12px 0}.mrow small{white-space:nowrap}.mrow .avg{font-size:22px}.prog{height:12px}.mrow small{font-size:14px}.qr img{width:190px!important;height:190px!important}
+</style>
+</head>
+<body>
+<main class="wrap" style="max-width:1400px">
+  <div class="hero card">
+    <div class="grow"><div class="mut">Kỹ năng ứng dụng công nghệ trong thời đại AI</div><h1 id="title">Đang tải…</h1><div class="mocs" id="mocs"></div></div>
+    <div style="text-align:center"><div class="qr" id="qr"></div><div class="small mut" style="margin-top:6px">Quét để nộp bài</div><div class="small" id="lopCode"></div></div>
+  </div>
+  <div id="err" class="msg hide"></div>
+  <h2 id="hNhom" style="margin-top:18px">Tiến độ các nhóm</h2>
+  <div class="grid-g" id="groups"></div>
+  <div id="bangWrap" class="card hide" style="margin-top:18px"><h2>Bảng điểm Mini Project</h2><div class="scroll"><table class="rank" id="bang"></table></div></div>
+  <p class="mut small" id="upd" style="text-align:right"></p>
+</main>
+<script src="qrcode.js"></script>
+<script src="lop.js"></script>
+<script>
+const LOP = qs('l').toUpperCase();
+const TEN = {1: 'Brief', 2: 'Kiểm chứng', 3: 'Biên tập', 4: 'Sản phẩm'};
+function qr() {
+  try { const q = qrcode(0, 'M'); q.addData(studentLink(LOP)); q.make(); $('#qr').innerHTML = q.createImgTag(5, 8); } catch (e) { $('#qr').textContent = ''; }
+  $('#lopCode').innerHTML = `Mã lớp: <b>${esc(LOP)}</b>`;
+}
+async function tick() {
+  if (!LOP) { msg($('#err'), 'Thiếu mã lớp trên đường dẫn (?l=MALOP).', 'err'); return; }
+  try {
+    const d = await apiGet({a: 'board', lop: LOP});
+    msg($('#err'), '');
+    $('#title').textContent = d.lop.tenLop + (d.lop.ngay ? ' | ' + d.lop.ngay : '');
+    $('#mocs').innerHTML = [1, 2, 3, 4].map(m => `<span class="${d.lop.mocMo.includes(m) ? 'on' : ''}">Mốc ${m}: ${TEN[m]}${d.lop.mocMo.includes(m) ? ' | đang nộp' : ''}</span>`).join('');
+    $('#groups').innerHTML = d.nhom.map(g => {
+      const conf = [1, 2, 3, 4].filter(m => g.moc[m].tb !== null);
+      return `<div class="gcard"><h3><span>${esc(g.ten)}</span><span class="mut" style="font-size:14px;font-weight:400">${g.soSV} SV</span></h3>` +
+        [1, 2, 3, 4].map(m => { const x = g.moc[m], p = g.soSV ? Math.round(x.nop / g.soSV * 100) : 0; return `<div class="mrow"><span>M${m}</span><div><div class="prog"><i style="width:${p}%"></i></div><small class="mut">Đã nộp ${x.nop}/${g.soSV}</small></div><span class="avg">${x.tb === null ? '<span class="mut">·</span>' : fmt(x.tb) + '<small class="mut">/' + fmt(x.max) + '</small>'}</span></div>`; }).join('') +
+        (conf.length ? `<div class="small mut" style="margin-top:6px">Điểm bình quân nhóm trên các bài đã xác nhận</div>` : '') + `</div>`;
+    }).join('') || '<p class="mut">Lớp chưa có danh sách sinh viên.</p>';
+    if (d.bang) {
+      $('#bangWrap').classList.remove('hide');
+      const RB = ['c1', 'c2', 'c3', 'c4', 'c5', 'c6'], MX = [1, 2, 2.5, 2, 1.5, 1];
+      $('#bang').innerHTML = `<tr><th>Mã SV</th><th>Sinh viên</th><th>Nhóm</th>${RB.map((k, i) => `<th class="num">TC${i + 1}<br><small>/${fmt(MX[i])}</small></th>`).join('')}<th class="num">Tổng</th></tr>` +
+        d.bang.map(r => `<tr><td>${esc(r.maSV)}</td><td>${esc(r.ten)}</td><td>${esc(r.nhom)}</td>${RB.map(k => `<td class="num">${r.tieuChi[k] === null ? '·' : fmt(r.tieuChi[k])}</td>`).join('')}<td class="num tong">${fmt(r.tong)}</td></tr>`).join('');
+    } else $('#bangWrap').classList.add('hide');
+    $('#upd').textContent = 'Cập nhật lúc ' + new Date().toLocaleTimeString('vi-VN');
+  } catch (e) { msg($('#err'), esc(e.message), 'err'); }
+}
+qr(); tick(); setInterval(() => { if (!document.hidden) tick(); }, 20000);
+</script>
+</body>
+</html>
