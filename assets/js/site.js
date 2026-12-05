@@ -269,7 +269,7 @@ const shChips=(label,attr,vals,cur,lab)=>vals.length>1?`<div class="aud-bar" sty
 const shGallery=()=>{const A=shAll();SHA=A;const fm=[...new Set(A.map(fmtOf))],tp=[...new Set(A.map(x=>x.type).filter(Boolean))];
  const L=A.map((x,i)=>[x,i]).filter(([x])=>(!shType||x.type===shType)&&(!shFmt||fmtOf(x)===shFmt));
  return `${shChips(t('shFmtL'),'data-shf',fm,shFmt,k=>t('shFmt')[k])}${shChips(t('shTopL'),'data-sht',tp,shType,k=>k)}<div class="sh-gallery" style="margin-top:8px">${L.map(([x,i])=>shItem(x,i)).join('')}</div>`};
-const shLoad=async()=>{if(SH)return SH;if(!SHOWCASE_ENDPOINT){SH=[];return SH}try{const c=sess.get('thanh-sh');if(c){SH=JSON.parse(c);return SH}const j=await fetch(SHOWCASE_ENDPOINT).then(r=>r.json());SH=(j.items||[]);sess.set('thanh-sh',JSON.stringify(SH))}catch(_){SH=[]}return SH};
+const shLoad=async()=>{if(SH)return SH;if(!SHOWCASE_ENDPOINT){SH=[];return SH}try{const c=sess.get('thanh-sh');if(c){const o=JSON.parse(c);if(o&&o.t&&Date.now()-o.t<300000){SH=o.v;return SH}}const j=await fetch(SHOWCASE_ENDPOINT).then(r=>r.json());SH=(j.items||[]);sess.set('thanh-sh',JSON.stringify({t:Date.now(),v:SH}))}catch(_){SH=[]}return SH};
 const shPaint=async()=>{const box=document.getElementById('shbox'),tz=document.getElementById('shtz');if(!box&&!tz)return;
  const items=await shLoad()||[];const open=shAll().filter(x=>!x.ph).length;
  document.querySelectorAll('.locked-pill').forEach(p=>{p.classList.toggle('is-open',open>0);p.textContent=open>0?'✓ '+t('shOpenNow'):'⏳ '+t('shUpd')});
@@ -401,7 +401,7 @@ ${t('stats').map(x=>`<section class="glass w span4 stat"><span class="lbl">${esc
 </div>${footer()}`,
 
 blog:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / Blog</div>
-<div class="grid"><section class="glass w page-h span12"><div class="lbl">${esc(t('blogLbl'))}</div><h1>${esc(t('blogH'))}</h1><p>${esc(t('blogP'))}</p>${t('blogVi')?`<span class="small muted">${esc(t('blogVi'))}</span>`:''}</section>
+<div class="grid"><section class="glass w page-h span12 blog-hero">${blogVid()}<div class="lbl">${esc(t('blogLbl'))}</div><h1>${esc(t('blogH'))}</h1><p>${esc(t('blogP'))}</p>${t('blogVi')?`<span class="small muted">${esc(t('blogVi'))}</span>`:''}</section>
 <section class="span12 blog-box">${POSTS}</section></div>`,
 post:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / <a href="${PAGES.blog}">Blog</a></div>
 <div class="grid"><section class="glass w span12 post-wrap">${POST}</section>
@@ -456,11 +456,14 @@ function render(){
  if(page!=='post')document.title=t('titles')[page];
  document.body.innerHTML=shell();
  keep(document.body);
- shPaint();blogPaint();
+ shPaint();blogPaint();postFx();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
+const blogVid=()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)').matches||navigator.connection?.saveData;return `<div class="bh-media" aria-hidden="true">${calm?'<img src="assets/media/blog-bg.jpg" alt="">':'<video autoplay muted loop playsinline preload="metadata" poster="assets/media/blog-bg.jpg"><source src="assets/media/blog-bg.mp4" type="video/mp4"></video>'}</div>`};
+const postFx=()=>{const els=document.querySelectorAll('.fx');const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;const run=el=>{el.classList.add('in');el.querySelectorAll('[data-count]').forEach(n=>{const to=+n.dataset.count;if(calm){n.textContent=to;return}const t0=performance.now();const st=k=>{const q=Math.min(1,(k-t0)/1100);n.textContent=Math.round(to*(1-Math.pow(1-q,3))).toLocaleString('vi-VN');if(q<1)requestAnimationFrame(st)};requestAnimationFrame(st)});if(el.matches('[data-count]'))0};
+ if(!('IntersectionObserver' in window)){els.forEach(run);return}const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);io.unobserve(e.target)}}),{threshold:.25});els.forEach(el=>io.observe(el))};
 const blogPaint=async()=>{const b=document.getElementById('blogtz');if(!b)return;try{const L=await fetch('data/blog.json').then(r=>r.json());const d=x=>x.split('-').reverse().join('/');
- b.innerHTML=L.slice(0,3).map(p=>`<a class="post-card glass w span4" href="blog/${p.slug}.html"><span class="post-meta"><span class="post-cat">${esc(p.cat)}</span><span>${d(p.date)} · ${p.min} ${lang==='vi'?'phút đọc':'min read'}</span></span><h3>${esc(p.title)}</h3><span class="post-go">${esc(t('blogMore'))} →</span></a>`).join('');keep(b)}catch(_){b.closest('.grid')?.remove()}};
+ b.innerHTML=L.slice(0,3).map(p=>`<a class="post-card glass w span4" href="blog/${p.slug}.html">${p.img?`<span class="post-thumb"><img src="${p.img}" alt="" loading="lazy"></span>`:''}<span class="post-meta"><span class="post-cat">${esc(p.cat)}</span><span>${d(p.date)} · ${p.min} ${lang==='vi'?'phút đọc':'min read'}</span></span><h3>${esc(p.title)}</h3><span class="post-go">${esc(t('blogMore'))} →</span></a>`).join('');keep(b)}catch(_){b.closest('.grid')?.remove()}};
 const refresh=()=>{const g=document.getElementById('cg');if(g){g.innerHTML=courseGrid();keep(g)}};
 
 document.addEventListener('click',async e=>{
