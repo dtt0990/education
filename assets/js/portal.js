@@ -500,7 +500,9 @@ function supportHTML(c) {
   if (!items.length) return intro + classMaterialNotice(c, 'support') + `<div class="empty-state"><div class="empty-state-icon">${icon('support')}</div><h2>${esc(C('course','emptySupportTitle','Nội dung hỗ trợ đang được cập nhật'))}</h2></div>`;
   return intro + classMaterialNotice(c, 'support') + `<div class="support-grid">${items.map(x=>{
     const link = x.id === 'consult' ? contact.zaloUrl : '';
-    const action = link
+    const action = x.url && x.status === 'open'
+      ? `<a class="support-action" href="${esc(asset(x.url))}">${esc(x.action || (locale === 'en' ? 'Open' : 'Mở'))} ${icon('arrow')}</a>`
+      : link
       ? `<a class="support-action" href="${esc(asset(link))}" target="_blank" rel="noopener">${esc(C('course','consult','Kết nối Zalo với giảng viên'))} ${icon('arrow')}</a>`
       : x.id === 'consult' ? `<span class="support-status">${locale === 'en' ? 'Contact the lecturer' : 'Liên hệ giảng viên'}</span>`
       : `<span class="support-status is-locked">${icon('lock')} ${locale === 'en' ? 'For enrolled learners' : 'Dành cho học viên tham gia khóa học'}</span>`;
