@@ -532,6 +532,13 @@ function keepCoursePhrasesTogether() {
   for (let node = walk0.nextNode(); node; node = walk0.nextNode()) {
     node.nodeValue = node.nodeValue.replace(common, phrase => phrase.replaceAll(' ', '\u00a0'));
   }
+  const tidyRE = /([.!?:;])\s+(\S{1,7})\s+(?=\S)/gu;
+  const walkT = document.createTreeWalker(article, NodeFilter.SHOW_TEXT);
+  for (let node = walkT.nextNode(); node; node = walkT.nextNode()) {
+    let v = node.nodeValue.replace(tidyRE, (m, p, w) => `${p} ${w}\u00a0`);
+    if (v.trim().split(/\s+/).length > 5) v = v.replace(/(\S{2,})\s+(\S{1,8}[.!?…]?)(\s*)$/u, '$1\u00a0$2$3');
+    if (v !== node.nodeValue) node.nodeValue = v;
+  }
   if (!['effective-learning-entrepreneurship', 'marketing-ban-than'].includes(courseId)) return;
   const phrases = courseId === 'marketing-ban-than'
     ? /(?<![\p{L}\p{N}])(bản thân|vấn đề|cơ sở|trường nghề|cao đẳng|đại học|người nhận|minh chứng|thực tập|giảng viên|học viên|phản hồi|góp ý|hồ sơ|30 ngày)(?![\p{L}\p{N}])/giu

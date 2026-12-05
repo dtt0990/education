@@ -57,7 +57,7 @@ vi:{
  resLbl:'Nghiên cứu học thuật · Cần quyền truy cập',resH:'Công trình khoa học và bài báo công bố',unlock:'Xin quyền truy cập',resP:'Chỉ những email được giảng viên cấp quyền mới mở được. Tài liệu chỉ xem trực tuyến, không tải về.',resOpen:'Đăng nhập để xem',
  instLbl:'Đơn vị kết nối giảng viên',inst:'Viện Ứng dụng Khoa học Tâm lý – Giáo dục',instBtn:'Trao đổi về chương trình đào tạo',
  ctLbl:'Kết nối với giảng viên',ctH:'Kết nối với giảng viên',ctP:'Chương trình học, bài giảng, tài liệu hoặc hợp tác đào tạo',
- infoLbl:'Thông tin liên hệ',lecturer:'Giảng viên',email:'Email',copy:'Sao chép',copied:'Đã sao chép',copyFail:'Hãy chọn và sao chép',phone:'Điện thoại / Zalo',openZalo:'Mở Zalo',
+ infoLbl:'Thông tin liên hệ',lecturer:'Giảng viên',email:'Email',copy:'Sao chép',copied:'Đã sao chép',copyFail:'Hãy chọn và sao chép',phone:'Điện thoại | Zalo | WhatsApp',openZalo:'Mở Zalo',
  qrH:'Quét mã bằng Zalo',qrP:'Gửi lời nhắn trực tiếp',qrAlt:'Mã QR Zalo của giảng viên Đoàn Tuấn Thanh',
  formLbl:'Soạn lời nhắn',fName:'Họ và tên',fTopic:'Chủ đề',fBody:'Nội dung',topics:['Chương trình học','Nội dung bài giảng','Tài liệu tham khảo','Hợp tác đào tạo','Mở khóa công trình nghiên cứu'],
  fBtn:'Sao chép lời nhắn',fHint:'Dán vào Zalo hoặc email',fOk:'Đã sao chép. Mở Zalo hoặc email và dán để gửi cho giảng viên',fFail:'Không sao chép tự động được. Hãy chọn nội dung và sao chép thủ công',
@@ -110,7 +110,7 @@ en:{
  resLbl:'Research · Access on request',resH:'Publications and research papers',unlock:'Ask for access',resP:'Only emails approved by the lecturer can open this folder. Papers are view only and cannot be downloaded.',resOpen:'Sign in to view',
  instLbl:'Partner institute',inst:'Institute of Applied Psychology and Education Sciences',instBtn:'Discuss a training program',
  ctLbl:'Get in touch',ctH:'Talk to the lecturer',ctP:'Questions about courses, lectures, reading materials or training partnerships',
- infoLbl:'Contact details',lecturer:'Lecturer',email:'Email',copy:'Copy',copied:'Copied',copyFail:'Select and copy it',phone:'Phone and Zalo',openZalo:'Open Zalo',
+ infoLbl:'Contact details',lecturer:'Lecturer',email:'Email',copy:'Copy',copied:'Copied',copyFail:'Select and copy it',phone:'Phone | Zalo | WhatsApp',openZalo:'Open Zalo',
  qrH:'Scan with Zalo',qrP:'Send a message straight away',qrAlt:'Zalo QR code for lecturer Đoàn Tuấn Thanh',
  formLbl:'Write a message',fName:'Your name',fTopic:'Topic',fBody:'Message',topics:['Courses','Lecture content','Reading materials','Training partnership','Access to research papers'],
  fBtn:'Copy message',fHint:'Then paste it into Zalo or an email',fOk:'Copied. Open Zalo or your email and paste it to send',fFail:'Automatic copy did not work. Please select the text and copy it yourself',
@@ -157,7 +157,8 @@ const RESEARCH_FOLDER='1woXY5xK4isM3NiFzk5e_vWbDSeFThmTh';
 const KEEP=['Đoàn Tuấn Thanh','marketing bản thân','cơ hội','Môn 07','Course 07','kết quả','định hướng','học tập','công nghệ','thời đại','giảng viên','thỉnh giảng','chương trình','bài giảng','thực hành','môn học','mục tiêu','trách nhiệm','phối hợp','giao tiếp','nâng cao','làm việc','thuyết trình','đàm phán','thương mại','phản biện','xử lý','vấn đề','hiệu quả','tư duy','khởi nghiệp','đổi mới','sáng tạo','ứng dụng','năng lực','kỹ năng','cá nhân','hợp tác','nghề nghiệp','giải quyết','phát triển','theo dõi','kết nối','chia sẻ','trải nghiệm','nghiên cứu','Tomas Bata','Cộng hòa Séc','năm 2027','người làm sáng tạo','truyền thông bền vững','Marketing xanh','tẩy xanh','Kinh tế','Quản trị','bán lẻ','thương hiệu','truyền thông','doanh nghiệp','sự kiện','triển lãm','quốc tế','lý thuyết','trực tiếp','nguyên nhân','điều khoản','đề xuất','thương lượng','kiểm chứng','lắng nghe','diễn đạt','tài liệu','tham khảo','đào tạo','cơ sở','báo cáo viên','cố vấn','chuyên môn','Cao đẳng','Đại học','Văn hóa','Nghệ thuật','Kỹ thuật','Văn Lang','TP.HCM','Co.opmart','Tâm lý','Giáo dục','khoa học','bài báo','công bố','truy cập','mở khóa','học thuật','Thạc sĩ','Cử nhân','Tiến sĩ','Nghiên cứu sinh','thực tiễn','tình huống','thực tế','vận dụng','công việc','người học','quan sát','15+ năm','8 năm','6 năm','Môn 01','Trang chủ','Liên hệ','Giới thiệu','lời nhắn','Đang mở','Tạm khóa','Tomas Bata University','Czech Republic','Van Lang','Ho Chi Minh City','15+ years','8 years','6 years','Course 01','Mr Thanh'];
 const KEEP2=["thời gian", "luyện tập", "người đi làm", "học sinh", "sinh viên", "cốt lõi", "nắm nhanh", "dự án thật", "dự án", "nội bộ", "Mức chuẩn", "Mức ngắn", "Mức mở rộng", "học riêng", "kèm 1:1", "1 kèm 1", "nhà trường", "giáo trình", "đối tượng", "mục tiêu", "hình ảnh", "video ngắn", "chất lượng", "tham khảo", "sản phẩm", "mở sớm", "chuẩn bị", "lịch học", "nội dung", "trao đổi", "tối đa", "Tối đa", "đặt hàng", "trực tuyến", "đơn vị", "theo nhu cầu", "giảng dạy", "có thể", "đạt được", "đánh giá", "luyện tập sâu", "Thư viện", "Tạm khóa", "tạm khóa", "trường nghề", "Áp dụng", "môn 02 đến 07", "đến 07", "1 ngày", "2 ngày", "3 ngày", "4 buổi", "6 buổi", "2 buổi", "8 tiết", "16 tiết", "24 tiết", "Nhắn Zalo", "Xem chương trình", "Liên hệ trao đổi", "muốn học", "âm thanh", "áp phích", "quy trình", "one to one", "Up to 3 people", "Online or in person", "in person", "in-house"];
 const KRE=new RegExp('('+[...new Set([...KEEP,...KEEP2])].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.+]/g,'\\$&')).join('|')+')','gi');
-function keep(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const L=[];let n;while(n=w.nextNode())L.push(n);for(const x of L){const v=x.nodeValue.replace(KRE,m=>m.replace(/ /g,' '));if(v!==x.nodeValue)x.nodeValue=v}}
+const tidy=(v,pp)=>{const n=v.trim().split(/\s+/).length;v=v.replace(/([.!?:;])\s+(\S{1,7})\s+(?=\S)/gu,(m,p,w)=>`${p} ${w}\u00a0`);if(pp)v=v.replace(/^(\s+)(\S{1,7})\s+(?=\S)/u,'$1$2\u00a0');if(n>5)v=v.replace(/(\S{2,})\s+(\S{1,8}[.!?…]?)(\s*)$/u,'$1\u00a0$2$3');return v};
+function keep(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement&&n.parentElement.closest('script,style,textarea,select,option,svg')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});const L=[];let n;while(n=w.nextNode())L.push(n);for(const x of L){const pv=x.previousSibling&&/[.!?:;]$/.test((x.previousSibling.textContent||'').trim());const v=tidy(x.nodeValue.replace(KRE,m=>m.replace(/ /g,'\u00a0')),pv);if(v!==x.nodeValue)x.nodeValue=v}}
 
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const page=document.body.dataset.page||'home',navPage=page==='post'?'blog':page;
@@ -280,8 +281,70 @@ const shOpen=i=>{const x=SHA[i];if(!x)return;if(x.kind==='link'){window.open(x.l
  const d=document.createElement('div');d.className='sh-modal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
  d.innerHTML=`<div class="sh-box glass"><div class="row" style="justify-content:space-between;gap:12px"><b>${esc(x.title)}</b><button type="button" class="btn" data-shx>${esc(t('shClose'))} ✕</button></div><div class="sh-frame"><iframe src="${src}" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="${esc(x.title)}"></iframe></div>${x.desc?`<p class="muted" style="margin:0">${esc(x.desc)}</p>`:''}</div>`;
  document.body.appendChild(d);d.querySelector('[data-shx]').focus()};
-const priCard=sp=>`<section class="glass w cont ${sp} pri-card"><div class="lbl">${esc(t('priLbl'))}</div><h2 style="font-size:23px">${esc(t('priH'))}</h2><p class="muted">${esc(t('priP'))}</p><div class="chips">${t('priChips').map(x=>`<span>${esc(x)}</span>`).join('')}</div><a class="btn pri" href="${ZALO}" style="align-self:start;margin-top:auto">${esc(t('priBtn'))} ↗</a></section>`;
-const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t('orgLbl'))}</div><h2 style="font-size:23px">${esc(t('orgH'))}</h2><p class="muted">${esc(t('orgP'))}</p><a class="btn" href="${PAGES.contact}" style="align-self:start;margin-top:auto">${esc(t('orgBtn'))} →</a></section>`;
+/* ---------- Soạn lời nhắn gửi giảng viên ---------- */
+const CMPT={vi:{
+ pickH:'Bạn cần trao đổi về điều gì?',pickP:'Chọn một nhu cầu, điền vài thông tin, lời nhắn sẽ được soạn sẵn để bạn gửi qua email hoặc Zalo.',
+ kinds:{school:['Nhà trường','Mời giảng dạy theo môn và lịch của trường'],org:['Doanh nghiệp','Đào tạo nội bộ cho đội ngũ'],private:['Học riêng','Nhóm tối đa 3 người, hiệu quả nhất khi học 1:1'],other:['Trao đổi khác','Tài liệu, nghiên cứu, hợp tác']},
+ custom:['Giáo trình theo yêu cầu','Gửi mô tả và tệp minh họa ý tưởng'],
+ f:{name:'Họ và tên',role:'Chức vụ',unit:{school:'Tên trường',org:'Tên doanh nghiệp'},course:'Môn quan tâm',level:'Thời lượng',n:{school:'Số sinh viên',org:'Số nhân sự',private:'Số người học'},time:{school:'Thời gian dự kiến',org:'Thời gian dự kiến',private:'Thời gian có thể học'},mode:'Hình thức',topic:'Chủ đề',note:'Nội dung chính',contact:'Số điện thoại hoặc email'},
+ ph:{name:'Nguyễn Văn A',role:'Trưởng khoa',unit:{school:'Trường Cao đẳng ...',org:'Công ty ...'},n:'30',time:{school:'Học kỳ 2, tháng 3/2027',org:'Quý 1/2027',private:'Tối thứ 3 và thứ 5'},note:'Điều bạn muốn trao đổi',contact:'09xx xxx xxx'},
+ consult:'Chưa chọn, cần thầy tư vấn',modes:['Trực tuyến','Trực tiếp','Linh hoạt'],
+ prev:'Lời nhắn soạn sẵn',edit:'Bạn có thể sửa trực tiếp trong khung này.',mail:'Gửi email',wa:'Gửi WhatsApp',zalo:'Sao chép và mở Zalo',copy:'Sao chép',copied:'Đã sao chép lời nhắn. Dán vào Zalo hoặc email để gửi.',copyFail:'Không sao chép tự động được, hãy chọn nội dung và sao chép thủ công.',
+ subj:{school:u=>`Mời giảng dạy | ${u||'Nhà trường'}`,org:u=>`Đào tạo nội bộ | ${u||'Doanh nghiệp'}`,private:(u,n)=>`Đăng ký học riêng | ${n||'Học viên'}`,other:(u,n,tp)=>`${tp||'Trao đổi'} | ${n||'Người gửi'}`},
+ tpl:{
+  school:v=>`Kính gửi thầy Đoàn Tuấn Thanh,\n\nTôi là ${v.name||'[họ và tên]'}${v.role?', '+v.role:''} tại ${v.unit||'[tên trường]'}. Nhà trường có nhu cầu mời thầy giảng dạy môn ${v.course||'[tên môn]'}${v.level?', thời lượng '+v.level:''}${v.n?', cho khoảng '+v.n+' sinh viên':''}${v.time?'. Thời gian dự kiến: '+v.time:''}.\n\nMong thầy sắp xếp thời gian để hai bên trao đổi thêm về nội dung và lịch giảng dạy.${v.contact?'\nThông tin liên hệ: '+v.contact:''}\n\nTrân trọng,\n${v.name||'[họ và tên]'}`,
+  org:v=>`Kính gửi thầy Đoàn Tuấn Thanh,\n\nTôi là ${v.name||'[họ và tên]'}${v.role?', '+v.role:''} tại ${v.unit||'[tên doanh nghiệp]'}. Chúng tôi đang lên kế hoạch đào tạo nội bộ về ${v.course||'[chủ đề đào tạo]'}${v.level?', thời lượng '+v.level:''}${v.n?', cho khoảng '+v.n+' nhân sự':''}${v.time?'. Thời gian dự kiến: '+v.time:''}.\n\nMong thầy tư vấn chương trình phù hợp với đội ngũ của chúng tôi.${v.contact?'\nThông tin liên hệ: '+v.contact:''}\n\nTrân trọng,\n${v.name||'[họ và tên]'}`,
+  private:v=>`Chào thầy Thanh,\n\nEm là ${v.name||'[họ và tên]'}. Em muốn học riêng cùng thầy về ${v.course||'[kỹ năng muốn học]'}${v.mode?', hình thức '+v.mode.toLowerCase():''}${v.n?(v.n==='1'?', học kèm 1:1':', nhóm '+v.n+' người'):''}.${v.time?' Thời gian em có thể học: '+v.time+'.':''}\n\nMong thầy cho em biết lịch học và cách học phù hợp ạ.${v.contact?'\nThông tin liên hệ: '+v.contact:''}\n\nEm cảm ơn thầy.`,
+  other:v=>`Chào thầy Thanh,\n\nTôi là ${v.name||'[họ và tên]'}. Tôi muốn trao đổi với thầy về ${(v.topic||'[chủ đề]').toLowerCase()}.${v.note?'\n\n'+v.note:''}${v.contact?'\n\nThông tin liên hệ: '+v.contact:''}\n\nTrân trọng.`}
+},en:{
+ pickH:'What would you like to talk about?',pickP:'Pick a need, fill in a few details and a message is drafted for you to send by email or Zalo.',
+ kinds:{school:['Schools','Invite the lecturer to teach a course'],org:['Companies','In-house training for your team'],private:['Private learning','Groups of up to 3, best as one to one'],other:['Something else','Materials, research, partnerships']},
+ custom:['Custom course','Send a brief and a sample file'],
+ f:{name:'Full name',role:'Position',unit:{school:'School',org:'Company'},course:'Course of interest',level:'Length',n:{school:'Number of students',org:'Number of staff',private:'Number of learners'},time:{school:'Planned timing',org:'Planned timing',private:'When you can learn'},mode:'Format',topic:'Topic',note:'Main message',contact:'Phone or email'},
+ ph:{name:'Jane Nguyen',role:'Head of faculty',unit:{school:'... College',org:'... Company'},n:'30',time:{school:'Semester 2, March 2027',org:'Q1 2027',private:'Tuesday and Thursday evenings'},note:'What you would like to discuss',contact:'Phone or email'},
+ consult:'Not sure yet, please advise',modes:['Online','In person','Either'],
+ prev:'Drafted message',edit:'You can edit the text directly.',mail:'Send email',wa:'Send on WhatsApp',zalo:'Copy and open Zalo',copy:'Copy',copied:'Message copied. Paste it into Zalo or your email to send.',copyFail:'Automatic copy did not work. Please select the text and copy it yourself.',
+ subj:{school:u=>`Teaching invitation | ${u||'School'}`,org:u=>`In-house training | ${u||'Company'}`,private:(u,n)=>`Private learning | ${n||'Learner'}`,other:(u,n,tp)=>`${tp||'Enquiry'} | ${n||'Sender'}`},
+ tpl:{
+  school:v=>`Dear Mr Doan Tuan Thanh,\n\nMy name is ${v.name||'[full name]'}${v.role?', '+v.role:''} at ${v.unit||'[school]'}. We would like to invite you to teach ${v.course||'[course]'}${v.level?', '+v.level:''}${v.n?', for about '+v.n+' students':''}${v.time?'. Planned timing: '+v.time:''}.\n\nCould we arrange a time to discuss the content and schedule?${v.contact?'\nContact: '+v.contact:''}\n\nKind regards,\n${v.name||'[full name]'}`,
+  org:v=>`Dear Mr Doan Tuan Thanh,\n\nMy name is ${v.name||'[full name]'}${v.role?', '+v.role:''} at ${v.unit||'[company]'}. We are planning in-house training on ${v.course||'[topic]'}${v.level?', '+v.level:''}${v.n?', for about '+v.n+' staff':''}${v.time?'. Planned timing: '+v.time:''}.\n\nWe would appreciate your advice on a suitable programme for our team.${v.contact?'\nContact: '+v.contact:''}\n\nKind regards,\n${v.name||'[full name]'}`,
+  private:v=>`Hello Mr Thanh,\n\nMy name is ${v.name||'[full name]'}. I would like private lessons on ${v.course||'[skill]'}${v.mode?', '+v.mode.toLowerCase():''}${v.n?(v.n==='1'?', one to one':', group of '+v.n):''}.${v.time?' I am available '+v.time+'.':''}\n\nCould you let me know a suitable schedule and format?${v.contact?'\nContact: '+v.contact:''}\n\nThank you.`,
+  other:v=>`Hello Mr Thanh,\n\nMy name is ${v.name||'[full name]'}. I would like to talk with you about ${(v.topic||'[topic]').toLowerCase()}.${v.note?'\n\n'+v.note:''}${v.contact?'\n\nContact: '+v.contact:''}\n\nKind regards.`}
+}};
+const CI={school:'<path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/>',org:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M10 21v-4h4v4"/>',private:'<circle cx="12" cy="8" r="4"/><path d="M5 21c1.2-4 3.8-6 7-6s5.8 2 7 6"/>',other:'<path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/>',custom:'<path d="M5 3h10l4 4v14H5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'};
+let CS={k:'',v:{},dirty:false};
+const ct=k=>CMPT[lang][k];
+const cmpFields={school:['name','role','unit','course','level','n','time','contact'],org:['name','role','unit','course','level','n','time','contact'],private:['name','course','mode','n','time','contact'],other:['name','topic','note','contact']};
+const cLab=(f,k)=>{const x=ct('f')[f];return typeof x==='object'?x[k]:x};
+const cPh=(f,k)=>{const x=ct('ph')[f];return x==null?'':typeof x==='object'?(x[k]||''):x};
+const cField=(f,k)=>{const v=CS.v[f]||'';const L=esc(cLab(f,k));
+ if(f==='course'){const o=[ct('consult'),...COURSES.map(c=>L_(c)[1])];return `<label class="f">${L}<select class="i" data-cf="course"><option value="">${esc(lang==='vi'?'Chọn môn':'Choose')}</option>${o.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></label>`}
+ if(f==='level'){const o=Object.values(t('lvl'));return `<label class="f">${L}<select class="i" data-cf="level"><option value="">${esc(lang==='vi'?'Chọn':'Choose')}</option>${o.map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></label>`}
+ if(f==='mode'){return `<label class="f">${L}<select class="i" data-cf="mode"><option value="">${esc(lang==='vi'?'Chọn':'Choose')}</option>${ct('modes').map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></label>`}
+ if(f==='n'&&k==='private'){return `<label class="f">${L}<select class="i" data-cf="n"><option value="">${esc(lang==='vi'?'Chọn':'Choose')}</option>${['1','2','3'].map(x=>`<option${x===v?' selected':''}>${x}</option>`).join('')}</select></label>`}
+ if(f==='topic'){return `<label class="f">${L}<select class="i" data-cf="topic"><option value="">${esc(lang==='vi'?'Chọn':'Choose')}</option>${t('topics').map(x=>`<option${x===v?' selected':''}>${esc(x)}</option>`).join('')}</select></label>`}
+ if(f==='note'){return `<label class="f cmp-wide">${L}<textarea class="i" data-cf="note" rows="3" placeholder="${esc(cPh(f,k))}">${esc(v)}</textarea></label>`}
+ return `<label class="f">${L}<input class="i" data-cf="${f}" value="${esc(v)}" placeholder="${esc(cPh(f,k))}"${f==='name'?' autocomplete="name"':''}></label>`};
+const L_=c=>c[lang];
+const cText=()=>ct('tpl')[CS.k](CS.v);
+const cSubj=()=>ct('subj')[CS.k](CS.v.unit,CS.v.name,CS.v.topic);
+const cMail=txt=>`mailto:${MAIL}?subject=${encodeURIComponent(cSubj())}&body=${encodeURIComponent(txt)}`;
+const WA='https://wa.me/84986164209',TEL='tel:+84986164209';
+const cWa=txt=>`${WA}?text=${encodeURIComponent(txt)}`;
+const cmpPick=(big)=>`<div class="cmp-pick${big?' big':''}" role="tablist">${Object.entries(ct('kinds')).map(([k,[h,d]])=>`<button type="button" class="cmp-opt${CS.k===k?' on':''}" data-cmp="${k}" role="tab" aria-selected="${CS.k===k}">${svg(CI[k])}<b>${esc(h)}</b>${big?`<small>${esc(d)}</small>`:''}</button>`).join('')}${big?`<a class="cmp-opt" href="#rq">${svg(CI.custom)}<b>${esc(ct('custom')[0])}</b><small>${esc(ct('custom')[1])}</small></a>`:''}</div>`;
+const cmpBody=()=>{if(!CS.k)return `<p class="muted cmp-empty">${esc(ct('pickP'))}</p>`;const k=CS.k,txt=cText();
+ return `<div class="cmp-grid">${cmpFields[k].map(f=>cField(f,k)).join('')}</div>
+ <label class="f cmp-prev">${esc(ct('prev'))}<textarea class="i" id="cmptxt" rows="9">${esc(txt)}</textarea><span class="small muted">${esc(ct('edit'))}</span></label>
+ <div class="row cmp-act"><a class="btn pri" id="cmpmail" href="${cMail(txt)}">${svg(CI.other)}${esc(ct('mail'))}</a><a class="btn" id="cmpwa" href="${cWa(txt)}" target="_blank" rel="noopener">${esc(ct('wa'))} ↗</a><button type="button" class="btn" data-cmpz>${esc(ct('zalo'))} ↗</button><button type="button" class="btn" data-cmpc>${esc(ct('copy'))}</button></div>
+ <div class="note" id="cmpok" role="status"></div>`};
+const cmpPanel=big=>`${cmpPick(big)}<div class="cmp-body" id="cmpbody">${cmpBody()}</div>`;
+const cmpSet=k=>{CS.k=k;CS.dirty=false;document.querySelectorAll('[data-cmp]').forEach(b=>{b.classList.toggle('on',b.dataset.cmp===k);b.setAttribute('aria-selected',b.dataset.cmp===k)});const b=document.getElementById('cmpbody');if(b){b.innerHTML=cmpBody();keep(b);const f=b.querySelector('[data-cf]');f&&f.focus({preventScroll:true})}};
+const cmpModal=k=>{document.querySelector('.sh-modal')?.remove();CS.k=k||'';CS.dirty=false;const d=document.createElement('div');d.className='sh-modal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
+ d.innerHTML=`<div class="sh-box glass cmp-modal"><div class="row" style="justify-content:space-between;gap:12px"><b>${esc(ct('pickH'))}</b><button type="button" class="btn" data-shx>${esc(t('shClose'))} ✕</button></div>${cmpPanel(false)}</div>`;document.body.appendChild(d);keep(d);const f=d.querySelector('[data-cf]');f&&f.focus()};
+const cmpRefresh=()=>{const ta=document.getElementById('cmptxt');if(!ta)return;if(!CS.dirty)ta.value=cText();const m=document.getElementById('cmpmail');if(m)m.href=cMail(ta.value);const w=document.getElementById('cmpwa');if(w)w.href=cWa(ta.value)};
+const cmpCopy=async open=>{const ta=document.getElementById('cmptxt'),ok=document.getElementById('cmpok');if(!ta)return;try{await navigator.clipboard.writeText(ta.value);ok.textContent=ct('copied')}catch(_){ta.select();ok.textContent=ct('copyFail')}ok.style.display='block';if(open)window.open(ZALO,'_blank','noopener')};
+const priCard=sp=>`<section class="glass w cont ${sp} pri-card"><div class="lbl">${esc(t('priLbl'))}</div><h2 style="font-size:23px">${esc(t('priH'))}</h2><p class="muted">${esc(t('priP'))}</p><div class="chips">${t('priChips').map(x=>`<span>${esc(x)}</span>`).join('')}</div><button type="button" class="btn pri" data-cmpo="private" style="align-self:start;margin-top:auto">${esc(t('priBtn'))} →</button></section>`;
+const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t('orgLbl'))}</div><h2 style="font-size:23px">${esc(t('orgH'))}</h2><p class="muted">${esc(t('orgP'))}</p><button type="button" class="btn" data-cmpo="school" style="align-self:start;margin-top:auto">${esc(t('orgBtn'))} →</button></section>`;
 const shTiles=n=>`<div class="sh-tiles">${t('shTypes').slice(0,n).map((x,i)=>`<div class="sh-tile" style="--d:${i*0.4}s"><span>${esc(x)}</span><i aria-hidden="true">🔒</i></div>`).join('')}</div>`;
 const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2><div id="shtz">${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></div></a>`;
 const AUD_KEY='thanh-audience';
@@ -415,19 +478,13 @@ showcase:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> /
 contact:()=>`${crumb('contact')}
 <div class="grid">
 <section class="glass w page-h span12"><div class="lbl">${esc(t('ctLbl'))}</div><h1>${esc(t('ctH'))}</h1><p>${esc(t('ctP'))}</p></section>
-${orgCard('span6')}${priCard('span6')}
-${reqCard('span12',false,'')}
+<section class="glass w span12 cmp-card" id="cmp"><h2 style="font-size:26px;margin:0 0 6px">${esc(ct('pickH'))}</h2>${cmpPanel(true)}</section>
 <section class="glass w span5"><div class="lbl" style="margin-bottom:6px">${esc(t('infoLbl'))}</div>
  <div class="contact-row"><div class="prof"><img class="avatar" src="${PHOTO}" alt=""><div><div class="small muted">${esc(t('lecturer'))}</div><b>Đoàn Tuấn Thanh</b></div></div></div>
  <div class="contact-row"><div><div class="small muted">${esc(t('email'))}</div><b style="overflow-wrap:anywhere">${MAIL}</b></div><button type="button" data-copy="${MAIL}">${esc(t('copy'))}</button></div>
- <div class="contact-row"><div><div class="small muted">${esc(t('phone'))}</div><b style="white-space:nowrap">${lang==='vi'?'0986 164 209':'+84 986 164 209'}</b></div><a class="btn pri" href="${ZALO}">${esc(t('openZalo'))} ↗</a></div>
+ <div class="contact-row"><div><div class="small muted">${esc(t('phone'))}</div><b style="white-space:nowrap">${lang==='vi'?'0986 164 209':'+84 986 164 209'}</b></div><span class="row" style="gap:8px;flex-wrap:wrap;justify-content:flex-end"><a class="btn pri" href="${ZALO}">Zalo ↗</a><a class="btn" href="${WA}">WhatsApp ↗</a><a class="btn" href="${TEL}">${esc(lang==='vi'?'Gọi':'Call')}</a></span></div>
  <div class="qr"><img src="${QR}" alt="${esc(t('qrAlt'))}" width="132" height="132"><div class="hint"><b>${esc(t('qrH'))}</b><p>${esc(t('qrP'))}</p></div></div></section>
-<section class="glass w span7"><div class="lbl" style="margin-bottom:14px">${esc(t('formLbl'))}</div>
- <form id="msg"><div class="grid" style="gap:14px"><label class="f span6">${esc(t('fName'))}<input class="i" id="mn" required autocomplete="name"></label>
- <label class="f span6">${esc(t('fTopic'))}<select class="i" id="ms">${t('topics').map(x=>`<option>${esc(x)}</option>`).join('')}</select></label></div>
- <label class="f">${esc(t('fBody'))}<textarea class="i" id="mb" required></textarea></label>
- <div class="row"><button class="btn ink" type="submit">${esc(t('fBtn'))}</button><span class="small muted">${esc(t('fHint'))}</span></div>
- <div class="note" id="mok" role="status"></div></form></section>
+${reqCard('span7',false,'')}
 </div>${footer()}`
 };
 
@@ -452,6 +509,7 @@ function setupFormats(){
  auto();
 }
 function render(){
+ if(page==='contact'&&!CS.k){const h=location.hash.slice(1);if(['school','org','private','other'].includes(h))CS.k=h}
  document.documentElement.lang=lang;
  if(page!=='post')document.title=t('titles')[page];
  document.body.innerHTML=shell();
@@ -467,6 +525,10 @@ const blogPaint=async()=>{const b=document.getElementById('blogtz');if(!b)return
 const refresh=()=>{const g=document.getElementById('cg');if(g){g.innerHTML=courseGrid();keep(g)}};
 
 document.addEventListener('click',async e=>{
+ const co=e.target.closest('[data-cmpo]');if(co){cmpModal(co.dataset.cmpo);return}
+ const ck=e.target.closest('[data-cmp]');if(ck){cmpSet(ck.dataset.cmp);return}
+ if(e.target.closest('[data-cmpz]')){cmpCopy(true);return}
+ if(e.target.closest('[data-cmpc]')){cmpCopy(false);return}
  if(e.target.closest('#lang')){QZ=null;lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
  const shb=e.target.closest('[data-sh]');if(shb){shOpen(+shb.dataset.sh);return}
  const shf=e.target.closest('[data-shf]');if(shf){shFmt=shf.dataset.shf;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
@@ -480,6 +542,8 @@ document.addEventListener('click',async e=>{
  const cp=e.target.closest('[data-copy]');if(cp){try{await navigator.clipboard.writeText(cp.dataset.copy);cp.textContent=t('copied')}catch(_){cp.textContent=t('copyFail')}}
 });
 document.addEventListener('input',e=>{
+ const cf=e.target.closest('[data-cf]');if(cf){CS.v[cf.dataset.cf]=cf.value.trim();cmpRefresh();return}
+ if(e.target.id==='cmptxt'){CS.dirty=true;const m=document.getElementById('cmpmail');if(m)m.href=cMail(e.target.value);const w=document.getElementById('cmpwa');if(w)w.href=cWa(e.target.value);return}
  if(e.target.id==='q2'){q=e.target.value.trim();sess.set('thanh-q',q);refresh()}
  if(e.target.id==='q'){q=e.target.value.trim();sess.set('thanh-q',q);if(page==='courses'){const i=document.getElementById('q2');if(i)i.value=q;refresh()}}
 });
