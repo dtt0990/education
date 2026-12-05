@@ -286,7 +286,7 @@
       "title": "Kỹ năng ứng dụng công nghệ trong\nthời đại AI",
       "shortTitle": "Ứng dụng công nghệ trong thời đại AI",
       "subtitle": "Học để dùng AI vận hành cho học tập và công việc",
-      "description": "Làm chủ cách giao nhiệm vụ, phối hợp công cụ, kiểm chứng và hoàn thiện kết quả AI trong học tập, sáng tạo và công việc.",
+      "description": "Học cách giao nhiệm vụ cho AI, phát triển ý tưởng, kiểm chứng và hoàn thiện một sản phẩm gắn với chuyên ngành, có hồ sơ thực hành đi kèm.",
       "status": "open",
       "category": "Công nghệ và Năng lực số",
       "duration": "08 tiết",
@@ -295,117 +295,202 @@
       "coverImage": "assets/images/ai-course-cover.webp",
       "accent": "violet",
       "syllabus": {
-        "overview": "Chuyên đề trang bị cho học viên kiến thức và kỹ năng ứng dụng trí tuệ nhân tạo trong học tập, sáng tạo và công việc. Người học thực hành từ xác định nhiệm vụ, chuẩn bị dữ liệu, giao việc cho AI đến kiểm chứng, biên tập và hoàn thiện sản phẩm.",
+        "overview": "Chuyên đề giúp sinh viên hiểu AI tạo sinh làm được gì, chưa làm được gì, và dùng đúng chỗ trong học tập, sáng tạo và công việc.\n\nSinh viên đi trọn một quy trình: xác định nhiệm vụ, chuẩn bị tư liệu, giao việc cho AI, so sánh phương án, kiểm chứng, biên tập và hoàn thiện sản phẩm theo chuyên ngành. Cuối chuyên đề, mỗi sinh viên nộp một sản phẩm kèm hồ sơ thực hành và trình bày cách mình đã làm.",
         "objectives": [
-          "Hiểu những khái niệm cơ bản, khả năng và giới hạn của AI tạo sinh.",
-          "Biết cách xác định nhiệm vụ, chuẩn bị thông tin đầu vào và giao việc cho AI.",
-          "Vận dụng công cụ AI để nghiên cứu, phát triển ý tưởng và tạo sản phẩm phù hợp với chuyên ngành.",
-          "Biết kiểm chứng, biên tập và sử dụng kết quả AI một cách an toàn, có trách nhiệm."
+          "Kiến thức: hiểu khái niệm, khả năng và giới hạn của AI tạo sinh, cùng các nguyên tắc chuẩn bị dữ liệu, kiểm chứng thông tin, bảo vệ dữ liệu cá nhân và tôn trọng bản quyền.",
+          "Kỹ năng: xác định nhiệm vụ, viết yêu cầu, chọn công cụ phù hợp, rồi dùng AI để nghiên cứu, phát triển ý tưởng, tạo bản nháp và hoàn thiện sản phẩm theo chuyên ngành.",
+          "Thái độ: chủ động, sáng tạo, giữ tư duy độc lập và chịu trách nhiệm về nội dung mình sử dụng hoặc công bố."
         ],
         "outcomes": [
-          "Chọn đúng việc: Nhận diện phần việc phù hợp để AI hỗ trợ trong học tập và công việc.",
-          "Làm đến cùng: Hoàn thiện và xuất sản phẩm theo yêu cầu của nhiệm vụ.",
-          "Tự kiểm soát: Kiểm chứng, biên tập và có thể tự thực hiện lại quy trình với nhiệm vụ mới."
+          {
+            "text": "Giải thích khả năng và giới hạn của AI trong một nhiệm vụ học tập hoặc sáng tạo.",
+            "evidence": "Phần mô tả nhiệm vụ và vai trò của AI trong hồ sơ thực hành."
+          },
+          {
+            "text": "Xây dựng yêu cầu và chuẩn bị tư liệu đầu vào phù hợp với mục tiêu.",
+            "evidence": "Bản mô tả nhiệm vụ, yêu cầu gửi AI và tư liệu đầu vào."
+          },
+          {
+            "text": "Dùng AI để phát triển phương án, chọn ý tưởng và tạo bản nháp theo chuyên ngành.",
+            "evidence": "Bản nháp và lý do chọn phương án."
+          },
+          {
+            "text": "Kiểm chứng, biên tập, rà soát bản quyền và quyền riêng tư trước khi sử dụng sản phẩm.",
+            "evidence": "Nguồn đối chiếu, ghi chú tư liệu, ví dụ trước và sau chỉnh sửa."
+          },
+          {
+            "text": "Hoàn thành sản phẩm, giải thích quy trình và nêu cách vận dụng cho nhiệm vụ mới.",
+            "evidence": "Sản phẩm cuối khóa, hồ sơ thực hành và phần trình bày."
+          }
         ],
         "sessions": [
           {
             "number": 1,
-            "title": "AI hiện nay làm được gì?",
-            "focus": "Demo tình huống từ nghệ thuật, đánh giá đúng khả năng và giới hạn AI.",
-            "output": "Tự hoàn thành một nhiệm vụ AI nhỏ.",
+            "title": "Tổng quan AI",
+            "focus": "Nhận diện khả năng và giới hạn của AI.",
+            "method": "Giới thiệu, minh họa, thảo luận",
+            "output": "Danh sách nhiệm vụ có thể dùng AI hỗ trợ.",
             "duration": "45 phút"
           },
           {
             "number": 2,
             "title": "Giao nhiệm vụ cho AI",
-            "focus": "Viết brief, đưa tư liệu, xác lập tiêu chí và phản hồi.",
-            "output": "Một brief cùng hai lượt điều chỉnh có giải thích.",
+            "focus": "Xây dựng yêu cầu và hướng dẫn phù hợp với mục tiêu.",
+            "method": "Hướng dẫn và thực hành",
+            "output": "Bản mô tả nhiệm vụ và yêu cầu gửi AI.",
             "duration": "45 phút"
           },
           {
             "number": 3,
-            "title": "Nghiên cứu và phát triển ý tưởng",
-            "focus": "Tìm tư liệu, so sánh phương án và lựa chọn hướng sáng tạo.",
-            "output": "Một concept có cơ sở lựa chọn.",
+            "title": "Nghiên cứu, phát triển ý tưởng",
+            "focus": "Tạo, so sánh và lựa chọn phương án sáng tạo.",
+            "method": "Thực hành tình huống",
+            "output": "Các phương án và lý do lựa chọn.",
             "duration": "45 phút"
           },
           {
             "number": 4,
             "title": "Kiểm chứng và sử dụng an toàn",
-            "focus": "Rà thông tin, bản quyền, hình ảnh, giọng nói và dữ liệu.",
-            "output": "Bảng kiểm rủi ro cho sản phẩm.",
+            "focus": "Đối chiếu nguồn, rà soát quyền sử dụng và chỉnh sửa kết quả.",
+            "method": "Phân tích tình huống",
+            "output": "Ghi chú đối chiếu và xử lý tư liệu.",
             "duration": "45 phút"
           },
           {
             "number": 5,
-            "title": "Sáng tạo chuyên ngành",
-            "focus": "Tạo hoặc sửa hình ảnh, video, diễn xuất hay âm thanh.",
-            "output": "Bản nháp sản phẩm nghề nghiệp.",
+            "title": "Sáng tạo theo chuyên ngành",
+            "focus": "Tạo bản nháp sản phẩm gắn với lĩnh vực đào tạo.",
+            "method": "Thực hành theo nhóm ngành",
+            "output": "Bản nháp sản phẩm.",
             "duration": "45 phút"
           },
           {
             "number": 6,
             "title": "Biên tập và hậu kỳ",
-            "focus": "Sửa lỗi, tổ chức tệp và xuất đúng định dạng.",
-            "output": "Bản xuất thử đã được biên tập.",
+            "focus": "Chỉnh sửa và hoàn thiện chất lượng sản phẩm.",
+            "method": "Thực hành trên sản phẩm",
+            "output": "Sản phẩm đã biên tập, kèm ví dụ trước và sau chỉnh sửa.",
             "duration": "45 phút"
           },
           {
             "number": 7,
             "title": "Kết nối quy trình",
-            "focus": "Phân vai, kết hợp công cụ và hoàn thiện sản phẩm.",
-            "output": "Quy trình ngắn có thể lặp lại.",
+            "focus": "Xây dựng quy trình làm việc có AI hỗ trợ.",
+            "method": "Thực hành quy trình",
+            "output": "Các bước thực hiện và khâu sinh viên tự quyết định.",
             "duration": "45 phút"
           },
           {
             "number": 8,
             "title": "Mini Project",
-            "focus": "Trình bày sản phẩm, quyết định chỉnh sửa và thử nhiệm vụ tương tự.",
-            "output": "Sản phẩm hoàn chỉnh và minh chứng tự thao tác.",
+            "focus": "Hoàn thành, trình bày và giải thích cách thực hiện sản phẩm.",
+            "method": "Trình bày, phản biện, đánh giá",
+            "output": "Sản phẩm hoàn chỉnh kèm hồ sơ thực hành.",
             "duration": "45 phút"
           }
         ],
         "teachingApproach": [
-          "Giảng giải ngắn kết hợp trình diễn thao tác trực tiếp.",
-          "Thực hành theo tình huống và nhiệm vụ gắn với chuyên ngành.",
-          "Thực hành có hướng dẫn, sau đó chuyển sang tự thực hiện.",
-          "Phản biện, kiểm chứng và điều chỉnh sản phẩm."
+          "Giới thiệu ngắn, minh họa trực tiếp và thảo luận.",
+          "Thực hành theo tình huống và theo nhóm ngành.",
+          "Làm trên chính sản phẩm của mình, từ bản nháp đến bản cuối.",
+          "Trình bày, phản biện và đánh giá cuối chuyên đề."
         ],
         "assessment": [
           {
-            "name": "Bài tập",
-            "weight": "05 điểm",
-            "description": "Đánh giá kết quả thực hành trong quá trình học."
-          },
-          {
             "name": "Mini Project",
-            "weight": "80 điểm",
-            "description": "Đánh giá sản phẩm thực hành cuối chuyên đề."
+            "weight": "Thang 10",
+            "description": "Chấm ngay trong buổi học cuối: sản phẩm, hồ sơ thực hành và phần trình bày, theo 6 tiêu chí."
           },
           {
-            "name": "Tham gia",
-            "weight": "15 điểm",
-            "description": "Đánh giá mức độ tham gia và thực hiện hoạt động học tập."
+            "name": "Bài thi cuối chuyên đề",
+            "weight": "Thang 10",
+            "description": "Nhà trường tổ chức sau chuyên đề, gồm phần trắc nghiệm và phần tự luận."
           }
         ],
         "projectRubric": [
           {
-            "name": "Tính sáng tạo",
-            "weight": "30%"
+            "name": "Xác định nhiệm vụ",
+            "weight": "1,0",
+            "detail": "Mục tiêu, đối tượng, đầu ra và ràng buộc."
           },
           {
-            "name": "Kỹ năng prompt",
-            "weight": "30%"
+            "name": "Giao việc cho AI và phát triển ý tưởng",
+            "weight": "2,0",
+            "detail": "Yêu cầu phù hợp, chọn công cụ và tư liệu, giải thích lý do chọn phương án."
           },
           {
-            "name": "Hoàn thiện và ứng dụng",
-            "weight": "30%"
+            "name": "Chất lượng sản phẩm",
+            "weight": "2,5",
+            "detail": "Đáp ứng mục tiêu, đúng định dạng, thể hiện được kỹ thuật của chuyên ngành."
           },
           {
-            "name": "Thuyết trình",
-            "weight": "10%"
+            "name": "Kiểm chứng và sử dụng có trách nhiệm",
+            "weight": "2,0",
+            "detail": "Đối chiếu nguồn, xử lý quyền sử dụng tư liệu và quyền riêng tư."
+          },
+          {
+            "name": "Biên tập và hoàn thiện",
+            "weight": "1,5",
+            "detail": "Ít nhất một thay đổi trước và sau, giải thích được tác dụng."
+          },
+          {
+            "name": "Trình bày và vận dụng",
+            "weight": "1,0",
+            "detail": "Vai trò của AI, phần tự thực hiện và cách dùng lại quy trình."
           }
-        ]
+        ],
+        "assessmentMatrix": {
+          "title": "Ma trận lượng giá theo mục tiêu",
+          "cols": [
+            "Nhớ",
+            "Hiểu",
+            "Áp dụng",
+            "Tổng"
+          ],
+          "rows": [
+            {
+              "name": "Mục tiêu 1",
+              "desc": "Nhận biết và giải thích kiến thức nền tảng về AI",
+              "vals": [
+                "10%",
+                "10%",
+                "0%",
+                "20%"
+              ]
+            },
+            {
+              "name": "Mục tiêu 2",
+              "desc": "Thực hiện quy trình giao nhiệm vụ, sử dụng công cụ AI",
+              "vals": [
+                "5%",
+                "10%",
+                "15%",
+                "30%"
+              ]
+            },
+            {
+              "name": "Mục tiêu 3",
+              "desc": "Tạo, kiểm chứng và hoàn thiện sản phẩm thực tế",
+              "vals": [
+                "5%",
+                "10%",
+                "35%",
+                "50%"
+              ]
+            }
+          ],
+          "total": {
+            "name": "Tổng",
+            "vals": [
+              "20%",
+              "30%",
+              "50%",
+              "100%"
+            ]
+          }
+        },
+        "projectRubricTitle": "Tiêu chí chấm sản phẩm cuối chuyên đề",
+        "projectRubricNote": "Thang 10 điểm. Ý đạt một phần được hưởng điểm tương ứng với mức độ thể hiện."
       },
       "slides": [],
       "references": [
@@ -479,6 +564,16 @@
           "description": "Tổng quan nghiên cứu về cách người làm sáng tạo nhìn nhận và đưa AI tạo sinh vào công việc.",
           "access": "Dành cho học viên tham gia khóa học",
           "locked": true
+        },
+        {
+          "id": "tool-guides",
+          "title": "Hướng dẫn chính thức của các công cụ AI",
+          "language": "Tiếng Việt và English",
+          "type": "Tài liệu công cụ · Web",
+          "publisher": "OpenAI, Adobe, Google, Canva, CapCut",
+          "description": "Hướng dẫn sử dụng chính thức của các nền tảng dùng trong chuyên đề, theo phiên bản hiện hành.",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
         }
       ],
       "support": [
@@ -522,42 +617,76 @@
       "tracks": [
         {
           "short": "ĐIỆN ẢNH",
-          "title": "Diễn viên và Đạo diễn",
-          "subtitle": "Nghiên cứu nhân vật, dàn dựng và kể chuyện bằng hình ảnh.",
-          "task": "Cùng một cảnh ngắn, chọn tuyến Diễn viên hoặc Đạo diễn.",
-          "workflow": "Tìm hiểu nhân vật → xây phương án → diễn thử hoặc làm storyboard → chỉnh sửa.",
-          "product": "Diễn viên: self-tape 30–60 giây. Đạo diễn: shot list, storyboard 3–6 khung và minh họa cảnh.",
-          "tools": "Trợ lý hội thoại, ảnh tham chiếu, phụ đề. Video AI là phần demo khi có điều kiện.",
+          "title": "Điện ảnh",
+          "subtitle": "Kể chuyện bằng hình ảnh, từ kịch bản đến khung hình.",
+          "task": "Phát triển một cảnh ngắn từ ý tưởng đến phân cảnh hoặc video.",
+          "workflow": "Viết brief → phác thảo kịch bản → dựng phân cảnh → chỉnh thứ tự cảnh → hoàn thiện.",
+          "product": "Bảng phân cảnh ít nhất 6 khung, hoặc video 30 đến 60 giây.",
+          "tools": "Trợ lý hội thoại, công cụ tạo ảnh, CapCut.",
           "image": "assets/images/ai-track-actor.webp"
         },
         {
-          "short": "THỊ GIÁC",
-          "title": "Nhiếp ảnh, Hội họa và Thiết kế",
-          "subtitle": "Phát triển ý tưởng và kiểm soát chất lượng hình ảnh.",
-          "task": "Thiết kế một concept thị giác cho tác phẩm hoặc triển lãm.",
-          "workflow": "Phân tích brief → moodboard → tạo hoặc sửa ảnh → dàn trang → hoàn thiện.",
-          "product": "Moodboard và tác phẩm thị giác, có phiên bản trước và sau biên tập.",
-          "tools": "ChatGPT Images hoặc Gemini, Canva; công cụ chuyên dụng nếu sẵn có.",
-          "image": "assets/images/ai-track-visual.webp"
+          "short": "NHIẾP ẢNH",
+          "title": "Nhiếp ảnh",
+          "subtitle": "Xây dựng chủ đề, giữ hình ảnh nhất quán.",
+          "task": "Thực hiện một bộ ảnh theo chủ đề cho người xem cụ thể.",
+          "workflow": "Chọn chủ đề → moodboard → chụp hoặc tạo ảnh → chọn ảnh → hậu kỳ.",
+          "product": "Bộ 3 ảnh cùng chủ đề.",
+          "tools": "Trợ lý hội thoại, Adobe Lightroom hoặc Photoshop, công cụ tạo ảnh.",
+          "image": "assets/images/ai-track-photo.webp"
+        },
+        {
+          "short": "HỘI HỌA",
+          "title": "Hội họa",
+          "subtitle": "Thử bố cục và màu sắc trước khi hoàn thiện tác phẩm.",
+          "task": "Phát triển một tác phẩm từ ý tưởng đến bản hoàn chỉnh.",
+          "workflow": "Tìm tư liệu → thử bố cục và màu → chọn hướng → vẽ và chỉnh sửa.",
+          "product": "01 tác phẩm hoàn chỉnh.",
+          "tools": "Trợ lý hội thoại, công cụ tạo ảnh để thử phương án, Photoshop hoặc vẽ tay.",
+          "image": "assets/images/ai-track-painting.webp"
+        },
+        {
+          "short": "THIẾT KẾ",
+          "title": "Thiết kế",
+          "subtitle": "Truyền tải thông điệp rõ ràng, đúng người xem.",
+          "task": "Thiết kế áp phích cho một sự kiện hoặc thông điệp cụ thể.",
+          "workflow": "Phân tích brief → gợi ý bố cục → tạo bản nháp → kiểm tra thông tin → hoàn thiện.",
+          "product": "01 áp phích.",
+          "tools": "Canva, Adobe Express hoặc Illustrator, công cụ tạo ảnh.",
+          "image": "assets/images/ai-track-design.webp"
         },
         {
           "short": "ÂM NHẠC",
-          "title": "Thanh nhạc",
-          "subtitle": "Chuẩn bị, tự đánh giá, luyện tập và xử lý bản thu.",
-          "task": "Hoàn thiện một đoạn biểu diễn do sinh viên tự thể hiện.",
-          "workflow": "Chọn tác phẩm → phân tích → lập kế hoạch → tự thu → nghe đối chiếu → chỉnh sửa.",
-          "product": "Bản thu 30–60 giây, nhật ký tự đánh giá và file âm thanh hoặc video.",
-          "tools": "Trợ lý hội thoại, công cụ thu âm, phụ đề; AI tạo nhạc chỉ minh họa có kiểm soát.",
+          "title": "Âm nhạc",
+          "subtitle": "Phát triển và xử lý một đoạn âm thanh có chủ đích.",
+          "task": "Hoàn thiện một đoạn âm thanh cho mục đích sử dụng cụ thể.",
+          "workflow": "Xác định mục đích → phát triển bản nháp → nghe đối chiếu → xử lý đoạn chuyển → xuất bản cuối.",
+          "product": "Đoạn âm thanh 30 đến 60 giây.",
+          "tools": "Trợ lý hội thoại, công cụ thu và chỉnh âm, CapCut. AI tạo nhạc chỉ dùng có kiểm soát.",
           "image": "assets/images/ai-track-vocal.webp"
         }
       ],
       "lockedMessage": "Nội dung hiện đang tạm khóa, liên hệ quản trị viên để mở.",
-      "audienceLabel": "Xây dựng riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM, phù hợp với mọi người muốn học cách dùng AI hiệu quả",
+      "audienceLabel": "Xây dựng chuyên đề riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Dành cho học viên tham gia học",
         "message": "Chỉ học viên tham gia học mới được xem nội dung bài giảng. Sau khi bài giảng được hoàn thiện và cập nhật, giảng viên sẽ thông báo cách truy cập cho từng lớp.",
         "action": "Trao đổi với giảng viên"
+      },
+      "tracksTitle": "Sản phẩm theo nhóm ngành",
+      "tracksIntro": "Mỗi sinh viên chọn một nhóm ngành, nộp 01 sản phẩm ứng dụng AI kèm 01 hồ sơ thực hành.",
+      "portfolio": {
+        "title": "Hồ sơ thực hành",
+        "meta": "1 đến 2 trang, chưa tính minh chứng đính kèm",
+        "items": [
+          "Mục tiêu và người xem",
+          "Công cụ và yêu cầu gửi AI",
+          "Bản nháp",
+          "Phần tự chỉnh sửa",
+          "Nguồn đã đối chiếu",
+          "Bản quyền và quyền riêng tư"
+        ]
       }
     },
     {

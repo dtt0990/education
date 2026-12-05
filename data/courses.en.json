@@ -261,7 +261,7 @@
       "title": "Applying Technology in the AI Era",
       "shortTitle": "Technology in the AI Era",
       "category": "Technology and Digital Literacy",
-      "description": "Learn to brief AI tools, combine them, verify their output and refine the results for study, creative projects and work.",
+      "description": "Learn to brief AI, develop ideas, verify and finish a piece of work in your own field, documented in a practice portfolio.",
       "lectureAccess": {
         "title": "Lectures for enrolled learners",
         "message": "Only learners enrolled in the course can view lecture content. Contact the lecturer for access.",
@@ -272,135 +272,255 @@
       "format": "2 in-person sessions",
       "method": "20% theory · 80% practice",
       "classSize": "",
-      "audienceLabel": "Designed for students of Ho Chi Minh City College of Culture and Arts, and open to anyone who wants to use AI well",
+      "audienceLabel": "A dedicated module for students of Ho Chi Minh City College of Culture and Arts",
       "syllabus": {
-        "overview": "Learn to apply AI to study, creative work and professional tasks. Practice defining a task, preparing inputs, briefing AI tools, checking the output, editing it and producing a finished deliverable.",
+        "overview": "This module shows students what generative AI can and cannot do, and how to use it in the right places in study, creative work and professional tasks.\n\nStudents work through a full process: define the task, prepare materials, brief the AI, compare options, verify, edit and finish a piece of work in their field. At the end, each student submits one piece of work with a practice portfolio and presents how they made it.",
         "objectives": [
-          "Understand the basic concepts, capabilities and limits of generative AI.",
-          "Define tasks, prepare inputs and brief AI tools.",
-          "Use AI to research, develop ideas and create work relevant to your field.",
-          "Verify, edit and use AI outputs safely and responsibly."
+          "Knowledge: understand the concepts, capabilities and limits of generative AI, along with the principles of preparing inputs, verifying information, protecting personal data and respecting copyright.",
+          "Skills: define a task, write a prompt and choose the right tool, then use AI to research, develop ideas, draft and finish work in your field.",
+          "Attitude: be proactive and creative, keep thinking independently and take responsibility for what you use or publish."
         ],
         "outcomes": [
-          "Identify tasks in study and work where AI can help.",
-          "Finish and export a deliverable that meets the brief.",
-          "Verify and edit the output, and repeat the process independently on a new task."
+          {
+            "text": "Explain what AI can and cannot do in a study or creative task.",
+            "evidence": "Task description and the role of AI in the practice portfolio."
+          },
+          {
+            "text": "Write a prompt and prepare input materials that fit the goal.",
+            "evidence": "Task brief, prompts sent to AI and the input materials."
+          },
+          {
+            "text": "Use AI to develop options, choose an idea and draft work in your field.",
+            "evidence": "Draft and the reasons for the chosen option."
+          },
+          {
+            "text": "Verify, edit and check copyright and privacy before using the work.",
+            "evidence": "Sources checked, notes on materials, before and after examples."
+          },
+          {
+            "text": "Finish the work, explain the process and show how to reuse it for a new task.",
+            "evidence": "Final work, practice portfolio and presentation."
+          }
         ],
         "sessions": [
           {
-            "title": "What can AI do today?",
-            "focus": "Use arts-based demonstrations to assess AI’s capabilities and limits.",
-            "output": "Complete a small AI task independently.",
-            "number": 1
+            "number": 1,
+            "title": "AI today",
+            "focus": "Recognise what AI can and cannot do.",
+            "method": "Introduction, demos, discussion",
+            "output": "A list of tasks AI can help with.",
+            "duration": "45 minutes"
           },
           {
-            "title": "Briefing AI tools",
-            "focus": "Write a brief, provide source material, set criteria and give feedback.",
-            "output": "A brief and two documented revisions.",
-            "number": 2
+            "number": 2,
+            "title": "Briefing AI",
+            "focus": "Write prompts and instructions that fit the goal.",
+            "method": "Guided practice",
+            "output": "A task brief and the prompts sent to AI.",
+            "duration": "45 minutes"
           },
           {
-            "title": "Research and idea development",
-            "focus": "Find sources, compare options and choose a creative direction.",
-            "output": "A concept with a rationale.",
-            "number": 3
+            "number": 3,
+            "title": "Research and ideas",
+            "focus": "Generate, compare and choose creative options.",
+            "method": "Case practice",
+            "output": "Options and the reasons for the choice.",
+            "duration": "45 minutes"
           },
           {
-            "title": "Verification and responsible use",
-            "focus": "Check facts, copyright, images, voices and data.",
-            "output": "A risk checklist for the deliverable.",
-            "number": 4
+            "number": 4,
+            "title": "Verification and safe use",
+            "focus": "Check sources, usage rights and correct the output.",
+            "method": "Case analysis",
+            "output": "Verification notes and how materials were handled.",
+            "duration": "45 minutes"
           },
           {
-            "title": "Creative practice by discipline",
-            "focus": "Create or revise images, video, performances or audio.",
-            "output": "A draft of a professional deliverable.",
-            "number": 5
+            "number": 5,
+            "title": "Creating in your field",
+            "focus": "Draft a piece of work in your own discipline.",
+            "method": "Practice by discipline",
+            "output": "A draft of the work.",
+            "duration": "45 minutes"
           },
           {
+            "number": 6,
             "title": "Editing and post-production",
-            "focus": "Correct errors, organize files and export in the required format.",
-            "output": "An edited test export.",
-            "number": 6
+            "focus": "Edit and raise the quality of the work.",
+            "method": "Practice on your own work",
+            "output": "Edited work with a before and after example.",
+            "duration": "45 minutes"
           },
           {
+            "number": 7,
             "title": "Connecting the workflow",
-            "focus": "Assign roles, combine tools and complete the deliverable.",
-            "output": "A short, repeatable workflow.",
-            "number": 7
+            "focus": "Build a workflow with AI support.",
+            "method": "Workflow practice",
+            "output": "The steps taken and the decisions you made yourself.",
+            "duration": "45 minutes"
           },
           {
-            "title": "Mini-project",
-            "focus": "Present the deliverable, explain revisions and try a similar task.",
-            "output": "A finished deliverable and evidence of independent work.",
-            "number": 8
+            "number": 8,
+            "title": "Mini Project",
+            "focus": "Finish, present and explain how the work was made.",
+            "method": "Presentation, critique, assessment",
+            "output": "Finished work with a practice portfolio.",
+            "duration": "45 minutes"
           }
         ],
         "teachingApproach": [
-          "Short explanations with live demonstrations.",
-          "Practice through discipline-specific scenarios and tasks.",
-          "Start with guided practice, then work independently.",
-          "Critique, verify and revise the deliverable."
+          "Short introductions, live demos and discussion.",
+          "Practice through cases and by discipline.",
+          "Work on your own piece, from draft to final version.",
+          "Presentation, critique and final assessment."
         ],
         "assessment": [
           {
-            "name": "Exercises",
-            "description": "Assess practical work completed during the course."
+            "name": "Mini Project",
+            "weight": "Out of 10",
+            "description": "Marked in the final session: the work, practice portfolio and presentation, on 6 criteria."
           },
           {
-            "name": "Mini-project",
-            "description": "Assess the final practical deliverable."
-          },
-          {
-            "name": "Participation",
-            "description": "Assess engagement and completion of learning activities."
+            "name": "Final exam",
+            "weight": "Out of 10",
+            "description": "Held by the college after the module, with multiple choice and written parts."
           }
         ],
         "projectRubric": [
           {
-            "name": "Creativity"
+            "name": "Defining the task",
+            "weight": "1.0",
+            "detail": "Goal, audience, output and constraints."
           },
           {
-            "name": "Prompting skills"
+            "name": "Briefing AI and developing ideas",
+            "weight": "2.0",
+            "detail": "Fitting prompts, choice of tools and materials, reasons for the chosen option."
           },
           {
-            "name": "Quality and practical application"
+            "name": "Quality of the work",
+            "weight": "2.5",
+            "detail": "Meets the goal, correct format, shows the craft of the discipline."
           },
           {
-            "name": "Presentation"
+            "name": "Verification and responsible use",
+            "weight": "2.0",
+            "detail": "Sources checked, usage rights and privacy handled."
+          },
+          {
+            "name": "Editing and finishing",
+            "weight": "1.5",
+            "detail": "At least one before and after change, with its effect explained."
+          },
+          {
+            "name": "Presentation and transfer",
+            "weight": "1.0",
+            "detail": "Role of AI, your own contribution and how to reuse the workflow."
           }
-        ]
+        ],
+        "assessmentMatrix": {
+          "title": "Assessment matrix by objective",
+          "cols": [
+            "Remember",
+            "Understand",
+            "Apply",
+            "Total"
+          ],
+          "rows": [
+            {
+              "name": "Objective 1",
+              "desc": "Recognise and explain the basics of AI",
+              "vals": [
+                "10%",
+                "10%",
+                "0%",
+                "20%"
+              ]
+            },
+            {
+              "name": "Objective 2",
+              "desc": "Brief AI and use AI tools",
+              "vals": [
+                "5%",
+                "10%",
+                "15%",
+                "30%"
+              ]
+            },
+            {
+              "name": "Objective 3",
+              "desc": "Create, verify and finish real work",
+              "vals": [
+                "5%",
+                "10%",
+                "35%",
+                "50%"
+              ]
+            }
+          ],
+          "total": {
+            "name": "Total",
+            "vals": [
+              "20%",
+              "30%",
+              "50%",
+              "100%"
+            ]
+          }
+        },
+        "projectRubricTitle": "Marking criteria for the final work",
+        "projectRubricNote": "Marked out of 10. Partial answers earn partial marks."
       },
       "lockedMessage": "Contact the administrator to request access.",
       "tracks": [
         {
           "short": "FILM",
-          "title": "Acting and Directing",
-          "subtitle": "Research characters, stage scenes and tell stories visually.",
-          "task": "Choose acting or directing for the same short scene.",
-          "workflow": "Research the character, develop an approach, rehearse or storyboard, then revise.",
-          "product": "Actors: a 30–60 second self-tape. Directors: a shot list, a 3–6 frame storyboard and a scene illustration.",
-          "tools": "Conversational assistant, reference images and captions. AI video is demonstrated when available.",
+          "title": "Film",
+          "subtitle": "Visual storytelling, from script to frame.",
+          "task": "Develop a short scene from idea to storyboard or video.",
+          "workflow": "Write a brief → sketch the script → build the storyboard → reorder scenes → finish.",
+          "product": "A storyboard of at least 6 frames, or a 30 to 60 second video.",
+          "tools": "Conversational assistant, image tools, CapCut.",
           "image": "assets/images/ai-track-actor.webp"
         },
         {
-          "short": "VISUAL ARTS",
-          "title": "Photography, Painting and Design",
-          "subtitle": "Develop concepts and control image quality.",
-          "task": "Design a visual concept for an artwork or exhibition.",
-          "workflow": "Analyze the brief, build a mood board, create or edit images, lay out and finish the work.",
-          "product": "A mood board and visual work with before-and-after versions.",
-          "tools": "ChatGPT Images or Gemini, Canva and specialist tools where available.",
-          "image": "assets/images/ai-track-visual.webp"
+          "short": "PHOTOGRAPHY",
+          "title": "Photography",
+          "subtitle": "Build a theme and keep the images consistent.",
+          "task": "Produce a themed photo set for a specific audience.",
+          "workflow": "Choose a theme → moodboard → shoot or generate → select → edit.",
+          "product": "A set of 3 photos on one theme.",
+          "tools": "Conversational assistant, Adobe Lightroom or Photoshop, image tools.",
+          "image": "assets/images/ai-track-photo.webp"
+        },
+        {
+          "short": "PAINTING",
+          "title": "Painting",
+          "subtitle": "Test composition and colour before finishing the piece.",
+          "task": "Develop a work from idea to finished piece.",
+          "workflow": "Gather references → test composition and colour → choose a direction → paint and revise.",
+          "product": "One finished work.",
+          "tools": "Conversational assistant, image tools for testing options, Photoshop or hand painting.",
+          "image": "assets/images/ai-track-painting.webp"
+        },
+        {
+          "short": "DESIGN",
+          "title": "Design",
+          "subtitle": "Deliver a clear message to the right audience.",
+          "task": "Design a poster for a specific event or message.",
+          "workflow": "Analyse the brief → suggest layouts → draft → check the facts → finish.",
+          "product": "One poster.",
+          "tools": "Canva, Adobe Express or Illustrator, image tools.",
+          "image": "assets/images/ai-track-design.webp"
         },
         {
           "short": "MUSIC",
-          "title": "Vocal Performance",
-          "subtitle": "Prepare, self-assess, rehearse and edit a recording.",
-          "task": "Complete a performance that you record yourself.",
-          "workflow": "Choose and analyze a piece, plan, record, listen back and revise.",
-          "product": "A 30–60 second recording, a self-assessment log and an audio or video file.",
-          "tools": "Conversational assistant, recording tools and captions. AI music is used only in controlled demonstrations.",
+          "title": "Music",
+          "subtitle": "Develop and shape an audio piece with intent.",
+          "task": "Finish an audio piece for a specific use.",
+          "workflow": "Set the purpose → develop a draft → listen and compare → fix transitions → export.",
+          "product": "A 30 to 60 second audio piece.",
+          "tools": "Conversational assistant, recording and audio editing tools, CapCut. AI music only under control.",
           "image": "assets/images/ai-track-vocal.webp"
         }
       ],
@@ -460,6 +580,16 @@
           "publisher": "Tsao, Liang, Nogues và Wong · AI & Society · 2026",
           "description": "A scoping review of how creative practitioners perceive and adopt generative AI.",
           "access": "For enrolled learners"
+        },
+        {
+          "id": "tool-guides",
+          "title": "Official guides for AI tools",
+          "language": "Vietnamese and English",
+          "type": "Tool guides · Web",
+          "publisher": "OpenAI, Adobe, Google, Canva, CapCut",
+          "description": "Official user guides for the platforms used in the module, in their current versions.",
+          "access": "For enrolled learners",
+          "locked": true
         }
       ],
       "support": [
@@ -487,7 +617,21 @@
           "description": "Ask about course content, practice exercises or materials via Zalo.",
           "id": "consult"
         }
-      ]
+      ],
+      "tracksTitle": "Work by discipline",
+      "tracksIntro": "Each student picks a discipline and submits one AI assisted piece of work with a practice portfolio.",
+      "portfolio": {
+        "title": "Practice portfolio",
+        "meta": "1 to 2 pages, not counting attached evidence",
+        "items": [
+          "Goal and audience",
+          "Tools and prompts",
+          "Draft",
+          "Your own edits",
+          "Sources checked",
+          "Copyright and privacy"
+        ]
+      }
     },
     "advanced-communication": {
       "title": "Advanced Communication Skills",
