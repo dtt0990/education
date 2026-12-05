@@ -453,3 +453,20 @@ p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
 @media (max-width:640px){.page-h p,.hero p.lead,.post-lead{font-size:16px}.quote{font-size:17px}}
 .hero h1 .script{font-size:1.27em;margin-left:.1em}
 :lang(en) .hero h1 .script{font-size:1.18em}
+/* Điện thoại */
+@media (max-width:860px){.top .who{flex:1 1 auto;min-width:0}.top .who b{overflow:hidden;text-overflow:ellipsis}}
+@media (max-width:440px){.top .who span{display:none}.top .who b{font-size:14.5px}}
+.sh-meta em{font-size:12px}
+@media (max-width:760px){
+ .blog-tz{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:2px 2px 8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ .blog-tz::-webkit-scrollbar{display:none}
+ .blog-tz .post-card{flex:0 0 80%;scroll-snap-align:start}
+ .blog-tz .post-card h3{font-size:17px}
+ .stat{flex-direction:row;align-items:center;gap:14px;padding:14px 16px}
+ .stat-v{min-width:92px}.stat b{font-size:34px}
+ .post-wrap{padding:18px 16px}
+ .post h1{font-size:26px}
+ .post-hero{aspect-ratio:16/10;border-radius:16px;margin-bottom:16px}
+ .ig{padding:16px}
+ .cmp-act .btn{flex:1 1 calc(50% - 10px);justify-content:center}
+}
