@@ -594,6 +594,13 @@
       ],
       "support": [
         {
+          "id": "nop-bai",
+          "title": "Submit your Mini Project",
+          "category": "Class",
+          "description": "Sign in with the Google account you registered with the lecturer to submit each checkpoint during class and see your score once it is published.",
+          "action": "Open the submission page"
+        },
+        {
           "category": "Toolkit",
           "title": "AI practice workflow",
           "description": "Five steps for working with AI on images, video and writing, with a brief template and a process log.",

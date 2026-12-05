@@ -578,6 +578,16 @@
       ],
       "support": [
         {
+          "id": "nop-bai",
+          "title": "Nộp bài Mini Project",
+          "category": "Lớp học",
+          "description": "Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để nộp bài theo từng mốc trong ngày học và xem điểm khi được công bố.",
+          "status": "open",
+          "url": "lop/",
+          "action": "Vào trang nộp bài",
+          "icon": "upload"
+        },
+        {
           "id": "skills",
           "title": "Bộ quy trình thực hành AI",
           "category": "Bộ công cụ",
