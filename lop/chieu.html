@@ -56,8 +56,8 @@ async function tick() {
     if (d.bang) {
       $('#bangWrap').classList.remove('hide');
       const RB = ['c1', 'c2', 'c3', 'c4', 'c5', 'c6'], MX = [1, 2, 2.5, 2, 1.5, 1];
-      $('#bang').innerHTML = `<tr><th>Mã SV</th><th>Sinh viên</th><th>Nhóm</th>${RB.map((k, i) => `<th class="num">TC${i + 1}<br><small>/${fmt(MX[i])}</small></th>`).join('')}<th class="num">Tổng</th></tr>` +
-        d.bang.map(r => `<tr><td>${esc(r.maSV)}</td><td>${esc(r.ten)}</td><td>${esc(r.nhom)}</td>${RB.map(k => `<td class="num">${r.tieuChi[k] === null ? '·' : fmt(r.tieuChi[k])}</td>`).join('')}<td class="num tong">${fmt(r.tong)}</td></tr>`).join('');
+      $('#bang').innerHTML = `<tr><th>Sinh viên</th><th>Nhóm</th>${RB.map((k, i) => `<th class="num">TC${i + 1}<br><small>/${fmt(MX[i])}</small></th>`).join('')}<th class="num">Tổng</th></tr>` +
+        d.bang.map(r => `<tr><td>${esc(r.ten)}</td><td>${esc(r.nhom)}</td>${RB.map(k => `<td class="num">${r.tieuChi[k] === null ? '·' : fmt(r.tieuChi[k])}</td>`).join('')}<td class="num tong">${fmt(r.tong)}</td></tr>`).join('');
     } else $('#bangWrap').classList.add('hide');
     $('#upd').textContent = 'Cập nhật lúc ' + new Date().toLocaleTimeString('vi-VN');
   } catch (e) { msg($('#err'), esc(e.message), 'err'); }

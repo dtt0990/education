@@ -14,17 +14,16 @@
 
 <section id="vLogin" class="card">
   <h1>Vào lớp</h1>
-  <p class="mut small">Lần đầu vào, bạn tự đặt mã PIN 4 chữ số và nhớ nó. Những lần sau dùng lại đúng mã này.</p>
-  <label for="iLop">Mã lớp</label><input type="text" id="iLop" autocomplete="off" autocapitalize="characters">
-  <label for="iSV">Mã sinh viên</label><input type="text" id="iSV" autocomplete="off" inputmode="text">
-  <label for="iPin">Mã PIN 4 chữ số</label><input type="password" id="iPin" inputmode="numeric" maxlength="4" autocomplete="off">
+  <p class="mut">Đăng nhập bằng <b>tài khoản Google đã đăng ký với giảng viên</b>, giống cách bạn mở tài liệu tham khảo của môn học.</p>
+  <div id="gBtn" style="margin:18px 0 6px;min-height:44px"></div>
   <div id="mLogin" class="msg hide"></div>
-  <div class="row" style="margin-top:14px"><button class="btn" id="btnLogin">Vào lớp</button></div>
+  <p class="mut small" style="margin-top:14px">Nếu Google hỏi mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.</p>
 </section>
 
 <section id="vMain" class="hide">
   <div class="card">
     <div class="row"><div class="grow"><h2 id="who" style="margin:0"></h2><div class="mut small" id="whoSub"></div></div><button class="btn alt sm" id="btnReload">Cập nhật</button></div>
+    <select id="selLop" class="hide" style="margin-top:10px"></select>
   </div>
   <div id="score" class="card hide"></div>
   <div class="tabs" id="mocTabs" role="tablist"></div>
@@ -41,33 +40,48 @@
   </form>
 </section>
 </main>
+<script src="https://accounts.google.com/gsi/client" async></script>
 <script src="lop.js"></script>
 <script>
 let S = null, cur = 1, picked = [];
-const cred = () => ({lop: S.code, maSV: S.maSV, pinSV: S.pin});
+const cred = () => ({lop: S.lop.maLop, sess: S.sess});
 
-$('#iLop').value = qs('l') || store.get('sv_lop', '');
-$('#iSV').value = store.get('sv_ma', '');
-
-async function login(silent) {
-  const lop = $('#iLop').value.trim().toUpperCase(), maSV = $('#iSV').value.trim().toUpperCase(), pin = $('#iPin').value.trim();
-  if (!lop || !maSV || !/^\d{4}$/.test(pin)) return msg($('#mLogin'), 'Điền đủ mã lớp, mã sinh viên và PIN 4 chữ số.', 'err');
-  $('#btnLogin').disabled = true;
+async function login(body, silent) {
   try {
-    const r = await api({a: 'sv_login', lop, maSV, pinSV: pin});
-    S = {code: lop, maSV, pin, ...r};
-    store.set('sv_lop', lop); store.set('sv_ma', maSV);
-    try { sessionStorage.setItem('sv_pin', pin); } catch (e) {}
+    const r = await api({a: 'sv_login', lop: qs('l') || store.get('sv_lop', ''), ...body});
+    S = r; store.set('sv_sess', r.sess); store.set('sv_lop', r.lop.maLop);
     render();
-  } catch (e) { if (!silent) msg($('#mLogin'), esc(e.message), 'err'); }
-  $('#btnLogin').disabled = false;
+  } catch (e) {
+    store.del('sv_sess');
+    if (!silent) msg($('#mLogin'), esc(e.message), 'err');
+    showLogin();
+  }
+}
+
+let gReady = false;
+async function showLogin() {
+  $('#vLogin').classList.remove('hide'); $('#vMain').classList.add('hide'); $('#btnOut').classList.add('hide');
+  if (gReady) return;
+  try {
+    const cfg = await apiGet({a: 'cfg'});
+    if (!cfg.clientId) return msg($('#mLogin'), 'Giảng viên chưa bật đăng nhập Google.', 'err');
+    const wait = () => new Promise(res => { const t = setInterval(() => { if (window.google && google.accounts && google.accounts.id) { clearInterval(t); res(); } }, 100); });
+    await wait();
+    google.accounts.id.initialize({client_id: cfg.clientId, callback: r => { msg($('#mLogin'), 'Đang vào lớp…', 'info'); login({idToken: r.credential}); }, ux_mode: 'popup', auto_select: false});
+    google.accounts.id.renderButton($('#gBtn'), {theme: 'filled_black', size: 'large', shape: 'pill', text: 'signin_with', locale: 'vi', width: Math.min(320, $('#gBtn').clientWidth || 300)});
+    gReady = true;
+  } catch (e) { msg($('#mLogin'), 'Không tải được nút đăng nhập Google. ' + esc(e.message), 'err'); }
 }
 
 function render() {
   $('#vLogin').classList.add('hide'); $('#vMain').classList.remove('hide'); $('#btnOut').classList.remove('hide');
   $('#hdSub').textContent = S.lop.tenLop + (S.lop.ngay ? ' | ' + S.lop.ngay : '');
   $('#who').textContent = S.hoTen;
-  $('#whoSub').textContent = S.maSV + (S.nhom ? ' | ' + S.nhom : '') + (S.nganh[S.lop.nganh] ? ' | ' + S.nganh[S.lop.nganh].ten : '');
+  $('#whoSub').textContent = S.email + (S.nhom ? ' | ' + S.nhom : '') + (S.nganh[S.lop.nganh] ? ' | ' + S.nganh[S.lop.nganh].ten : '');
+  const sl = $('#selLop');
+  sl.classList.toggle('hide', !(S.lopKhac && S.lopKhac.length > 1));
+  sl.innerHTML = (S.lopKhac || []).map(l => `<option value="${esc(l.maLop)}" ${l.maLop === S.lop.maLop ? 'selected' : ''}>${esc(l.tenLop)}</option>`).join('');
+  sl.onchange = () => { saveDraft(); store.set('sv_lop', sl.value); history.replaceState(null, '', '?l=' + encodeURIComponent(sl.value)); login({sess: S.sess}); };
   $('#mocTabs').innerHTML = [1, 2, 3, 4].map(m => {
     const open = S.lop.mocMo.includes(m), done = S.daNop[m];
     return `<button type="button" class="${m === cur ? 'on' : ''}" data-m="${m}">Mốc ${m}${done ? ' ✓' : open ? ' •' : ''}</button>`;
@@ -87,7 +101,7 @@ function renderScore() {
   ${S.diem.nhanXet.length ? `<h3 style="margin-top:12px">Góp ý</h3>${S.diem.nhanXet.map(x => `<p class="small">${esc(x)}</p>`).join('')}` : ''}`;
 }
 
-function draftKey() { return `sv_draft_${S.lop.maLop}_${S.maSV}_${cur}`; }
+function draftKey() { return `sv_draft_${S.lop.maLop}_${S.email}_${cur}`; }
 function saveDraft() {
   if (!S || $('#fMoc').classList.contains('hide')) return;
   const d = {}; $$('#fFields textarea').forEach(t => d[t.name] = t.value); store.set(draftKey(), d);
@@ -143,16 +157,22 @@ $('#fMoc').onsubmit = async e => {
     render();
     msg($('#mocInfo'), `Đã nộp mốc ${cur} lúc <b>${timeVN(r.thoiGian)}</b>. Giảng viên sẽ chấm sau ít phút.`, 'ok');
     window.scrollTo({top: 0, behavior: 'smooth'});
-  } catch (err) { msg($('#mSubmit'), esc(err.message), 'err'); }
+  } catch (err) {
+    msg($('#mSubmit'), esc(err.message), 'err');
+    if (/đăng nhập lại/.test(err.message)) { saveDraft(); store.del('sv_sess'); setTimeout(showLogin, 1500); }
+  }
   btn.disabled = false; btn.textContent = 'Nộp bài'; setTimeout(() => pg.classList.add('hide'), 800);
 };
 
-$('#btnLogin').onclick = () => login();
-$('#iPin').onkeydown = e => { if (e.key === 'Enter') login(); };
-$('#btnReload').onclick = async () => { saveDraft(); $('#iPin').value = S.pin; await login(true); };
-$('#btnOut').onclick = () => { try { sessionStorage.removeItem('sv_pin'); } catch (e) {} location.reload(); };
-try { const p = sessionStorage.getItem('sv_pin'); if (p && $('#iLop').value && $('#iSV').value) { $('#iPin').value = p; login(true); } } catch (e) {}
-setInterval(() => { if (S && !document.hidden && !$('#btnSubmit').disabled) { const open = S.lop.mocMo.join(); $('#iPin').value = S.pin; api({a: 'sv_login', ...cred()}).then(r => { if (r.lop.mocMo.join() !== open || r.lop.congBo !== S.lop.congBo) { saveDraft(); Object.assign(S, r); render(); } }).catch(() => {}); } }, 30000);
+$('#btnReload').onclick = () => { saveDraft(); login({sess: S.sess}, true); };
+$('#btnOut').onclick = () => { store.del('sv_sess'); try { google.accounts.id.disableAutoSelect(); } catch (e) {} location.reload(); };
+const saved = store.get('sv_sess', '');
+if (saved) login({sess: saved}, true); else showLogin();
+setInterval(() => {
+  if (!S || document.hidden || $('#btnSubmit').disabled) return;
+  const open = S.lop.mocMo.join(), pub = S.lop.congBo;
+  api({a: 'sv_login', ...cred()}).then(r => { if (r.lop.mocMo.join() !== open || r.lop.congBo !== pub) { saveDraft(); S = r; render(); } }).catch(() => {});
+}, 30000);
 </script>
 </body>
 </html>

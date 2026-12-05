@@ -74,8 +74,8 @@
     </div>
     <div class="card" id="cardDS">
       <h2>Danh sách sinh viên</h2>
-      <p class="mut small">Dán từ Excel, mỗi dòng một sinh viên theo thứ tự cột: Mã SV, Họ và tên, Email, Nhóm (nhóm có thể để trống). Dán lại sẽ cập nhật, không tạo trùng.</p>
-      <textarea id="dsPaste" rows="6" placeholder="2112345&#9;Nguyễn Văn An&#9;an@gmail.com&#9;Nhóm 1"></textarea>
+      <p class="mut small">Dán từ Excel, mỗi dòng một sinh viên theo thứ tự cột: <b>Email Google</b>, Họ và tên, Mã SV, Nhóm. Mã SV và Nhóm có thể để trống. Sinh viên đăng nhập bằng đúng email này. Dán lại sẽ cập nhật theo email, không tạo trùng.</p>
+      <textarea id="dsPaste" rows="6" placeholder="an.nguyen@gmail.com&#9;Nguyễn Văn An&#9;2112345&#9;Nhóm 1"></textarea>
       <div class="row" style="margin-top:10px"><button class="btn" id="btnImport">Nhập danh sách</button>
         <span class="mut small">Chia nhóm tự động, mỗi nhóm</span><input type="number" id="gSize" value="5" min="2" max="10" style="width:70px"><button class="btn alt sm" id="btnGroups">Chia nhóm</button></div>
       <div class="scroll" style="margin-top:12px"><table id="tbDS"></table></div>
@@ -304,8 +304,7 @@ $('#btnGiay').onclick = async () => {
 
 /* ---------- Lớp ---------- */
 function paintDS() {
-  $('#tbDS').innerHTML = `<tr><th>Mã SV</th><th>Họ và tên</th><th class="hide-m">Email</th><th>Nhóm</th><th>PIN</th></tr>` + ST.students.map(s => `<tr><td>${s.maSV}</td><td>${esc(s.hoTen)}</td><td class="hide-m small">${esc(s.email)}</td><td>${esc(s.nhom)}</td><td>${s.coPin ? `<button class="btn alt sm" data-r="${s.maSV}">Đặt lại</button>` : '<span class="mut small">chưa đặt</span>'}</td></tr>`).join('');
-  $$('#tbDS [data-r]').forEach(b => b.onclick = async () => { if (!confirm('Xóa PIN để sinh viên đặt lại?')) return; try { await api({a: 'ad_resetpin', pin: PIN, lop: LOP, maSV: b.dataset.r}); say('Đã xóa PIN. Sinh viên vào lại và tự đặt PIN mới.', 'ok'); load(true); } catch (e) { say(esc(e.message), 'err'); } });
+  $('#tbDS').innerHTML = `<tr><th>Email Google</th><th>Họ và tên</th><th class="hide-m">Mã SV</th><th>Nhóm</th></tr>` + ST.students.map(s => `<tr><td class="small">${esc(s.email)}</td><td>${esc(s.hoTen)}</td><td class="hide-m small">${esc(s.maSV)}</td><td>${esc(s.nhom)}</td></tr>`).join('');
 }
 function paintLinks() {
   const sv = studentLink(LOP), ch = new URL('chieu.html?l=' + encodeURIComponent(LOP), location.href).href;
@@ -319,9 +318,20 @@ $('#btnSaveLop').onclick = async () => {
 };
 $('#btnNewLop').onclick = () => { ['#cMa', '#cTen', '#cNgay'].forEach(s => $(s).value = ''); $('#cMa').disabled = false; $('#cMa').focus(); };
 $('#btnImport').onclick = async () => {
-  const rows = $('#dsPaste').value.split(/\r?\n/).map(l => l.split(/\t|;|,(?=\s*\S+@)|\s{2,}/).map(x => x.trim())).filter(r => r[0] && !/^(mã|ma|stt)/i.test(r[0]));
-  if (!rows.length) return say('Chưa có dòng nào hợp lệ.', 'err');
-  try { const r = await api({a: 'ad_students', pin: PIN, lop: LOP, rows}); say(`Thêm ${r.added}, cập nhật ${r.updated} sinh viên.`, 'ok'); $('#dsPaste').value = ''; load(); } catch (e) { say(esc(e.message), 'err'); }
+  const raw = $('#dsPaste').value.split(/\r?\n/).map(l => l.split(/\t|;|\s{2,}/).map(x => x.trim())).filter(r => r.some(Boolean));
+  const rows = [];
+  raw.forEach(r => {
+    const i = r.findIndex(x => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x));
+    if (i < 0) return;
+    const rest = r.filter((x, k) => k !== i);
+    const name = rest.find(x => /[a-zA-ZÀ-ỹ]{2,}\s+[a-zA-ZÀ-ỹ]/.test(x)) || '';
+    const other = rest.filter(x => x !== name);
+    const nhom = other.find(x => /^nhóm|^nhom|^group/i.test(x)) || '';
+    const ma = other.find(x => x !== nhom && /^[A-Za-z0-9_.]{3,}$/.test(x)) || '';
+    rows.push([ma, name, r[i], nhom]);
+  });
+  if (!rows.length) return say('Chưa có dòng nào có email hợp lệ.', 'err');
+  try { const r = await api({a: 'ad_students', pin: PIN, lop: LOP, rows}); say(`Thêm ${r.added}, cập nhật ${r.updated} sinh viên${r.skipped ? `, bỏ qua ${r.skipped} dòng lỗi email` : ''}.`, 'ok'); $('#dsPaste').value = ''; load(); } catch (e) { say(esc(e.message), 'err'); }
 };
 $('#btnGroups').onclick = async () => {
   if (ST.students.some(s => s.nhom) && !confirm('Chia lại sẽ ghi đè nhóm hiện có. Tiếp tục?')) return;
