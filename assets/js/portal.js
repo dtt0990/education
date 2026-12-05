@@ -152,7 +152,7 @@ function icon(name) {
 function brandMarkup() {
   const p = DB.portal || {}, b = p.brand || {};
   return `<a class="brand" href="${routeHref('index.html')}" aria-label="${esc(C('labels','brandMarkAlt','Biểu tượng THANH'))}">
-    <img src="${esc(asset(b.mark || 'assets/images/thanh-mark.svg'))}" alt="${esc(C('labels','brandMarkAlt','Biểu tượng THANH'))}" width="48" height="48">
+    <img src="${esc(asset(b.mark || 'assets/images/thanh-td.webp'))}" alt="${esc(C('labels','brandMarkAlt','Biểu tượng THANH'))}" width="48" height="48">
     <span class="brand-copy"><strong>${esc(p.name || 'Cổng thông tin học tập')}</strong><small>${esc(p.subtitle || 'THANH · Learning Portal')}</small></span>
   </a>`;
 }
@@ -316,7 +316,7 @@ function renderAbout() {
   $('#aboutContent').innerHTML = `<div class="container page-pad">
     <div class="page-intro"><div class="breadcrumb"><a href="${routeHref('index.html')}">${esc(C('labels','breadcrumbHome','Trang chủ'))}</a><span>/</span>${esc(C('navigation','about','Giới thiệu'))}</div><div class="eyebrow">${esc(C('about','eyebrow','GIẢNG VIÊN'))}</div><h1>${esc(C('about','title',t.name || 'Đoàn Tuấn Thanh'))}</h1><p>${esc(C('about','intro','Kinh nghiệm chuyên môn, hoạt động giảng dạy và nghiên cứu học thuật.'))}</p></div>
     <section class="profile-overview">
-      <aside class="profile-card"><img src="${esc(asset(p.visuals?.teacherPortrait || p.brand?.mark || 'assets/images/thanh-mark.svg'))}" alt="${esc(C('labels','teacherMarkAlt','Biểu tượng thương hiệu THANH'))}" class="profile-mark"><div class="profile-card-copy"><span class="eyebrow">${esc(C('labels','profileBrandEyebrow','THANH · LEARNING PORTAL'))}</span><h2>${esc(t.name || 'Đoàn Tuấn Thanh')}</h2><p class="profile-role">${esc(t.role || 'Giảng viên thỉnh giảng')}</p><p class="profile-positioning">${esc(t.positioning || '')}</p></div></aside>
+      <aside class="profile-card"><img src="${esc(asset(p.visuals?.teacherPortrait || p.brand?.mark || 'assets/images/thanh-td.webp'))}" alt="${esc(C('labels','teacherMarkAlt','Biểu tượng thương hiệu THANH'))}" class="profile-mark"><div class="profile-card-copy"><span class="eyebrow">${esc(C('labels','profileBrandEyebrow','THANH · LEARNING PORTAL'))}</span><h2>${esc(t.name || 'Đoàn Tuấn Thanh')}</h2><p class="profile-role">${esc(t.role || 'Giảng viên thỉnh giảng')}</p><p class="profile-positioning">${esc(t.positioning || '')}</p></div></aside>
       <div class="content-card bio-card"><h2>${esc(C('about','bioTitle','Giới thiệu'))}</h2>${paragraphs.map(p=>`<p data-inline-text>${readableText(p)}</p>`).join('')}</div>
     </section>
     ${t.perspective?`<section class="content-card lecturer-perspective"><div class="perspective-heading"><span class="perspective-mark">${icon('quote')}</span><div><span class="eyebrow">${esc(C('labels','perspectiveEyebrow','GÓC NHÌN CÁ NHÂN'))}</span><h2>${esc(C('about','perspectiveTitle','Góc nhìn của giảng viên'))}</h2></div></div>${String(t.perspective).split(/\n\s*\n/).filter(Boolean).map(x=>`<p data-inline-text>${readableText(x)}</p>`).join('')}</section>`:''}

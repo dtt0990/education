@@ -29,7 +29,7 @@ vi:{
  foot:'© 2026 Cổng thông tin học tập',
  priLbl:'Học riêng',priH:'Muốn học riêng cùng giảng viên?',priP:'Các chương trình chủ yếu được tổ chức theo đặt hàng của nhà trường và doanh nghiệp. Nếu bạn muốn học riêng, hãy nhắn trực tiếp để trao đổi nội dung và lịch học.',priChips:['Tối đa 3 người','Online hoặc trực tiếp','Hiệu quả nhất khi kèm 1:1'],priBtn:'Nhắn Zalo',
  orgLbl:'Nhà trường, doanh nghiệp',orgH:'Mời giảng dạy theo nhu cầu',orgP:'Chọn môn và mức 1, 2 hoặc 3 ngày. Giáo trình được điều chỉnh theo đối tượng và mục tiêu của đơn vị.',orgBtn:'Liên hệ trao đổi',
- shLbl:'Thư viện tham khảo',shH:'Sản phẩm AI minh họa',shP:'Hình ảnh, video và nội dung được tạo cùng AI, để bạn tham khảo cách làm và chất lượng có thể đạt được.',shLocked:'Tạm khóa',shSoon:'Bộ sản phẩm đang được chuẩn bị và sẽ mở sớm',shBtn:'Xem trang sản phẩm',shTypes:['Hình ảnh','Video ngắn','Áp phích','Nội dung','Âm thanh','Quy trình'],shCourse:'Gắn với môn Kỹ năng ứng dụng công nghệ trong thời đại AI',
+ shLbl:'Thư viện tham khảo',shH:'Sản phẩm AI minh họa',shP:'Hình ảnh, video và nội dung được tạo cùng AI, để bạn tham khảo cách làm và chất lượng có thể đạt được.',shLocked:'Tạm khóa',shSoon:'Bộ sản phẩm đang được chuẩn bị và sẽ mở sớm',shBtn:'Xem trang sản phẩm',shTypes:['Thương hiệu','Sự kiện','Thời trang','Đào tạo','Nội bộ','Cá nhân'],shCourse:'Gắn với môn Kỹ năng ứng dụng công nghệ trong thời đại AI',
  audLbl:'Bạn là ai?',audPick:'Chọn đối tượng',audAll:'Tất cả',audFit:'Môn phù hợp',audLevel:'Mức phù hợp',audHint:'Chọn nhóm của bạn để xem môn học và mức thời lượng phù hợp',
  aud:{thpt:['Học sinh THPT','THPT','Các môn được tổ chức qua nhà trường. Môn 7 giúp bạn định hướng nghề nghiệp và làm hồ sơ hoạt động, môn 1 giúp bạn dùng AI để học hiệu quả.','Xem các môn'],
   nghe:['Học viên trường nghề','Trường nghề','Học qua chương trình của trường, ít lý thuyết, nhiều tình huống gần với nghề bạn đang học.','Xem các môn'],
@@ -44,6 +44,7 @@ vi:{
  rqNeed:'Mô tả nhu cầu',rqNeedPh:'Bạn muốn người học làm được gì sau khóa học? Có tình huống cụ thể nào không?',rqLink:'Link nội dung tham khảo (nếu có)',rqLinkPh:'Dán link bài viết, video hoặc khóa học bạn thấy hợp ý',rqFile:'File minh họa (tùy chọn, tối đa 2 MB)',rqFileHint:'Ảnh, PDF, Word, PowerPoint hoặc Excel',
  rqSend:'Gửi yêu cầu',rqSending:'Đang gửi…',rqOk:'Đã nhận yêu cầu của bạn. Giảng viên sẽ liên hệ lại sớm.',rqErr:'Chưa gửi được. Bạn thử lại hoặc nhắn Zalo nhé.',rqBig:'File lớn hơn 2 MB. Bạn chọn file nhỏ hơn hoặc dán link thay thế.',rqMiss:'Bạn điền giúp các ô có dấu *.',rqFallback:'Nội dung đã được sao chép. Bạn dán vào Zalo để gửi giảng viên nhé.',
  rqMsg:(d)=>`Chào thầy Thanh, tôi muốn đặt giáo trình riêng.\nHọ tên: ${d.name}\nLiên hệ: ${d.contact}\nBạn là: ${d.role}\nChủ đề: ${d.topic}\nNgười học: ${d.learners}\nThời lượng: ${d.length}\nNhu cầu: ${d.need}\nLink: ${d.link}`,
+ shSt:{editing:'Đang hoàn thiện',contact:'Liên hệ giảng viên',enrolled:'Dành cho học viên'},shUpd:'Đang cập nhật',shOpened:(a,b)=>`${a}/${b} sản phẩm đã mở`,shAllT:'Tất cả',shFmtL:'Định dạng',shTopL:'Chủ đề',shFmt:{image:'Hình ảnh',video:'Video',doc:'Tài liệu',audio:'Âm thanh',link:'Liên kết'},shNew:'Mới cập nhật',shView:'Xem',shClose:'Đóng',shOpenLink:'Mở liên kết',shCount:n=>`${n} sản phẩm`,shOpenNow:'Đang mở',
  catLbl:'Danh mục chương trình',catH:'Danh mục môn học',catP:'Mở theo kế hoạch đào tạo',catSearch:'Tìm theo tên hoặc nhóm kỹ năng',filterAria:'Lọc trạng thái',
  none:'Chưa có môn học phù hợp',noneQ:q=>`Chưa có môn học phù hợp với “${q}”`,
  abLbl:'Về giảng viên',abP:'Kết nối kinh nghiệm marketing thực tiễn với nghiên cứu và giảng dạy',contactBtn:'Liên hệ giảng viên',
@@ -80,7 +81,7 @@ en:{
  foot:'© 2026 Learning Portal',
  priLbl:'One to one',priH:'Want to learn with the lecturer privately?',priP:'Most courses run at the request of schools and companies. If you would like to learn on your own, send a message to agree on topics and schedule.',priChips:['Up to 3 people','Online or in person','Works best one to one'],priBtn:'Message on Zalo',
  orgLbl:'Schools and companies',orgH:'Invite the lecturer to teach',orgP:'Pick a course and a 1, 2 or 3 day format. Materials are adapted to your learners and goals.',orgBtn:'Start a conversation',
- shLbl:'Showcase',shH:'AI showcase',shP:'Images, videos and writing made with AI, so you can see how they were made and what quality is possible.',shLocked:'Locked',shSoon:'The collection is being prepared and will open soon',shBtn:'View the showcase',shTypes:['Images','Short video','Posters','Writing','Audio','Workflows'],shCourse:'Linked to the course Applying Technology in the AI Era',
+ shLbl:'Showcase',shH:'AI showcase',shP:'Images, videos and writing made with AI, so you can see how they were made and what quality is possible.',shLocked:'Locked',shSoon:'The collection is being prepared and will open soon',shBtn:'View the showcase',shTypes:['Branding','Events','Fashion','Training','Internal comms','Personal brand'],shCourse:'Linked to the course Applying Technology in the AI Era',
  audLbl:'Who are you?',audPick:'Choose your group',audAll:'All',audFit:'Courses for you',audLevel:'Formats for you',audHint:'Pick your group to see the courses and formats that fit',
  aud:{thpt:['High school students','High school','Courses run through your school. Course 7 helps you plan a career path and build an activity profile, course 1 helps you learn better with AI.','See courses'],
   nghe:['Vocational students','Vocational','Taught through your school, with less theory and more cases close to your trade.','See courses'],
@@ -95,6 +96,7 @@ en:{
  rqNeed:'What you need',rqNeedPh:'What should learners be able to do after the course? Any specific situations?',rqLink:'Reference link (optional)',rqLinkPh:'Paste a link to an article, video or course you like',rqFile:'Sample file (optional, up to 2 MB)',rqFileHint:'Image, PDF, Word, PowerPoint or Excel',
  rqSend:'Send request',rqSending:'Sending…',rqOk:'Request received. The lecturer will get back to you soon.',rqErr:'Could not send. Please try again or message on Zalo.',rqBig:'The file is over 2 MB. Pick a smaller file or paste a link instead.',rqMiss:'Please fill in the fields marked *.',rqFallback:'Your request has been copied. Paste it into Zalo to send it to the lecturer.',
  rqMsg:(d)=>`Hello, I would like a custom course.\nName: ${d.name}\nContact: ${d.contact}\nI am: ${d.role}\nTopic: ${d.topic}\nLearners: ${d.learners}\nLength: ${d.length}\nNeeds: ${d.need}\nLink: ${d.link}`,
+ shSt:{editing:'In progress',contact:'Contact the lecturer',enrolled:'For enrolled learners'},shUpd:'Updating',shOpened:(a,b)=>`${a} of ${b} pieces open`,shAllT:'All',shFmtL:'Format',shTopL:'Topic',shFmt:{image:'Images',video:'Video',doc:'Documents',audio:'Audio',link:'Links'},shNew:'Latest',shView:'View',shClose:'Close',shOpenLink:'Open link',shCount:n=>`${n} pieces`,shOpenNow:'Open',
  catLbl:'Course catalog',catH:'All courses',catP:'Courses open in line with the teaching schedule',catSearch:'Search by name or skill area',filterAria:'Filter by status',
  none:'No matching courses yet',noneQ:q=>`No courses match “${q}”`,
  abLbl:'About the lecturer',abP:'Bringing hands on marketing experience into research and the classroom',contactBtn:'Contact the lecturer',
@@ -133,7 +135,7 @@ const COURSES=[
  {s:'critical-thinking',n:'05',img:'course-critical-thinking.webp',c:'#ffd166',i:'<circle cx="10" cy="10" r="6"/><path d="M20 20l-5.5-5.5M8 10h4M10 8v4"/>',
   vi:['Tư duy và Giải quyết vấn đề','Kỹ năng phản biện và xử lý vấn đề','Kiểm chứng, tìm nguyên nhân, chọn cách xử lý'],
   en:['Thinking and Problem Solving','Critical Thinking and Problem Solving','Check the evidence, find the cause, pick the right fix']},
- {s:'effective-learning-entrepreneurship',n:'06',img:'course06-cover.webp',c:'#c6ff3d',i:'<path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9z"/><circle cx="12" cy="10" r="1.5"/><path d="M9 18l-2 3M15 18l2 3"/>',
+ {s:'effective-learning-entrepreneurship',n:'06',img:'course06-cover.webp',c:'#e9b85a',i:'<path d="M12 3c3 2 5 5 5 9l-2 3H9l-2-3c0-4 2-7 5-9z"/><circle cx="12" cy="10" r="1.5"/><path d="M9 18l-2 3M15 18l2 3"/>',
   vi:['Học tập và phát triển nghề nghiệp','Kỹ năng học tập hiệu quả và tư duy khởi nghiệp đổi mới sáng tạo','Tìm cách học của mình, giải quyết vấn đề của ngành'],
   en:['Learning and Career Growth','Effective Learning and Entrepreneurial Thinking','Find the way you learn best and take on a real problem in your field']},
  {s:'marketing-ban-than',n:'07',img:'course07-cover.webp',c:'#ff9a6b',i:'<circle cx="12" cy="7" r="3.5"/><path d="M5 20c1.2-3.6 3.8-5.5 7-5.5s5.8 1.9 7 5.5"/><path d="M18 3l.8 1.7 1.7.8-1.7.8L18 8l-.8-1.7-1.7-.8 1.7-.8z"/>',
@@ -160,7 +162,7 @@ const ICON={
  about:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
  contact:'<path d="M4 5h16v11H8l-4 4z"/>'};
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
-const logo=`<a class="logo" href="${PAGES.home}" aria-label="${esc(t('nav').home)}"><img src="${IMG}thanh-mark.svg" alt=""></a>`;
+const logo=`<a class="logo" href="${PAGES.home}" aria-label="${esc(t('nav').home)}"><img src="${IMG}thanh-td.webp" alt="THANH ĐOÀN"></a>`;
 
 function shell(){
  const nav=t('nav'),tab=t('tab');
@@ -185,7 +187,7 @@ function shell(){
 <nav class="tabbar glass" aria-label="${esc(t('portal'))}">${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a href="${PAGES[k]}"${k===page?' aria-current="page"':''}>${svg(ICON[k])}${esc(tab[k])}</a>`).join('')}</nav>`;
 }
 
-const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-wordmark.svg" alt="THANH"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
+const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-doan-logo.webp" alt="THANH ĐOÀN"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
 const crumb=k=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('nav')[k])}</div>`;
 const L=c=>c[lang];
 const card=c=>`<a class="course glass span4" href="${c.href}" style="--t:${c.c}">
@@ -199,10 +201,79 @@ const ring=p=>`<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${
 const portrait=(cap=true)=>`<div class="portrait"><img src="${PHOTO}" alt="${esc(t('photoAlt'))}">${cap?`<div class="cap"><div><b>Đoàn Tuấn Thanh</b><span>${esc(t('role'))}</span></div><a class="btn pri" href="${PAGES.about}" style="min-height:40px;padding:0 14px" aria-label="${esc(t('profile'))}">→</a></div>`:''}</div>`;
 
 /* ---------- Các trang ---------- */
+// Điền địa chỉ ứng dụng web SanPhamAI.gs sau khi triển khai; để trống thì trang giữ trạng thái tạm khóa
+const SHOWCASE_ENDPOINT='https://script.google.com/macros/s/AKfycbwW4e_gthxQJNaFeVT1BPbHPa21G2bCWbWxHH6zk6hdLX81A_wdT0WeujFrnrbNZgaF-Q/exec';
+const SLOTS=[
+ ['TH-V1','video','contact',['Thương hiệu','Video quảng cáo 20 giây','Video dọc 9:16 cho mạng xã hội, hình và nhạc tạo bằng AI'],['Branding','20 second ad','Vertical 9:16 social video with AI visuals and music']],
+ ['TH-I1','image','editing',['Thương hiệu','Key visual ra mắt sản phẩm','Hình chủ đạo cho chiến dịch ra mắt, khung ngang 16:9'],['Branding','Product launch key visual','Main launch campaign visual, 16:9 landscape']],
+ ['TH-I2','image','editing',['Thương hiệu','Bộ bài đăng mạng xã hội','Ba bài đăng cùng phong cách, khung dọc 4:5'],['Branding','Social media post set','Three posts in one style, 4:5 portrait']],
+ ['SK-V1','video','editing',['Sự kiện','Clip mở màn hội nghị','Video ngang 16:9 trình chiếu trên màn LED'],['Events','Conference opening clip','Landscape 16:9 video for the LED screen']],
+ ['SK-I1','image','editing',['Sự kiện','Concept sân khấu hội nghị','Phối cảnh sân khấu và backdrop tạo bằng AI'],['Events','Stage concept','AI rendered stage and backdrop concept']],
+ ['SK-I2','image','contact',['Sự kiện','Thư mời sự kiện','Thiết kế thư mời theo nhận diện của đơn vị'],['Events','Event invitation','Invitation designed to the brand identity']],
+ ['TT-V1','video','editing',['Thời trang','Phim chuyển động chất liệu','Vải chuyển động trong ánh sáng, dọc 9:16'],['Fashion','Fabric in motion film','Fabric moving in light, vertical 9:16']],
+ ['TT-I1','image','editing',['Thời trang','Lookbook vải trên người mẫu ảo','Ảnh trang phục từ chất liệu thật, người mẫu tạo bằng AI'],['Fashion','Lookbook on virtual models','Garments from real fabrics on AI models']],
+ ['TT-I2','image','editing',['Thời trang','Moodboard chất liệu','Bảng cảm hứng màu sắc và bề mặt vải'],['Fashion','Material moodboard','Colour and surface inspiration board']],
+ ['DT-V1','video','enrolled',['Đào tạo','Video bài giảng giọng đọc AI','Bài giảng ngắn có giọng đọc và phụ đề tạo bằng AI'],['Training','Lecture with AI voice','Short lesson with AI narration and subtitles']],
+ ['DT-I1','image','enrolled',['Đào tạo','Infographic bài giảng','Tóm tắt một bài học thành một trang hình'],['Training','Lesson infographic','A lesson summed up on one page']],
+ ['DT-I2','image','enrolled',['Đào tạo','Nhân vật minh họa cho slide','Nhân vật giảng viên dùng xuyên suốt một bài giảng'],['Training','Slide characters','A lecturer character used across one lesson']],
+ ['NB-V1','video','editing',['Nội bộ','Video tổng kết số liệu cuối năm','Motion graphic có giọng đọc, chữ và âm thanh, trình bày kết quả kinh doanh'],['Internal comms','Year end results video','Motion graphics with voice, text and sound presenting business results']],
+ ['NB-I1','image','editing',['Nội bộ','Thiệp chúc mừng nội bộ','Thiệp dịp lễ, sinh nhật hoặc vinh danh nhân viên'],['Internal comms','Internal greeting card','Cards for holidays, birthdays or staff recognition']],
+ ['NB-I2','image','editing',['Nội bộ','Ảnh bìa bản tin nội bộ','Ảnh bìa cho bản tin hằng tháng, khung ngang'],['Internal comms','Newsletter cover','Cover image for the monthly newsletter']],
+ ['CN-V1','video','contact',['Cá nhân','Video giới thiệu bản thân 60 giây','Video dọc giới thiệu năng lực, dùng cho hồ sơ trực tuyến'],['Personal brand','60 second intro video','Vertical self introduction for online profiles']],
+ ['CN-I1','image','editing',['Cá nhân','Chân dung chuyên nghiệp','Ảnh chân dung nâng cấp bằng AI từ ảnh chụp thường'],['Personal brand','Professional portrait','An everyday photo upgraded with AI']],
+ ['CN-I2','image','editing',['Cá nhân','Ảnh bìa LinkedIn','Ảnh bìa thể hiện lĩnh vực chuyên môn'],['Personal brand','LinkedIn banner','A banner that shows your field']]];
+/* Bản phác thảo khung bố cục cho các ô giả lập: chỉ là nét vẽ, không phải sản phẩm thật */
+const wR=(x,y,w,h,r=3,f=0)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}"${f?' class="f"':''}/>`,wL=(x,y,w)=>`<path d="M${x} ${y}h${w}"/>`,wC=(x,y,r,f=0)=>`<circle cx="${x}" cy="${y}" r="${r}"${f?' class="f"':''}/>`,wP=d=>`<path d="${d}"/>`,wT=(x,y,v)=>`<text x="155" y="96" text-anchor="end">${v}</text>`;
+const wPhone=(x=63)=>wR(x,14,34,62,5)+wL(x+13,18,8);
+const WF={
+'TH-V1':wPhone()+wC(80,40,9,1)+wL(69,58,22)+wL(72,63,16)+wR(66,69,28,2)+wP('M69 70.5h11')+wP('M52 34l-6-3M52 44l-7 0M52 54l-6 3M108 34l6-3M108 44l7 0M108 54l6 3')+wT(118,90,'9:16 | 20s'),
+'TH-I1':wR(56,12,48,60,3)+wL(62,20,26)+wL(62,25,18)+wC(80,44,12,1)+wR(66,60,28,7,3.5,1)+wR(94,16,6,6,1)+wT(118,90,'4:5'),
+'TH-I2':[26,65,104].map((x,i)=>wR(x,32,30,30,3)+wC(x+15,44,6+i,i==1)+wL(x+6,55,18)).join('')+wP('M56 47h9M95 47h9')+wT(118,90,'1:1 × 3'),
+'SK-V1':wR(26,14,108,58,3)+wP('M60 72v12M100 72v12M52 84h56')+wL(54,38,52)+wL(64,45,32)+wP('M80 22v7M68 25l3 5M92 25l-3 5')+wT(118,94,'16:9 LED'),
+'SK-I1':wR(38,14,84,40,2)+wP('M38 54L22 82h116l-16-28')+wP('M30 14v68M130 14v68')+wP('M50 14l-10 40M110 14l10 40')+wL(62,30,36)+wL(70,37,20)+wR(70,62,20,6,1,1)+wT(4,94,'concept'),
+'SK-I2':wP('M46 30l34 22 34-22')+wR(46,30,68,52,3)+wR(56,10,48,56,3,1)+wC(80,22,5)+wL(64,34,32)+wL(68,40,24)+wL(66,48,28)+wR(70,55,20,6,3)+wT(118,94,'A5'),
+'TT-V1':wPhone()+wP('M66 30c6-6 12 6 18 0s10-6 13 0M66 40c6-6 12 6 18 0s10-6 13 0M66 50c6-6 12 6 18 0s10-6 13 0M66 60c6-6 12 6 18 0s10-6 13 0')+wT(118,90,'9:16'),
+'TT-I1':[50,90].map(x=>wR(x-16,12,32,72,3)+wC(x,24,5)+wP(`M${x-5} 30h10l5 34h-20z`)+wP(`M${x-4} 64v14M${x+4} 64v14`)).join('')+wT(118,94,'lookbook'),
+'TT-I2':wR(24,12,52,38,2,1)+wR(80,12,56,22,2)+wR(80,38,26,26,2)+wR(110,38,26,26,2,1)+wR(24,54,52,30,2)+wP('M28 76c10-10 20 6 30-4s12-6 14-2')+[88,100,112,124].map(x=>wC(x,76,4)).join('')+wT(4,94,'moodboard'),
+'DT-V1':wR(20,12,120,68,3)+wL(30,24,50)+wL(30,32,40)+wL(30,40,44)+wC(118,56,10,1)+wR(40,70,80,6,2)+wP('M86 26v8M90 22v16M94 26v8M98 20v20M102 26v8')+wT(4,94,'16:9 | AI voice'),
+'DT-I1':wR(52,8,56,84,3)+wL(60,16,40)+[30,48,66].map(y=>wC(64,y,5,1)+wL(74,y-2,26)+wL(74,y+3,18)).join('')+wP('M60 84v-6M66 84v-10M72 84v-4')+wT(118,94,'A4'),
+'DT-I2':[44,80,116].map((x,i)=>wC(x,30,8,i==1)+wP(`M${x-9} 62c0-12 4-20 9-20s9 8 9 20`)+wP(i==0?`M${x+9} 48l8-8`:i==2?`M${x-9} 48l-8-8`:`M${x-6} 50h12`)).join('')+wR(94,8,30,12,6)+wP('M100 20l-3 5 7-5')+wT(4,94,'character set'),
+'NB-V1':wR(20,10,120,70,3)+wP('M34 66V52M48 66V44M62 66V48M76 66V34M90 66V26')+wP('M34 66h70')+wP('M100 50l10-10 8 6 12-16')+wL(30,18,30)+wR(108,58,24,12,2,1)+wT(4,94,'16:9 | 2026'),
+'NB-I1':wP('M80 16v66')+wR(40,16,80,66,3)+wR(84,16,36,66,0,1)+wP('M60 36l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z')+wL(48,64,24)+wL(52,70,16)+wL(90,40,22)+wL(90,46,16)+wT(4,94,'card'),
+'NB-I2':wR(14,14,132,62,3)+wL(24,26,62)+wP('M24 32h40')+wR(96,22,40,46,2,1)+wL(24,48,52)+wL(24,54,46)+wL(24,60,50)+wT(4,94,'cover | 16:9'),
+'CN-V1':wPhone()+wC(80,36,8)+wP('M68 58c0-8 5-13 12-13s12 5 12 13')+wR(67,61,26,5,2,1)+wL(70,70,20)+wT(118,90,'9:16 | 60s'),
+'CN-I1':wR(56,12,48,60,3)+wC(80,34,10)+wP('M62 72c0-14 8-22 18-22s18 8 18 22')+wP('M50 8v8h-8M110 8v8h8M50 76v-8h-8M110 76v-8h8')+wT(118,90,'4:5'),
+'CN-I2':wR(10,24,140,36,3,1)+wC(32,60,12)+wL(52,36,60)+wL(52,43,40)+wP('M120 32l8 8-8 8')+wL(50,74,40)+wT(118,90,'4:1')
+};
+const shWire=c=>WF[c]?`<svg class="sh-wire" viewBox="0 0 160 100" aria-hidden="true">${WF[c]}</svg>`:'';
+let SH=null,shType='';
+const shThumb=x=>x.kind==='youtube'?`https://i.ytimg.com/vi/${x.id}/hqdefault.jpg`:(x.id?`https://drive.google.com/thumbnail?id=${x.id}&sz=w640`:'');
+const shItem=(x,i)=>x.ph?`<${x.st==='contact'?`a href="${ZALO}" target="_blank" rel="noopener"`:'div'} class="sh-item is-ph" data-st="${x.st}"><span class="sh-img ph-${x.slot.slice(0,2)}">${shWire(x.slot)}<i class="sh-lock">🔒 ${esc(t('shSt')[x.st])}</i>${x.f==='video'?'<i class="sh-play" aria-hidden="true">▶</i>':''}</span><span class="sh-meta"><em>${esc(t('shFmt')[x.f])} · ${esc(x.type)}</em><b>${esc(x.title)}</b><span class="small muted">${esc(x.desc)}</span></span></${x.st==='contact'?'a':'div'}>`:`<button type="button" class="sh-item" data-sh="${i}"><span class="sh-img">${shThumb(x)?`<img src="${esc(shThumb(x))}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}${x.kind==='youtube'||x.kind==='video'?'<i class="sh-play" aria-hidden="true">▶</i>':''}</span><span class="sh-meta"><em>${esc(t('shFmt')[fmtOf(x)])}${x.type?` · ${esc(x.type)}`:''}</em><b>${esc(x.title)}</b>${x.desc?`<span class="small muted">${esc(x.desc)}</span>`:''}</span></button>`;
+let shFmt='',SHA=[];
+const SLOT_RE=/^\s*\[([A-Z]{2}-[A-Z]\d)\]\s*/;
+const shAll=()=>{const real=(SH||[]).map(x=>{const m=String(x.title).match(SLOT_RE);return Object.assign({},x,{slot:m?m[1]:'',title:String(x.title).replace(SLOT_RE,'')})});const used=new Set();
+ const out=SLOTS.map(([code,f,st,vi,en])=>{const L=lang==='en'?en:vi;const r=real.find(x=>x.slot===code);if(r){used.add(r);return Object.assign({type:L[0]},r,{type:r.type||L[0],desc:r.desc||L[2]})}return{slot:code,ph:true,f,st,type:L[0],title:L[1],desc:L[2]}});
+ return out.concat(real.filter(x=>!used.has(x)))};
+const fmtOf=x=>x.ph?x.f:x.kind==='image'?'image':(x.kind==='video'||x.kind==='youtube')?'video':x.kind==='audio'?'audio':x.kind==='link'?'link':'doc';
+const shChips=(label,attr,vals,cur,lab)=>vals.length>1?`<div class="aud-bar" style="margin:0 0 10px"><span class="small muted">${esc(label)}</span><div class="aud-chips"><button type="button" ${attr}="" aria-pressed="${!cur}">${esc(t('shAllT'))}</button>${vals.map(k=>`<button type="button" ${attr}="${esc(k)}" aria-pressed="${k===cur}">${esc(lab(k))}</button>`).join('')}</div></div>`:'';
+const shGallery=()=>{const A=shAll();SHA=A;const fm=[...new Set(A.map(fmtOf))],tp=[...new Set(A.map(x=>x.type).filter(Boolean))];
+ const L=A.map((x,i)=>[x,i]).filter(([x])=>(!shType||x.type===shType)&&(!shFmt||fmtOf(x)===shFmt));
+ return `${shChips(t('shFmtL'),'data-shf',fm,shFmt,k=>t('shFmt')[k])}${shChips(t('shTopL'),'data-sht',tp,shType,k=>k)}<div class="sh-gallery" style="margin-top:8px">${L.map(([x,i])=>shItem(x,i)).join('')}</div>`};
+const shLoad=async()=>{if(SH)return SH;if(!SHOWCASE_ENDPOINT){SH=[];return SH}try{const c=sess.get('thanh-sh');if(c){SH=JSON.parse(c);return SH}const j=await fetch(SHOWCASE_ENDPOINT).then(r=>r.json());SH=(j.items||[]);sess.set('thanh-sh',JSON.stringify(SH))}catch(_){SH=[]}return SH};
+const shPaint=async()=>{const box=document.getElementById('shbox'),tz=document.getElementById('shtz');if(!box&&!tz)return;
+ const items=await shLoad()||[];const open=shAll().filter(x=>!x.ph).length;
+ document.querySelectorAll('.locked-pill').forEach(p=>{p.classList.toggle('is-open',open>0);p.textContent=open>0?'✓ '+t('shOpenNow'):'⏳ '+t('shUpd')});
+ if(box){box.classList.remove('sh-locked');box.innerHTML=shGallery();keep(box)}
+ if(tz){const all=shAll(),R=all.filter(x=>!x.ph),A=[...R,...[0,6,12].map(i=>all[i]).filter(x=>x&&x.ph)].slice(0,3);tz.innerHTML=`<div class="sh-mini">${A.map(x=>x.ph?`<span class="ph-${x.slot.slice(0,2)}"></span>`:`<span style="background-image:url('${esc(shThumb(x))}'),linear-gradient(135deg,rgba(139,22,142,.5),rgba(213,31,37,.4))"></span>`).join('')}</div><span class="small muted">${esc(t('shOpened')(open,shAll().length))} →</span>`}};
+const shOpen=i=>{const x=SHA[i];if(!x)return;if(x.kind==='link'){window.open(x.link,'_blank','noopener');return}
+ const src=x.kind==='youtube'?`https://www.youtube-nocookie.com/embed/${x.id}?autoplay=1`:`https://drive.google.com/file/d/${x.id}/preview`;
+ const d=document.createElement('div');d.className='sh-modal';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');
+ d.innerHTML=`<div class="sh-box glass"><div class="row" style="justify-content:space-between;gap:12px"><b>${esc(x.title)}</b><button type="button" class="btn" data-shx>${esc(t('shClose'))} ✕</button></div><div class="sh-frame"><iframe src="${src}" allow="autoplay; fullscreen" allowfullscreen loading="lazy" title="${esc(x.title)}"></iframe></div>${x.desc?`<p class="muted" style="margin:0">${esc(x.desc)}</p>`:''}</div>`;
+ document.body.appendChild(d);d.querySelector('[data-shx]').focus()};
 const priCard=sp=>`<section class="glass w cont ${sp} pri-card"><div class="lbl">${esc(t('priLbl'))}</div><h2 style="font-size:23px">${esc(t('priH'))}</h2><p class="muted">${esc(t('priP'))}</p><div class="chips">${t('priChips').map(x=>`<span>${esc(x)}</span>`).join('')}</div><a class="btn pri" href="${ZALO}" style="align-self:start;margin-top:auto">${esc(t('priBtn'))} ↗</a></section>`;
 const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t('orgLbl'))}</div><h2 style="font-size:23px">${esc(t('orgH'))}</h2><p class="muted">${esc(t('orgP'))}</p><a class="btn" href="${PAGES.contact}" style="align-self:start;margin-top:auto">${esc(t('orgBtn'))} →</a></section>`;
 const shTiles=n=>`<div class="sh-tiles">${t('shTypes').slice(0,n).map((x,i)=>`<div class="sh-tile" style="--d:${i*0.4}s"><span>${esc(x)}</span><i aria-hidden="true">🔒</i></div>`).join('')}</div>`;
-const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2>${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></a>`;
+const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2><div id="shtz">${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></div></a>`;
 const AUD_KEY='thanh-audience';
 const AUDS={thpt:{c:['01','07'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07'],l:['B','C'],cta:'contact'}};
 let aud=AUDS[store.get(AUD_KEY)]?store.get(AUD_KEY):'';
@@ -320,7 +391,7 @@ ${t('stats').map(x=>`<section class="glass w span4 stat"><span class="lbl">${esc
 showcase:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('shH'))}</div>
 <div class="grid">
 <section class="glass w page-h span12"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h1>${esc(t('shH'))}</h1><p>${esc(t('shP'))}</p><span class="small muted">${esc(t('shCourse'))}</span></section>
-<section class="glass w span12 cont sh-locked">${shTiles(6)}<div class="sh-veil"><b>${esc(t('shSoon'))}</b><a class="btn" href="${PAGES.contact}">${esc(t('orgBtn'))} →</a></div></section>
+<section class="glass w span12 cont sh-locked" id="shbox">${shTiles(6)}<div class="sh-veil"><b>${esc(t('shSoon'))}</b><a class="btn" href="${PAGES.contact}">${esc(t('orgBtn'))} →</a></div></section>
 </div>${footer()}`,
 
 contact:()=>`${crumb('contact')}
@@ -367,12 +438,17 @@ function render(){
  document.title=t('titles')[page];
  document.body.innerHTML=shell();
  keep(document.body);
+ shPaint();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
 const refresh=()=>{const g=document.getElementById('cg');if(g){g.innerHTML=courseGrid();keep(g)}};
 
 document.addEventListener('click',async e=>{
  if(e.target.closest('#lang')){QZ=null;lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
+ const shb=e.target.closest('[data-sh]');if(shb){shOpen(+shb.dataset.sh);return}
+ const shf=e.target.closest('[data-shf]');if(shf){shFmt=shf.dataset.shf;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
+ const sht=e.target.closest('[data-sht]');if(sht){shType=sht.dataset.sht;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
+ if(e.target.closest('[data-shx]')||e.target.classList.contains('sh-modal')){document.querySelector('.sh-modal')?.remove();return}
  if(e.target.closest('[data-req]')){openReq();return}
  const qs=e.target.closest('[data-qz]');if(qs){qzStart();return}
  const qa=e.target.closest('[data-qa]');if(qa){qzAnswer(qa);return}
@@ -384,7 +460,7 @@ document.addEventListener('input',e=>{
  if(e.target.id==='q2'){q=e.target.value.trim();sess.set('thanh-q',q);refresh()}
  if(e.target.id==='q'){q=e.target.value.trim();sess.set('thanh-q',q);if(page==='courses'){const i=document.getElementById('q2');if(i)i.value=q;refresh()}}
 });
-document.addEventListener('keydown',e=>{if(e.target.id==='q'&&e.key==='Enter'&&page!=='courses'){location.href=PAGES.courses}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){document.querySelector('.sh-modal')?.remove()}if(e.target.id==='q'&&e.key==='Enter'&&page!=='courses'){location.href=PAGES.courses}});
 document.addEventListener('change',e=>{if(e.target.id==='aud'){const k=e.target.value;if(page!=='courses'&&k){store.set(AUD_KEY,k);location.href=PAGES.courses;return}setAud(k);return}if(e.target.id==='q'&&page!=='courses'&&q)location.href=PAGES.courses});
 document.addEventListener('submit',async e=>{if(e.target.id==='rqf'){e.preventDefault();sendReq(e.target);return}if(e.target.id!=='msg')return;e.preventDefault();
  const text=t('msg')(document.getElementById('mn').value,document.getElementById('ms').value,document.getElementById('mb').value);
