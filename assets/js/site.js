@@ -9,14 +9,15 @@ let lang=store.get(LANG_KEY)==='en'?'en':'vi';
 
 const LI='https://www.linkedin.com/in/thanhdoan0990/',FB='https://www.facebook.com/dtt0990',ZALO='https://zalo.me/0986164209',MAIL='tuanthanhdoanphd@gmail.com';
 const IMG='assets/images/',PHOTO=IMG+'thanh-portrait.jpg',QR=IMG+'zalo-qr.png';
-const PAGES={home:'index.html',courses:'chuong-trinh.html',about:'gioi-thieu.html',contact:'lien-he.html',showcase:'san-pham-ai.html'};
+const PAGES={home:'index.html',courses:'chuong-trinh.html',about:'gioi-thieu.html',blog:'blog/',contact:'lien-he.html',showcase:'san-pham-ai.html'};
 
 /* ---------- Nội dung song ngữ ---------- */
 const T={
 vi:{
  portal:'Cổng thông tin học tập',who:'Đoàn Tuấn Thanh · Giảng viên',search:'Tìm môn học',zalo:'Kết nối Zalo',
- nav:{home:'Trang chủ',courses:'Chương trình học',about:'Giới thiệu',contact:'Liên hệ'},
- tab:{home:'Trang chủ',courses:'Môn học',about:'Giảng viên',contact:'Liên hệ'},
+ blogLbl:'Chia sẻ và phụng sự cho cộng đồng',blogH:'Blog',blogP:'Kiến thức, xu hướng và tài nguyên về kỹ năng, AI và marketing, viết để người học áp dụng được ngay.',blogBack:'Tất cả bài viết',blogMore:'Đọc bài',blogNew:'Bài viết mới',blogAll:'Xem tất cả bài viết',blogVi:'',
+ nav:{home:'Trang chủ',courses:'Chương trình học',about:'Giới thiệu',blog:'Blog',contact:'Liên hệ'},
+ tab:{home:'Trang chủ',courses:'Môn học',about:'Giảng viên',blog:'Blog',contact:'Liên hệ'},
  l1:'Học có định hướng',l2:'Làm có kết quả',lead:'Đề cương, bài giảng và thực hành theo từng môn học',
  explore:'Khám phá chương trình',aboutBtn:'Về giảng viên',role:'Giảng viên thỉnh giảng',
  cont:'Chọn mức học phù hợp',course:'Môn',practice:'thực hành',ringAria:'Thời lượng của mức học',periods:'tiết',fmtNote:'Áp dụng cho môn 02 đến 07',fmtBtn:'Xem chương trình',
@@ -36,7 +37,7 @@ vi:{
   dh:['Sinh viên cao đẳng, đại học','Cao đẳng, đại học','Học qua chương trình của trường, có đánh giá theo thang điểm. Mức chuẩn 16 tiết cho bạn thêm thời gian luyện tập.','Xem các môn'],
   work:['Người đi làm','Người đi làm','Muốn học riêng, bạn nhắn trực tiếp giảng viên. Mỗi nhóm tối đa 3 người, online hoặc trực tiếp, hiệu quả nhất khi kèm 1:1.','Nhắn Zalo'],
   org:['Nhà trường, doanh nghiệp','Nhà trường, doanh nghiệp','Chọn môn và mức 1, 2 hoặc 3 ngày. Mức mở rộng có một ngày làm trọn một dự án thật của đơn vị.','Liên hệ trao đổi']},
- lvl:{A:'8 tiết · 1 ngày',B:'16 tiết · 2 ngày',C:'24 tiết · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân'},
+ lvl:{A:'8 tiết · 1 ngày',B:'16 tiết · 2 ngày',C:'24 tiết · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân','08':'Marketing sáng tạo','09':'Marketing xanh'},
  qzLbl:'Thử nhanh 60 giây',qzH:'Mini test IQ và EQ',qzP:'Năm câu hỏi vui về tư duy logic và cách ứng xử, chỉ để giải trí chứ không phải bài đo chính thức.',qzStart:'Bắt đầu',qzAgain:'Chơi lại',qzOf:'Câu',qzLogic:'Tư duy logic',qzEmo:'Ứng xử',qzGo:'Xem môn gợi ý',
  qzRes:[[5,'Sắc bén cả lý lẫn tình','Bạn vừa suy luận nhanh vừa ứng xử khéo. Thử sức với một tình huống thật trong môn học xem sao.'],[4,'Rất ổn','Bạn chỉ hụt một chút, một môn học ngắn sẽ giúp bạn hoàn thiện nốt phần còn lại.'],[2,'Khá thú vị','Bạn có nền tảng tốt, luyện thêm một chút sẽ thấy khác ngay.'],[0,'Khởi động thôi','Câu hỏi nhanh rất dễ khiến mình vội, bạn thử lại lần nữa và chậm hơn một nhịp nhé.']],
  rqLbl:'Giáo trình theo yêu cầu',rqH:'Chưa có môn bạn cần?',rqP:'Giảng viên nhận xây dựng giáo trình riêng cho cá nhân, nhà trường và doanh nghiệp. Bạn chỉ cần mô tả ngắn nhu cầu, giảng viên sẽ liên hệ lại để trao đổi chi tiết.',rqOpen:'Gửi nhu cầu',
@@ -62,13 +63,14 @@ vi:{
  fBtn:'Sao chép lời nhắn',fHint:'Dán vào Zalo hoặc email',fOk:'Đã sao chép. Mở Zalo hoặc email và dán để gửi cho giảng viên',fFail:'Không sao chép tự động được. Hãy chọn nội dung và sao chép thủ công',
  msg:(n,t,b)=>`Chào thầy Thanh, em là ${n}.\nChủ đề: ${t}\n\n${b}`,
  photoAlt:'Giảng viên Đoàn Tuấn Thanh trình bày tại hội nghị',profile:'Xem hồ sơ giảng viên',home:'Trang chủ',
- titles:{home:'Đoàn Tuấn Thanh | Chia sẻ và phụng sự cho cộng đồng',courses:'Chương trình học | Đoàn Tuấn Thanh',about:'Giới thiệu | Đoàn Tuấn Thanh',contact:'Liên hệ | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa | Đoàn Tuấn Thanh'},
+ titles:{home:'Đoàn Tuấn Thanh | Chia sẻ và phụng sự cho cộng đồng',courses:'Chương trình học | Đoàn Tuấn Thanh',about:'Giới thiệu | Đoàn Tuấn Thanh',contact:'Liên hệ | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa | Đoàn Tuấn Thanh',blog:'Blog | Đoàn Tuấn Thanh'},
  langBtn:'Switch to English'
 },
 en:{
  portal:'Learning Portal',who:'Đoàn Tuấn Thanh · Lecturer',search:'Search courses',zalo:'Chat on Zalo',
- nav:{home:'Home',courses:'Courses',about:'About',contact:'Contact'},
- tab:{home:'Home',courses:'Courses',about:'Lecturer',contact:'Contact'},
+ blogLbl:'Giving Back to the Community',blogH:'Blog',blogP:'Ideas, trends and resources on skills, AI and marketing, written so learners can put them to use right away.',blogBack:'All posts',blogMore:'Read',blogNew:'Latest posts',blogAll:'See all posts',blogVi:'Posts are written in Vietnamese.',
+ nav:{home:'Home',courses:'Courses',about:'About',blog:'Blog',contact:'Contact'},
+ tab:{home:'Home',courses:'Courses',about:'Lecturer',blog:'Blog',contact:'Contact'},
  l1:'Learn with purpose',l2:'Deliver results',lead:'Syllabi, lectures and practice for every course',
  explore:'Explore courses',aboutBtn:'Meet the lecturer',role:'Visiting Lecturer',
  cont:'Pick the right format',course:'Course',practice:'practice',ringAria:'Length of the format',periods:'periods',fmtNote:'Available for courses 02 to 07',fmtBtn:'View courses',
@@ -88,7 +90,7 @@ en:{
   dh:['College and university students','College, university','Taught through your school with graded work. The 16 period format gives you more time to practise.','See courses'],
   work:['Working professionals','Professionals','To learn privately, message the lecturer. Groups of up to 3, online or in person, best one to one.','Message on Zalo'],
   org:['Schools and companies','Schools, companies','Pick a course and a 1, 2 or 3 day format. The extended format includes a full day on a real project.','Start a conversation']},
- lvl:{A:'8 periods · 1 day',B:'16 periods · 2 days',C:'24 periods · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing'},
+ lvl:{A:'8 periods · 1 day',B:'16 periods · 2 days',C:'24 periods · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing','08':'Creative marketing','09':'Green marketing'},
  qzLbl:'60 second challenge',qzH:'Mini IQ and EQ test',qzP:'Five light questions on logic and people skills. It is just for fun, not a formal test.',qzStart:'Start',qzAgain:'Play again',qzOf:'Question',qzLogic:'Logic',qzEmo:'People skills',qzGo:'See suggested course',
  qzRes:[[5,'Sharp on both fronts','You reason quickly and handle people well. Try a real case in one of the courses.'],[4,'Very good','You slipped on just one. A short course will round off the rest.'],[2,'Nice start','You have a good base, and a little practice will show quickly.'],[0,'Warming up','Quick questions make anyone rush, so try again and take it a little slower.']],
  rqLbl:'Custom courses',rqH:'Looking for a course that is not listed?',rqP:'The lecturer designs custom courses for individuals, schools and companies. Describe what you need in a few lines and the lecturer will get back to you to talk it through.',rqOpen:'Send your request',
@@ -114,7 +116,7 @@ en:{
  fBtn:'Copy message',fHint:'Then paste it into Zalo or an email',fOk:'Copied. Open Zalo or your email and paste it to send',fFail:'Automatic copy did not work. Please select the text and copy it yourself',
  msg:(n,t,b)=>`Hello Mr Thanh, my name is ${n}.\nTopic: ${t}\n\n${b}`,
  photoAlt:'Lecturer Đoàn Tuấn Thanh speaking at a conference',profile:'View lecturer profile',home:'Home',
- titles:{home:'Doan Tuan Thanh | Giving Back to the Community',courses:'Courses | Doan Tuan Thanh',about:'About | Doan Tuan Thanh',contact:'Contact | Doan Tuan Thanh',showcase:'AI showcase | Doan Tuan Thanh'},
+ titles:{home:'Doan Tuan Thanh | Giving Back to the Community',courses:'Courses | Doan Tuan Thanh',about:'About | Doan Tuan Thanh',contact:'Contact | Doan Tuan Thanh',showcase:'AI showcase | Doan Tuan Thanh',blog:'Blog | Doan Tuan Thanh'},
  langBtn:'Chuyển sang tiếng Việt'
 }};
 const t=k=>T[lang][k];
@@ -140,19 +142,26 @@ const COURSES=[
   en:['Learning and Career Growth','Effective Learning and Entrepreneurial Thinking','Find the way you learn best and take on a real problem in your field']},
  {s:'marketing-ban-than',n:'07',img:'course07-cover.webp',c:'#ff9a6b',i:'<circle cx="12" cy="7" r="3.5"/><path d="M5 20c1.2-3.6 3.8-5.5 7-5.5s5.8 1.9 7 5.5"/><path d="M18 3l.8 1.7 1.7.8-1.7.8L18 8l-.8-1.7-1.7-.8 1.7-.8z"/>',
   vi:['Học tập và phát triển nghề nghiệp','Kỹ năng marketing bản thân và định hướng nghề nghiệp','Giới thiệu mình đúng với cơ hội bạn muốn thử'],
-  en:['Learning and Career Growth','Personal Marketing and Career Exploration','Introduce yourself well for the opportunity you want to try']}
-].map(c=>({...c,open:true,href:`mon-hoc/${c.s}/index.html`}));
+  en:['Learning and Career Growth','Personal Marketing and Career Exploration','Introduce yourself well for the opportunity you want to try']},
+ {s:'marketing-sang-tao',n:'08',img:'course08-cover.webp',c:'#d68cff',open:false,i:'<path d="M12 3a9 9 0 1 0 0 18c1.2 0 1.6-1 1-2s0-2 1.2-2H17a4 4 0 0 0 4-4c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/>',
+  vi:['Marketing liên ngành','Marketing cho người làm sáng tạo','Hiểu khách hàng, định vị phong cách, bán được ý tưởng'],
+  en:['Cross-disciplinary Marketing','Marketing for Creative Professionals','Understand your clients, position your style, sell your ideas']},
+ {s:'marketing-xanh',n:'09',img:'course09-cover.webp',c:'#8fd694',open:false,i:'<path d="M5 19c0-8 5-14 15-15-1 10-7 15-15 15z"/><path d="M5 19l8-8"/>',
+  vi:['Marketing liên ngành','Marketing xanh và truyền thông bền vững','Nói đúng điều đã làm, chứng minh được điều đã nói'],
+  en:['Cross-disciplinary Marketing','Green Marketing and Sustainability Communication','Say what you did, prove what you said']}
+].map(c=>({open:true,...c,href:`mon-hoc/${c.s}/index.html`}));
 const SCHOOL_LOGOS=['logo-cd-van-hoa-nghe-thuat-tphcm.png','logo-cd-kinh-te-ky-thuat-tphcm.webp','logo-dh-mo-tphcm.png','logo-dh-van-lang.webp'];
 
 /* Giữ các cụm từ tiếng Việt trên cùng một dòng */
 const RESEARCH_FOLDER='1woXY5xK4isM3NiFzk5e_vWbDSeFThmTh';
-const KEEP=['Đoàn Tuấn Thanh','marketing bản thân','cơ hội','Môn 07','Course 07','kết quả','định hướng','học tập','công nghệ','thời đại','giảng viên','thỉnh giảng','chương trình','bài giảng','thực hành','môn học','mục tiêu','trách nhiệm','phối hợp','giao tiếp','nâng cao','làm việc','thuyết trình','đàm phán','thương mại','phản biện','xử lý','vấn đề','hiệu quả','tư duy','khởi nghiệp','đổi mới','sáng tạo','ứng dụng','năng lực','kỹ năng','cá nhân','hợp tác','nghề nghiệp','giải quyết','phát triển','theo dõi','kết nối','chia sẻ','trải nghiệm','nghiên cứu','Tomas Bata','Cộng hòa Séc','năm 2027','Kinh tế','Quản trị','bán lẻ','thương hiệu','truyền thông','doanh nghiệp','sự kiện','triển lãm','quốc tế','lý thuyết','trực tiếp','nguyên nhân','điều khoản','đề xuất','thương lượng','kiểm chứng','lắng nghe','diễn đạt','tài liệu','tham khảo','đào tạo','cơ sở','báo cáo viên','cố vấn','chuyên môn','Cao đẳng','Đại học','Văn hóa','Nghệ thuật','Kỹ thuật','Văn Lang','TP.HCM','Co.opmart','Tâm lý','Giáo dục','khoa học','bài báo','công bố','truy cập','mở khóa','học thuật','Thạc sĩ','Cử nhân','Tiến sĩ','Nghiên cứu sinh','thực tiễn','tình huống','thực tế','vận dụng','công việc','người học','quan sát','15+ năm','8 năm','6 năm','Môn 01','Trang chủ','Liên hệ','Giới thiệu','lời nhắn','Đang mở','Tạm khóa','Tomas Bata University','Czech Republic','Van Lang','Ho Chi Minh City','15+ years','8 years','6 years','Course 01','Mr Thanh'];
+const KEEP=['Đoàn Tuấn Thanh','marketing bản thân','cơ hội','Môn 07','Course 07','kết quả','định hướng','học tập','công nghệ','thời đại','giảng viên','thỉnh giảng','chương trình','bài giảng','thực hành','môn học','mục tiêu','trách nhiệm','phối hợp','giao tiếp','nâng cao','làm việc','thuyết trình','đàm phán','thương mại','phản biện','xử lý','vấn đề','hiệu quả','tư duy','khởi nghiệp','đổi mới','sáng tạo','ứng dụng','năng lực','kỹ năng','cá nhân','hợp tác','nghề nghiệp','giải quyết','phát triển','theo dõi','kết nối','chia sẻ','trải nghiệm','nghiên cứu','Tomas Bata','Cộng hòa Séc','năm 2027','người làm sáng tạo','truyền thông bền vững','Marketing xanh','tẩy xanh','Kinh tế','Quản trị','bán lẻ','thương hiệu','truyền thông','doanh nghiệp','sự kiện','triển lãm','quốc tế','lý thuyết','trực tiếp','nguyên nhân','điều khoản','đề xuất','thương lượng','kiểm chứng','lắng nghe','diễn đạt','tài liệu','tham khảo','đào tạo','cơ sở','báo cáo viên','cố vấn','chuyên môn','Cao đẳng','Đại học','Văn hóa','Nghệ thuật','Kỹ thuật','Văn Lang','TP.HCM','Co.opmart','Tâm lý','Giáo dục','khoa học','bài báo','công bố','truy cập','mở khóa','học thuật','Thạc sĩ','Cử nhân','Tiến sĩ','Nghiên cứu sinh','thực tiễn','tình huống','thực tế','vận dụng','công việc','người học','quan sát','15+ năm','8 năm','6 năm','Môn 01','Trang chủ','Liên hệ','Giới thiệu','lời nhắn','Đang mở','Tạm khóa','Tomas Bata University','Czech Republic','Van Lang','Ho Chi Minh City','15+ years','8 years','6 years','Course 01','Mr Thanh'];
 const KEEP2=["thời gian", "luyện tập", "người đi làm", "học sinh", "sinh viên", "cốt lõi", "nắm nhanh", "dự án thật", "dự án", "nội bộ", "Mức chuẩn", "Mức ngắn", "Mức mở rộng", "học riêng", "kèm 1:1", "1 kèm 1", "nhà trường", "giáo trình", "đối tượng", "mục tiêu", "hình ảnh", "video ngắn", "chất lượng", "tham khảo", "sản phẩm", "mở sớm", "chuẩn bị", "lịch học", "nội dung", "trao đổi", "tối đa", "Tối đa", "đặt hàng", "trực tuyến", "đơn vị", "theo nhu cầu", "giảng dạy", "có thể", "đạt được", "đánh giá", "luyện tập sâu", "Thư viện", "Tạm khóa", "tạm khóa", "trường nghề", "Áp dụng", "môn 02 đến 07", "đến 07", "1 ngày", "2 ngày", "3 ngày", "4 buổi", "6 buổi", "2 buổi", "8 tiết", "16 tiết", "24 tiết", "Nhắn Zalo", "Xem chương trình", "Liên hệ trao đổi", "muốn học", "âm thanh", "áp phích", "quy trình", "one to one", "Up to 3 people", "Online or in person", "in person", "in-house"];
 const KRE=new RegExp('('+[...new Set([...KEEP,...KEEP2])].sort((a,b)=>b.length-a.length).map(k=>k.replace(/[.+]/g,'\\$&')).join('|')+')','gi');
 function keep(root){if(!root)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const L=[];let n;while(n=w.nextNode())L.push(n);for(const x of L){const v=x.nodeValue.replace(KRE,m=>m.replace(/ /g,' '));if(v!==x.nodeValue)x.nodeValue=v}}
 
 const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const page=document.body.dataset.page||'home';
+const page=document.body.dataset.page||'home',navPage=page==='post'?'blog':page;
+const POST=document.querySelector('article.post')?.outerHTML||'',POSTS=document.querySelector('.post-list')?.outerHTML||'';
 let filter='all',q=sess.get('thanh-q')||'';
 
 /* ---------- Khung trang ---------- */
@@ -160,7 +169,8 @@ const ICON={
  home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
  courses:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
  about:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
- contact:'<path d="M4 5h16v11H8l-4 4z"/>'};
+ contact:'<path d="M4 5h16v11H8l-4 4z"/>',
+ blog:'<path d="M5 4h10l4 4v12H5z"/><path d="M14 4v5h5M8 12h8M8 16h6"/>'};
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const logo=`<a class="logo" href="${PAGES.home}" aria-label="${esc(t('nav').home)}"><img src="${IMG}thanh-td.webp" alt="THANH ĐOÀN"></a>`;
 
@@ -169,7 +179,7 @@ function shell(){
  return `<div class="bgfx" aria-hidden="true"><i class="b1"></i><i class="b2"></i><i class="b3"></i><div class="grid"></div></div>
 <div class="shell">
 <nav class="rail glass" aria-label="${esc(t('portal'))}">${logo}
- ${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a class="ic" href="${PAGES[k]}" title="${esc(nav[k])}" aria-label="${esc(nav[k])}"${k===page?' aria-current="page"':''}>${svg(ICON[k])}</a>`).join('')}
+ ${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a class="ic" href="${PAGES[k]}" title="${esc(nav[k])}" aria-label="${esc(nav[k])}"${k===navPage?' aria-current="page"':''}>${svg(ICON[k])}</a>`).join('')}
  <span class="sp"></span>
  <a class="ic" href="${LI}" title="LinkedIn" aria-label="LinkedIn">${svg('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>')}</a>
  <a class="ic" href="${FB}" title="Facebook" aria-label="Facebook">${svg('<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/>')}</a>
@@ -184,7 +194,7 @@ function shell(){
 </header>
 <main id="view" tabindex="-1">${VIEW[page]()}</main>
 </div></div>
-<nav class="tabbar glass" aria-label="${esc(t('portal'))}">${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a href="${PAGES[k]}"${k===page?' aria-current="page"':''}>${svg(ICON[k])}${esc(tab[k])}</a>`).join('')}</nav>`;
+<nav class="tabbar glass" aria-label="${esc(t('portal'))}">${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a href="${PAGES[k]}"${k===navPage?' aria-current="page"':''}>${svg(ICON[k])}${esc(tab[k])}</a>`).join('')}</nav>`;
 }
 
 const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-doan-logo.webp" alt="THANH ĐOÀN"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
@@ -192,7 +202,7 @@ const crumb=k=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a>
 const L=c=>c[lang];
 const card=c=>`<a class="course glass span4" href="${c.href}" style="--t:${c.c}">
  <div class="cover"><img src="${IMG}${c.img}" alt="" loading="lazy" onerror="this.remove()"><span class="ico">${svg(c.i)}</span></div>
- <div class="row top-row" style="justify-content:space-between"><span class="grp">${esc(t('course'))} ${c.n}</span><span class="status"><span class="dot"></span>${esc(c.open?t('open'):t('locked'))}</span></div>
+ <div class="row top-row" style="justify-content:space-between"><span class="grp">${esc(t('course'))} ${c.n}</span><span class="status${c.open?'':' is-lock'}"><span class="dot"></span>${esc(c.open?t('open'):t('locked'))}</span></div>
  <div class="body"><h3>${esc(L(c)[1])}</h3><p>${esc(L(c)[2])}</p></div>
  <div class="go"><span>${esc(L(c)[0])}</span><span class="arrow" aria-hidden="true">→</span></div></a>`;
 const courseGrid=()=>{const ql=q.toLowerCase();const l=COURSES.filter(c=>(!aud||AUDS[aud].c.includes(c.n))&&(filter==='all'||(filter==='open')===c.open)&&(!ql||(c.vi.join(' ')+' '+c.en.join(' ')).toLowerCase().includes(ql)));
@@ -275,7 +285,7 @@ const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t(
 const shTiles=n=>`<div class="sh-tiles">${t('shTypes').slice(0,n).map((x,i)=>`<div class="sh-tile" style="--d:${i*0.4}s"><span>${esc(x)}</span><i aria-hidden="true">🔒</i></div>`).join('')}</div>`;
 const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2><div id="shtz">${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></div></a>`;
 const AUD_KEY='thanh-audience';
-const AUDS={thpt:{c:['01','07'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07'],l:['B','C'],cta:'contact'}};
+const AUDS={thpt:{c:['01','07'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07','08'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07','08','09'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07','08','09'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07','08','09'],l:['B','C'],cta:'contact'}};
 let aud=AUDS[store.get(AUD_KEY)]?store.get(AUD_KEY):'';
 const setAud=k=>{aud=AUDS[k]?k:'';store.set(AUD_KEY,aud);render()};
 const audSelect=()=>`<label class="aud-pick">${svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>')}<select id="aud" aria-label="${esc(t('audLbl'))}"><option value="">${esc(t('audPick'))}</option>${Object.keys(AUDS).map(k=>`<option value="${k}"${k===aud?' selected':''}>${esc(t('aud')[k][0])}</option>`).join('')}</select></label>`;
@@ -350,6 +360,8 @@ ${quizCard()}</div>
 <div class="sechead"><div><div class="lbl">${esc(t('progLbl'))}</div><h2>${esc(t('progH'))}</h2></div><a class="btn" href="${PAGES.courses}">${esc(t('seeAll'))} →</a></div>
 <div class="grid">${COURSES.map(card).join('')}</div>
 <div class="grid" style="margin-top:18px">${priCard('span6')}${shTeaser('span6')}</div>
+<div class="sechead"><div><div class="lbl">Blog</div><h2>${esc(t('blogNew'))}</h2></div><a class="btn" href="${PAGES.blog}">${esc(t('blogAll'))} →</a></div>
+<div class="grid blog-tz" id="blogtz"></div>
 <div class="sechead"><div><div class="lbl">${esc(t('connLbl'))}</div><h2>${esc(t('connH'))}</h2></div></div>
 <div class="grid">
 <a class="glass w social span6" href="${LI}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><span class="tag" style="background:#0a66c2">in</span><span class="small muted">${esc(t('liTag'))} ↗</span></div>
@@ -388,6 +400,12 @@ ${t('stats').map(x=>`<section class="glass w span4 stat"><span class="lbl">${esc
  <a class="btn" href="${ZALO}" style="align-self:start;margin-top:auto">${esc(t('instBtn'))} ↗</a></section>
 </div>${footer()}`,
 
+blog:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / Blog</div>
+<div class="grid"><section class="glass w page-h span12"><div class="lbl">${esc(t('blogLbl'))}</div><h1>${esc(t('blogH'))}</h1><p>${esc(t('blogP'))}</p>${t('blogVi')?`<span class="small muted">${esc(t('blogVi'))}</span>`:''}</section>
+<section class="span12 blog-box">${POSTS}</section></div>`,
+post:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / <a href="${PAGES.blog}">Blog</a></div>
+<div class="grid"><section class="glass w span12 post-wrap">${POST}</section>
+<div class="span12 row" style="justify-content:space-between;gap:12px;flex-wrap:wrap"><a class="btn" href="${PAGES.blog}">← ${esc(t('blogBack'))}</a><a class="btn pri" href="${PAGES.contact}">${esc(t('zalo'))} →</a></div></div>`,
 showcase:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('shH'))}</div>
 <div class="grid">
 <section class="glass w page-h span12"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h1>${esc(t('shH'))}</h1><p>${esc(t('shP'))}</p><span class="small muted">${esc(t('shCourse'))}</span></section>
@@ -435,12 +453,14 @@ function setupFormats(){
 }
 function render(){
  document.documentElement.lang=lang;
- document.title=t('titles')[page];
+ if(page!=='post')document.title=t('titles')[page];
  document.body.innerHTML=shell();
  keep(document.body);
- shPaint();
+ shPaint();blogPaint();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
+const blogPaint=async()=>{const b=document.getElementById('blogtz');if(!b)return;try{const L=await fetch('data/blog.json').then(r=>r.json());const d=x=>x.split('-').reverse().join('/');
+ b.innerHTML=L.slice(0,3).map(p=>`<a class="post-card glass w span4" href="blog/${p.slug}.html"><span class="post-meta"><span class="post-cat">${esc(p.cat)}</span><span>${d(p.date)} · ${p.min} ${lang==='vi'?'phút đọc':'min read'}</span></span><h3>${esc(p.title)}</h3><span class="post-go">${esc(t('blogMore'))} →</span></a>`).join('');keep(b)}catch(_){b.closest('.grid')?.remove()}};
 const refresh=()=>{const g=document.getElementById('cg');if(g){g.innerHTML=courseGrid();keep(g)}};
 
 document.addEventListener('click',async e=>{
