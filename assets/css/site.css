@@ -421,3 +421,24 @@ a.sh-item.is-ph{cursor:pointer}
 @media (max-width:760px){.post-stats{grid-template-columns:1fr}.ig-steps ol{grid-template-columns:1fr 1fr}.ig-steps li::after{display:none}.ig-cols{grid-template-columns:1fr}.gap-row{grid-template-columns:90px 1fr 48px}.blog-hero{min-height:220px}}
 @media (prefers-reduced-motion:reduce){.fx{opacity:1;transform:none;transition:none}.gap-bar i{transition:none}.post-hero.art-hero{animation:none}}
 .stat-v{display:flex;align-items:flex-start;gap:4px;flex-wrap:wrap}
+/* Soạn lời nhắn */
+.cmp-pick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 16px}
+.cmp-opt{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass2);color:var(--ink);font:inherit;font-size:14px;cursor:pointer;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.cmp-opt svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;flex:none}
+.cmp-opt:hover{transform:translateY(-2px);border-color:var(--acc)}
+.cmp-opt.on{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 10px 26px -12px var(--blue)}
+.cmp-pick.big{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.cmp-pick.big .cmp-opt{flex-direction:column;align-items:flex-start;gap:6px;padding:18px;border-radius:18px;text-align:left;min-height:132px}
+.cmp-pick.big .cmp-opt svg{width:28px;height:28px;color:var(--acc)}.cmp-pick.big .cmp-opt.on svg{color:#fff}
+.cmp-pick.big .cmp-opt b{font-size:16px}.cmp-pick.big .cmp-opt small{color:var(--mute);font-size:13px;line-height:1.4}
+.cmp-pick.big .cmp-opt.on small{color:rgba(255,255,255,.85)}
+.cmp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
+.cmp-wide{grid-column:1/-1}
+.cmp-prev textarea{min-height:200px;line-height:1.6;font-size:15px}
+.cmp-act{gap:10px;flex-wrap:wrap;margin-top:12px}.cmp-act .btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8}
+.cmp-empty{margin:4px 0 0}
+.cmp-modal{max-width:760px;width:min(760px,94vw);max-height:90vh;overflow:auto}
+.cmp-modal .cmp-pick{margin-top:14px}
+@media (max-width:900px){.cmp-pick.big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.cmp-grid{grid-template-columns:1fr}.cmp-pick.big .cmp-opt{min-height:0}}
+.sh-box.cmp-modal{background:light-dark(#fbf6f2,#1b0d1e);-webkit-backdrop-filter:none;backdrop-filter:none}
