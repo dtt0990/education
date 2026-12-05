@@ -336,3 +336,8 @@ a.sh-item.is-ph{cursor:pointer}
 .sh-item.is-ph .sh-play{animation:shPulse 2.4s ease-in-out infinite}
 @keyframes shPulse{0%,100%{transform:scale(1);box-shadow:0 0 0 0 rgba(200,138,36,.55)}50%{transform:scale(1.06);box-shadow:0 0 0 8px rgba(200,138,36,0)}}
 @media (prefers-reduced-motion:reduce){.sh-item.is-ph .sh-play{animation:none}}
+.top .who{flex:1 0 auto}.top .who b,.top .who span{white-space:nowrap;display:block}
+@media (min-width:861px){.top .search{flex:0 1 300px;min-width:150px}}
+@media (min-width:861px) and (max-width:1280px){.top .who span{display:none}}
+.sh-img img{object-position:50% 22%}
+.top .zbtn,.top .btn{white-space:nowrap;flex:none}
