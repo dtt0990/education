@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Dancing+Script:wght@700&display=swap");
 /* Giao diện 2026 cho các trang dựng bằng portal.js (mon-hoc/...). Nạp từ dòng đầu portal.css */
-html:root{color-scheme:light dark;
+html:root{color-scheme:dark;
 --bg:light-dark(#f6f1ec,#0c0710);--paper:light-dark(rgba(255,255,255,.64),rgba(30,14,34,.56));--ink:light-dark(#1c1020,#f5eef6);--muted:light-dark(#6b5a66,#b3a2b0);
 --line:light-dark(rgba(255,255,255,.9),rgba(200,138,36,.18));--navy:light-dark(#1c1020,#f5eef6);--navy-2:light-dark(#3a1f3c,#e2cfe0);
 --blue:#8B168E;--blue-soft:light-dark(rgba(139,22,142,.10),rgba(139,22,142,.18));--gold:#C88A24;--green:light-dark(#0f9d6b,#5ee6a8);--green-soft:light-dark(rgba(15,157,107,.12),rgba(94,230,168,.14));
@@ -135,3 +135,6 @@ html:root .brand img{object-fit:contain;background:radial-gradient(circle at 30%
  :root .back-link{font-size:13px!important}
 }
 :root .locale-toggle{min-width:40px;min-height:40px}
+html:root[data-theme=light]{color-scheme:light}
+:root .theme-toggle{display:inline-grid;place-items:center;min-width:40px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--g2);color:var(--ink);cursor:pointer;margin-right:6px}
+:root .theme-toggle svg,:root .theme-t svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}

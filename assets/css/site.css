@@ -3,7 +3,7 @@
    PICTURE: drifting purple/red light fields + fine grid behind frosted panels; real portrait on the profile
    COLOUR and TYPE: brand THANH ĐOÀN, purple #8B168E as base, earth yellow #C88A24 for actions, red #D51F25 as a sparing accent; Roboto only
    LAYOUT: app shell — rail + top bar on desktop, compact header + bottom tab bar on phones */
-:root{color-scheme:light dark;
+:root{color-scheme:dark;
 --bg:light-dark(#f6f1ec,#0c0710);--ink:light-dark(#1c1020,#f5eef6);--mute:light-dark(#6b5a66,#b3a2b0);
 --glass:light-dark(rgba(255,255,255,.62),rgba(30,14,34,.55));--glass2:light-dark(rgba(255,255,255,.85),rgba(52,24,58,.6));
 --line:light-dark(rgba(255,255,255,.9),rgba(200,138,36,.18));--edge:light-dark(rgba(90,30,70,.16),rgba(0,0,0,.55));
@@ -470,3 +470,5 @@ p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
  .ig{padding:16px}
  .cmp-act .btn{flex:1 1 calc(50% - 10px);justify-content:center}
 }
+.theme-t{display:inline-grid;place-items:center;padding:0;min-width:44px}
+.theme-t svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
