@@ -1975,6 +1975,70 @@
         }
       ],
       "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+    },
+    "marketing-sang-tao": {
+      "title": "Marketing for Creative Professionals",
+      "shortTitle": "Marketing for creatives",
+      "subtitle": "Understand your clients, position your style, sell your ideas",
+      "description": "A course for people in graphic design, fine arts, photography, film editing and fashion who want to understand marketing so they can grow in their craft. Learners practise reading a brief the way a brand team does, understanding their client’s customers, positioning their own style, pricing creative work and presenting ideas persuasively.",
+      "category": "Cross-disciplinary Marketing",
+      "audienceLabel": "For students and professionals in design, fine arts, photography, film editing and fashion",
+      "duration": "8 · 16 · 24 periods",
+      "format": "1 to 3 days in class",
+      "method": "Blended learning · Practice on real briefs",
+      "lockedMessage": "This course is being developed. If your school or company is interested, please contact the lecturer to talk it through.",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short",
+          "audience": "Vocational, college and university students in creative fields, or freelancers",
+          "duration": "8 periods · 2 sessions, about 1 day"
+        },
+        {
+          "id": "B",
+          "name": "Standard",
+          "audience": "Students, professionals or in-house creative teams",
+          "duration": "16 periods · 4 sessions, about 2 days"
+        },
+        {
+          "id": "C",
+          "name": "Extended",
+          "audience": "In-house training for studios, agencies and design teams",
+          "duration": "24 periods · 6 sessions, about 3 days"
+        }
+      ]
+    },
+    "marketing-xanh": {
+      "title": "Green Marketing and Sustainability Communication",
+      "shortTitle": "Green marketing",
+      "subtitle": "Say what you did, prove what you said",
+      "description": "A course that helps learners tell real green commitments apart from inflated claims. Learners explore how to make environmental claims backed by evidence, read labels and certifications, tell an honest sustainability story and prepare for anti greenwashing rules in major export markets.",
+      "category": "Cross-disciplinary Marketing",
+      "audienceLabel": "For students of economics, management and textiles, and for manufacturers and exporters",
+      "duration": "8 · 16 · 24 periods",
+      "format": "1 to 3 days in class",
+      "method": "Blended learning · Case studies from real brands",
+      "lockedMessage": "This course is being developed. If your school or company is interested, please contact the lecturer to talk it through.",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short",
+          "audience": "College and university students in economics, management or textiles, or working professionals",
+          "duration": "8 periods · 2 sessions, about 1 day"
+        },
+        {
+          "id": "B",
+          "name": "Standard",
+          "audience": "Students, professionals or marketing and communication teams",
+          "duration": "16 periods · 4 sessions, about 2 days"
+        },
+        {
+          "id": "C",
+          "name": "Extended",
+          "audience": "In-house training for manufacturers and exporters",
+          "duration": "24 periods · 6 sessions, about 3 days"
+        }
+      ]
     }
   }
 }

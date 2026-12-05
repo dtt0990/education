@@ -2379,6 +2379,90 @@
         }
       ],
       "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+    },
+    {
+      "id": "marketing-sang-tao",
+      "number": "08",
+      "title": "Marketing cho người làm sáng tạo",
+      "shortTitle": "Marketing cho người làm sáng tạo",
+      "subtitle": "Hiểu khách hàng, định vị phong cách, bán được ý tưởng",
+      "description": "Môn học dành cho người làm thiết kế, mỹ thuật, nhiếp ảnh, dựng phim và thời trang muốn hiểu marketing để làm nghề tốt hơn. Người học tập đọc brief như người làm thương hiệu, hiểu khách hàng của khách hàng, định vị phong cách riêng, định giá sản phẩm sáng tạo và trình bày ý tưởng một cách thuyết phục.",
+      "category": "Marketing liên ngành",
+      "audienceLabel": "Dành cho sinh viên và người làm nghề thiết kế, mỹ thuật, nhiếp ảnh, dựng phim, thời trang",
+      "coverImage": "assets/images/course08-cover.webp",
+      "accent": "violet",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Sinh viên trung cấp, cao đẳng, đại học các ngành sáng tạo hoặc người làm nghề tự do",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày"
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Sinh viên, người làm nghề hoặc nhóm sáng tạo trong doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày"
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ cho studio, agency, phòng thiết kế",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày"
+        }
+      ],
+      "status": "locked",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
+      "method": "Đào tạo kết hợp · Thực hành trên bài tập thật",
+      "lockedMessage": "Môn học đang được xây dựng nội dung. Nếu nhà trường hoặc doanh nghiệp của bạn quan tâm, hãy liên hệ giảng viên để trao đổi trước.",
+      "syllabus": {},
+      "slides": [],
+      "references": [],
+      "support": [],
+      "tracks": []
+    },
+    {
+      "id": "marketing-xanh",
+      "number": "09",
+      "title": "Marketing xanh và truyền thông bền vững",
+      "shortTitle": "Marketing xanh",
+      "subtitle": "Nói đúng điều đã làm, chứng minh được điều đã nói",
+      "description": "Môn học giúp người học phân biệt cam kết xanh thật với lời quảng cáo phóng đại. Người học tìm hiểu cách đưa ra tuyên bố môi trường có bằng chứng, đọc nhãn và chứng nhận, kể câu chuyện bền vững trung thực và chuẩn bị cho các quy định chống tẩy xanh tại những thị trường xuất khẩu lớn.",
+      "category": "Marketing liên ngành",
+      "audienceLabel": "Dành cho sinh viên kinh tế, quản trị, dệt may và doanh nghiệp sản xuất, xuất khẩu",
+      "coverImage": "assets/images/course09-cover.webp",
+      "accent": "green",
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Sinh viên cao đẳng, đại học khối kinh tế, quản trị, dệt may hoặc người đi làm",
+          "duration": "8 tiết · 2 buổi, tương đương 1 ngày"
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Sinh viên, người đi làm hoặc bộ phận marketing, truyền thông của doanh nghiệp",
+          "duration": "16 tiết · 4 buổi, tương đương 2 ngày"
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ cho doanh nghiệp sản xuất, xuất khẩu",
+          "duration": "24 tiết · 6 buổi, tương đương 3 ngày"
+        }
+      ],
+      "status": "locked",
+      "duration": "8 · 16 · 24 tiết",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
+      "method": "Đào tạo kết hợp · Phân tích tình huống thương hiệu thật",
+      "lockedMessage": "Môn học đang được xây dựng nội dung. Nếu nhà trường hoặc doanh nghiệp của bạn quan tâm, hãy liên hệ giảng viên để trao đổi trước.",
+      "syllabus": {},
+      "slides": [],
+      "references": [],
+      "support": [],
+      "tracks": []
     }
   ]
 }
