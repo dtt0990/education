@@ -220,3 +220,70 @@ textarea.i{min-height:130px;resize:vertical}
 .sh-locked .sh-tiles{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
 .sh-veil{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:6px}
 @media (prefers-reduced-motion:reduce){.sh-tile{animation:none}}
+/* Chọn đối tượng */
+.aud-pick{display:flex;align-items:center;gap:6px;background:var(--glass2);border:1px solid var(--line);border-radius:999px;padding:0 12px;min-height:46px;flex:none}
+.aud-pick svg{width:17px;height:17px;stroke:var(--mute);fill:none;stroke-width:2;flex:none}
+.aud-pick select{all:unset;font-size:14px;font-weight:600;cursor:pointer;max-width:190px;padding-right:14px;background:linear-gradient(45deg,transparent 50%,currentColor 50%) right 4px center/5px 5px no-repeat,linear-gradient(135deg,currentColor 50%,transparent 50%) right 0 center/5px 5px no-repeat}
+.aud-pick select option{color:#0b1220;background:#fff}
+@media (max-width:1100px){.aud-pick{display:none}}
+.aud-chips{display:flex;flex-wrap:wrap;gap:6px}
+.aud-chips button{border:1px solid var(--line);background:var(--glass2);color:inherit;font:inherit;font-size:13px;font-weight:600;padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s}
+.aud-chips button[aria-pressed="true"]{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 8px 22px -10px var(--blue)}
+.aud-card{gap:12px}
+.aud-res{display:flex;flex-direction:column;gap:8px;flex:1;animation:fmtIn .5s ease both}
+.aud-msg{margin:2px 0 4px;font-size:16px;line-height:1.5;font-weight:500}
+.aud-hint{margin:4px 0 0}
+.aud-courses{display:flex;flex-wrap:wrap;gap:6px}
+.aud-courses a{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:12px;border:1px solid var(--line);background:var(--glass2);font-size:13px;font-weight:600;text-decoration:none;color:inherit;white-space:nowrap}
+.aud-courses a b{color:var(--t);font-weight:800}
+.aud-courses a:hover{border-color:var(--t)}
+.aud-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:14px}
+.aud-note{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;padding:14px 16px;border-radius:16px;background:var(--glass2);border:1px solid var(--line)}
+.aud-note span{flex:1;min-width:240px}
+@media (prefers-reduced-motion:reduce){.aud-res{animation:none}}
+/* Mini test IQ EQ */
+.qz-card{gap:10px}
+.qz-body{display:flex;flex-direction:column;gap:12px;flex:1;min-height:300px}
+.qz-body.swap>*{animation:fmtIn .45s ease both}
+.qz-orbs{position:relative;height:120px;margin:6px 0}
+.qz-orbs span{position:absolute;display:grid;place-items:center;border-radius:50%;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--blue),#14b8a6);box-shadow:0 14px 30px -12px var(--blue);animation:qzFloat 4s ease-in-out infinite}
+.qz-orbs span:nth-child(1){width:74px;height:74px;font-size:34px;left:6%;top:18px}
+.qz-orbs span:nth-child(2){width:54px;height:54px;font-size:26px;left:44%;top:0;background:linear-gradient(135deg,#c6ff3d,#14b8a6);color:#0b1220;animation-delay:.6s}
+.qz-orbs span:nth-child(3){width:44px;height:44px;font-size:20px;right:10%;top:56px;background:linear-gradient(135deg,#ff9db8,var(--blue));animation-delay:1.2s}
+@keyframes qzFloat{50%{transform:translateY(-10px) rotate(6deg)}}
+.qz-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qz-dots{display:flex;gap:5px}.qz-dots i{width:18px;height:5px;border-radius:5px;background:var(--line)}
+.qz-dots i.done{background:var(--blue)}.qz-dots i.now{background:#c6ff3d}
+.qz-q{margin:2px 0 4px;font-size:19px;line-height:1.35}
+.qz-opts{display:grid;gap:8px}
+.qz-opts button{text-align:left;border:1px solid var(--line);background:var(--glass2);color:inherit;font:inherit;font-size:15px;font-weight:500;padding:11px 14px;border-radius:14px;cursor:pointer;transition:transform .15s,background .2s,border-color .2s}
+.qz-opts button:hover:not(:disabled){transform:translateX(4px);border-color:var(--blue)}
+.qz-opts button:disabled{cursor:default}
+.qz-opts button.ok{background:#16a34a;border-color:#16a34a;color:#fff;animation:qzPop .35s ease}
+.qz-opts button.no{background:#e11d48;border-color:#e11d48;color:#fff;animation:qzShake .35s ease}
+@keyframes qzPop{50%{transform:scale(1.04)}}
+@keyframes qzShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qz-done{display:flex;flex-direction:column;gap:8px;flex:1}
+.qz-done h3{margin:0;font-size:21px}.qz-done p{margin:0}
+.qz-score{display:flex;align-items:baseline;gap:4px}
+.qz-score b{font-size:56px;line-height:1;background:linear-gradient(135deg,#c6ff3d,var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent;animation:qzPop .6s ease}
+.qz-score span{font-size:20px;opacity:.7}
+.qz-bars{display:grid;gap:8px;margin:6px 0}
+.qz-bars div{display:grid;grid-template-columns:110px 1fr 36px;align-items:center;gap:8px;font-size:13px}
+.qz-bars i{height:8px;border-radius:8px;background:var(--line);position:relative;overflow:hidden}
+.qz-bars i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--w);background:linear-gradient(90deg,var(--blue),#14b8a6);border-radius:8px;animation:qzBar .9s ease both}
+@keyframes qzBar{from{width:0}}
+@media (prefers-reduced-motion:reduce){.qz-orbs span,.qz-body.swap>*,.qz-opts button.ok,.qz-opts button.no{animation:none}}
+/* Biểu mẫu giáo trình riêng */
+.rq-card{gap:12px}
+.rq-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:4px 0 14px}
+.rq-grid label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+.rq-grid label.wide{grid-column:1/-1}
+.rq-grid input,.rq-grid select,.rq-grid textarea{font:inherit;font-size:15px;font-weight:400;color:inherit;background:var(--glass2);border:1px solid var(--line);border-radius:12px;padding:11px 13px;outline:none}
+.rq-grid select option{color:#0b1220}
+.rq-grid input:focus,.rq-grid select:focus,.rq-grid textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(47,107,255,.2)}
+.rq-file input{padding:9px}
+.rq-ok{font-size:17px;font-weight:600;margin:6px 0}
+@media (max-width:640px){.rq-grid{grid-template-columns:1fr}}
+.qz-opts button{display:block;width:100%;text-align:left!important}

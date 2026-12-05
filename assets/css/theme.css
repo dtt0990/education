@@ -97,3 +97,5 @@ html:root main .format-level{font-size:12px;letter-spacing:.08em;text-transform:
 html:root main .showcase-link{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;text-decoration:none;color:var(--ink)}
 html:root main .showcase-link strong{flex:1;min-width:220px}
 html:root main .showcase-link svg{width:18px;height:18px}
+html:root main .format-card.is-match{border-color:var(--accent,#2f6bff);box-shadow:0 0 0 2px rgba(47,107,255,.25)}
+html:root main .fit-pill{margin-left:8px;padding:2px 8px;border-radius:999px;background:#2f6bff;color:#fff;font-style:normal;font-size:11px;letter-spacing:0;text-transform:none}
