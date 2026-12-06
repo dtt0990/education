@@ -47,6 +47,7 @@ vi:{
  rqSend:'Gửi yêu cầu',rqSending:'Đang gửi…',rqOk:'Đã nhận yêu cầu của bạn. Giảng viên sẽ liên hệ lại sớm.',rqErr:'Chưa gửi được. Bạn thử lại hoặc nhắn Zalo nhé.',rqBig:'File lớn hơn 2 MB. Bạn chọn file nhỏ hơn hoặc dán link thay thế.',rqMiss:'Bạn điền giúp các ô có dấu *.',rqFallback:'Nội dung đã được sao chép. Bạn dán vào Zalo để gửi giảng viên nhé.',
  rqMsg:(d)=>`Chào thầy Thanh, tôi muốn đặt giáo trình riêng.\nHọ tên: ${d.name}\nLiên hệ: ${d.contact}\nBạn là: ${d.role}\nChủ đề: ${d.topic}\nNgười học: ${d.learners}\nThời lượng: ${d.length}\nNhu cầu: ${d.need}\nLink: ${d.link}`,
  shSt:{editing:'Đang hoàn thiện',contact:'Liên hệ giảng viên',enrolled:'Dành cho học viên'},shUpd:'Đang cập nhật',shOpened:(a,b)=>`${a}/${b} sản phẩm đã mở`,shAllT:'Tất cả',shFmtL:'Định dạng',shTopL:'Chủ đề',shFmt:{image:'Hình ảnh',video:'Video',doc:'Tài liệu',audio:'Âm thanh',link:'Liên kết'},shNew:'Mới cập nhật',shView:'Xem',shClose:'Đóng',shOpenLink:'Mở liên kết',shCount:n=>`${n} sản phẩm`,shOpenNow:'Đang mở',
+ spotLbl:'Môn học nổi bật',spotCta:'Xem môn học',spotPrev:'Môn trước',spotNext:'Môn tiếp theo',
  catLbl:'Danh mục chương trình',catH:'Danh mục môn học',catP:'Mở theo kế hoạch đào tạo',catSearch:'Tìm theo tên hoặc nhóm kỹ năng',filterAria:'Lọc trạng thái',
  none:'Chưa có môn học phù hợp',noneQ:q=>`Chưa có môn học phù hợp với “${q}”`,
  abLbl:'Về giảng viên',abP:'Kết nối kinh nghiệm marketing thực tiễn với nghiên cứu và giảng dạy',contactBtn:'Liên hệ giảng viên',
@@ -101,6 +102,7 @@ en:{
  rqSend:'Send request',rqSending:'Sending…',rqOk:'Request received. The lecturer will get back to you soon.',rqErr:'Could not send. Please try again or message on Zalo.',rqBig:'The file is over 2 MB. Pick a smaller file or paste a link instead.',rqMiss:'Please fill in the fields marked *.',rqFallback:'Your request has been copied. Paste it into Zalo to send it to the lecturer.',
  rqMsg:(d)=>`Hello, I would like a custom course.\nName: ${d.name}\nContact: ${d.contact}\nI am: ${d.role}\nTopic: ${d.topic}\nLearners: ${d.learners}\nLength: ${d.length}\nNeeds: ${d.need}\nLink: ${d.link}`,
  shSt:{editing:'In progress',contact:'Contact the lecturer',enrolled:'For enrolled learners'},shUpd:'Updating',shOpened:(a,b)=>`${a} of ${b} pieces open`,shAllT:'All',shFmtL:'Format',shTopL:'Topic',shFmt:{image:'Images',video:'Video',doc:'Documents',audio:'Audio',link:'Links'},shNew:'Latest',shView:'View',shClose:'Close',shOpenLink:'Open link',shCount:n=>`${n} pieces`,shOpenNow:'Open',
+ spotLbl:'Featured courses',spotCta:'View course',spotPrev:'Previous course',spotNext:'Next course',
  catLbl:'Course catalog',catH:'All courses',catP:'Courses open in line with the teaching schedule',catSearch:'Search by name or skill area',filterAria:'Filter by status',
  none:'No matching courses yet',noneQ:q=>`No courses match “${q}”`,
  abLbl:'About the lecturer',abP:'Bringing hands on marketing experience into research and the classroom',contactBtn:'Contact the lecturer',
@@ -211,6 +213,44 @@ const card=c=>`<a class="course glass span4" href="${c.href}" style="--t:${c.c}"
  <div class="go"><span>${esc(L(c)[0])}</span><span class="arrow" aria-hidden="true">→</span></div></a>`;
 const courseGrid=()=>{const ql=q.toLowerCase();const l=COURSES.filter(c=>(!aud||AUDS[aud].c.includes(c.n))&&(filter==='all'||(filter==='open')===c.open)&&(!ql||(c.vi.join(' ')+' '+c.en.join(' ')).toLowerCase().includes(ql)));
  return l.length?l.map(card).join(''):`<div class="glass empty span12">${esc(q?t('noneQ')(q):t('none'))}</div>${q?reqCard('span12',false,q):''}`};
+const pad2=n=>String(n).padStart(2,'0');
+const spotMain=i=>{const c=COURSES[i];return `<div class="spot-num">${c.n}</div><div class="spot-cat">${esc(L(c)[0])}</div><h2 class="spot-title">${esc(L(c)[1])}</h2><p class="spot-sub">${esc(L(c)[2])}</p><div class="row spot-act"><a class="btn pri" href="${c.href}">${esc(t('spotCta'))} →</a><span class="status${c.open?'':' is-lock'}"><span class="dot"></span>${esc(c.open?t('open'):t('locked'))}</span></div>`};
+const spot=()=>`<section class="spot" id="spot" aria-roledescription="carousel" aria-label="${esc(t('spotLbl'))}" style="--t:${COURSES[0].c}">
+ <div class="spot-bg" aria-hidden="true"><img class="on" src="${IMG}${COURSES[0].img}" alt=""><img alt=""></div><div class="spot-shade" aria-hidden="true"></div>
+ <div class="spot-main" aria-live="polite">${spotMain(0)}</div>
+ <div class="spot-side"><div class="spot-rail" role="tablist" aria-label="${esc(t('spotLbl'))}">${COURSES.map((c,i)=>`<button type="button" role="tab" class="spot-card${i?'':' on'}" data-spot="${i}" aria-selected="${!i}" style="--t:${c.c}"><img src="${IMG}${c.img}" alt="" loading="lazy" onerror="this.remove()"><span class="sc-n">${c.n}</span><span class="sc-t">${esc(L(c)[1])}</span></button>`).join('')}</div>
+ <div class="spot-ctl"><button type="button" class="spot-arr" data-spotd="-1" aria-label="${esc(t('spotPrev'))}">‹</button><button type="button" class="spot-arr" data-spotd="1" aria-label="${esc(t('spotNext'))}">›</button><div class="spot-prog"><i></i></div><span class="spot-count"><b>01</b> / ${pad2(COURSES.length)}</span></div></div></section>`;
+const SP={i:0,tm:0,hold:false};
+const calmFx=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+const spotArm=()=>{clearTimeout(SP.tm);const s=document.getElementById('spot');if(!s)return;const p=s.querySelector('.spot-prog i');if(p){p.classList.remove('run');void p.offsetWidth;if(!SP.hold&&!calmFx())p.classList.add('run')}if(!SP.hold&&!calmFx())SP.tm=setTimeout(()=>spotGo(SP.i+1),7000)};
+const spotGo=i=>{const s=document.getElementById('spot');if(!s)return;const n=COURSES.length;i=(i+n)%n;SP.i=i;const c=COURSES[i];
+ s.style.setProperty('--t',c.c);
+ const m=s.querySelector('.spot-main');m.classList.remove('swap');void m.offsetWidth;m.innerHTML=spotMain(i);keep(m);m.classList.add('swap');
+ const [a,b]=s.querySelectorAll('.spot-bg img');const on=a.classList.contains('on')?a:b,off=on===a?b:a;
+ off.onload=()=>{off.classList.add('on');on.classList.remove('on')};off.onerror=()=>{on.classList.remove('on')};off.src=IMG+c.img;
+ s.querySelectorAll('.spot-card').forEach((k,j)=>{k.classList.toggle('on',j===i);k.setAttribute('aria-selected',j===i)});
+ const r=s.querySelector('.spot-rail'),k=s.querySelector('.spot-card.on');if(r&&k)r.scrollTo({left:k.offsetLeft-r.offsetLeft-8,behavior:calmFx()?'auto':'smooth'});
+ s.querySelector('.spot-count b').textContent=pad2(i+1);
+ const nx=new Image();nx.src=IMG+COURSES[(i+1)%n].img;
+ spotArm()};
+const spotInit=()=>{const s=document.getElementById('spot');if(!s)return;SP.i=0;SP.hold=false;
+ const hold=v=>{SP.hold=v;spotArm()};
+ s.addEventListener('mouseenter',()=>hold(true));s.addEventListener('mouseleave',()=>hold(false));
+ s.addEventListener('focusin',()=>hold(true));s.addEventListener('focusout',e=>{if(!s.contains(e.relatedTarget))hold(false)});
+ let x0=null;s.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;SP.hold=true;clearTimeout(SP.tm)},{passive:true});
+ s.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-(x0??0);if(Math.abs(dx)>50&&!e.target.closest('.spot-rail'))spotGo(SP.i+(dx<0?1:-1));x0=null},{passive:true});
+ s.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();spotGo(SP.i+(e.key==='ArrowRight'?1:-1));s.querySelector('.spot-card.on')?.focus()}});
+ const nx=new Image();nx.src=IMG+COURSES[1].img;spotArm()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)clearTimeout(SP.tm);else spotArm()});
+const reveal=()=>{if(calmFx())return;const vh=innerHeight;
+ let els=[...document.querySelectorAll('main .glass,main .spot')].filter(e=>!e.classList.contains('fx')&&!e.closest('.fx')&&e.getBoundingClientRect().top>vh*.92);
+ els.forEach(e=>e.classList.add('rv'));
+ const show=(el,k)=>{el.style.transitionDelay=(k%4)*70+'ms';el.classList.add('in');countUp(el);setTimeout(()=>{el.classList.remove('rv','in');el.style.transitionDelay=''},950+(k%4)*70)};
+ let busy=false;const chk=()=>{busy=false;let k=0;els=els.filter(el=>{if(!el.isConnected)return false;if(el.getBoundingClientRect().top<innerHeight*.94){show(el,k++);return false}return true});if(!els.length)removeEventListener('scroll',on)};
+ const on=()=>{if(!busy){busy=true;requestAnimationFrame(chk)}};
+ addEventListener('scroll',on,{passive:true});addEventListener('resize',on,{passive:true});
+ document.querySelectorAll('main .glass.stat').forEach(e=>{if(!e.classList.contains('rv'))countUp(e)})};
+const countUp=el=>{if(calmFx())return;el.querySelectorAll(':scope.stat > b, :scope .stat > b').forEach(b=>{const m=b.textContent.match(/^(\d+)(.*)$/s);if(!m||b.dataset.cu)return;b.dataset.cu=1;const to=+m[1],rest=m[2],t0=performance.now();const st=k=>{const q=Math.min(1,(k-t0)/1000);b.textContent=Math.round(to*(1-Math.pow(1-q,3)))+rest;if(q<1)requestAnimationFrame(st)};requestAnimationFrame(st)})};
 const ring=p=>`<svg class="ring" viewBox="0 0 120 120" role="img" aria-label="${esc(t('ringAria'))}"><circle cx="60" cy="60" r="50" fill="none" stroke="currentColor" stroke-opacity=".12" stroke-width="12"/><circle cx="60" cy="60" r="50" fill="none" stroke="var(--blue)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${p*3.14} 314" transform="rotate(-90 60 60)"/><text x="60" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="currentColor">${p}%</text><text x="60" y="78" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">${esc(t('practice'))}</text></svg>`;
 const portrait=(cap=true)=>`<div class="portrait"><img src="${PHOTO}" alt="${esc(t('photoAlt'))}">${cap?`<div class="cap"><div><b>Đoàn Tuấn Thanh</b><span>${esc(t('role'))}</span></div><a class="btn pri" href="${PAGES.about}" style="min-height:40px;padding:0 14px" aria-label="${esc(t('profile'))}">→</a></div>`:''}</div>`;
 
@@ -437,7 +477,8 @@ ${quizCard()}</div>
 </div>${footer()}`},
 
 courses:()=>`${crumb('courses')}
-<section class="glass w page-h"><div class="lbl">${esc(t('catLbl'))}</div><h1>${esc(t('catH'))}</h1><p>${esc(t('catP'))}</p>
+${spot()}
+<section class="glass w page-h" style="margin-top:18px"><div class="lbl">${esc(t('catLbl'))}</div><h1>${esc(t('catH'))}</h1><p>${esc(t('catP'))}</p>
  <div class="row" style="justify-content:space-between;margin-top:8px"><div class="seg" role="group" aria-label="${esc(t('filterAria'))}">
  ${[['all',t('all')],['open',t('open')],['locked',t('locked')]].map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${filter===k}">${esc(l)}</button>`).join('')}</div>
  <label class="search" style="display:flex;width:min(340px,100%)">${svg('<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>')}<input id="q2" type="search" placeholder="${esc(t('catSearch'))}" value="${esc(q)}" aria-label="${esc(t('catSearch'))}"></label></div>
@@ -517,7 +558,7 @@ function render(){
  if(page!=='post')document.title=t('titles')[page];
  document.body.innerHTML=shell();
  keep(document.body);
- shPaint();blogPaint();postFx();
+ shPaint();blogPaint();postFx();spotInit();reveal();
  if(page==='courses'&&q){const i=document.getElementById('q2');if(i){i.focus();i.setSelectionRange(q.length,q.length)}}
 }
 const isLight=()=>document.documentElement.dataset.theme==='light';
@@ -536,6 +577,8 @@ document.addEventListener('click',async e=>{
  if(e.target.closest('[data-cmpc]')){cmpCopy(false);return}
  if(e.target.closest('#themet')){const L=!isLight();if(L)document.documentElement.dataset.theme='light';else delete document.documentElement.dataset.theme;try{localStorage.setItem('thanh-theme',L?'light':'dark')}catch(_){}const b=document.getElementById('themet');if(b)b.outerHTML=themeBtn();return}
  if(e.target.closest('#lang')){QZ=null;lang=lang==='vi'?'en':'vi';store.set(LANG_KEY,lang);render();return}
+ const sp=e.target.closest('[data-spot]');if(sp){spotGo(+sp.dataset.spot);return}
+ const spd=e.target.closest('[data-spotd]');if(spd){spotGo(SP.i+(+spd.dataset.spotd));return}
  const shb=e.target.closest('[data-sh]');if(shb){shOpen(+shb.dataset.sh);return}
  const shf=e.target.closest('[data-shf]');if(shf){shFmt=shf.dataset.shf;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
  const sht=e.target.closest('[data-sht]');if(sht){shType=sht.dataset.sht;const b=document.getElementById('shbox');if(b){b.innerHTML=shGallery();keep(b)}return}
