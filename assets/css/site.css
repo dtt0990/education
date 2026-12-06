@@ -464,6 +464,10 @@ p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
  .blog-tz .post-card h3{font-size:17px}
  .stat{flex-direction:row;align-items:center;gap:14px;padding:14px 16px}
  .stat-v{min-width:92px}.stat b{font-size:34px}
+ .glass.stat{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:4px 14px}
+ .glass.stat b{grid-column:1;grid-row:1;white-space:nowrap;font-size:32px}
+ .glass.stat .lbl{grid-column:2;grid-row:1;font-size:13.5px;line-height:1.35}
+ .glass.stat p{grid-column:1/-1;margin:2px 0 0;font-size:15px;line-height:1.5}
  .post-wrap{padding:18px 16px}
  .post h1{font-size:26px}
  .post-hero{aspect-ratio:16/10;border-radius:16px;margin-bottom:16px}
