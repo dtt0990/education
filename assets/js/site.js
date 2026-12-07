@@ -8,7 +8,7 @@ const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},se
 const sess={get(k){try{return sessionStorage.getItem(k)}catch(e){return null}},set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}};
 let lang=store.get(LANG_KEY)==='en'?'en':'vi';
 
-const LI='https://www.linkedin.com/in/thanhdoan0990/',FB='https://www.facebook.com/dtt0990',ZALO='https://zalo.me/0986164209',MAIL='tuanthanhdoanphd@gmail.com';
+const YT='https://www.youtube.com/@thanhdoan0990',LI='https://www.linkedin.com/in/thanhdoan0990/',FB='https://www.facebook.com/dtt0990',ZALO='https://zalo.me/0986164209',MAIL='tuanthanhdoanphd@gmail.com';
 const IMG='assets/images/',PHOTO=IMG+'thanh-portrait.jpg',QR=IMG+'zalo-qr.png';
 const PAGES={home:'index.html',courses:'chuong-trinh.html',about:'gioi-thieu.html',blog:'blog/',contact:'lien-he.html',showcase:'san-pham-ai.html'};
 
@@ -27,6 +27,7 @@ vi:{
  progLbl:'Chương trình đào tạo',progH:'Chọn môn học',seeAll:'Xem tất cả chương trình',
  open:'Đang mở',locked:'Tạm khóa',all:'Tất cả',
  connLbl:'Cùng giữ kết nối',connH:'Kết nối và chia sẻ',
+ ytTag:'Học có mục đích, làm được ngay',ytSub:'Bài giảng ngắn, kỹ năng và sản phẩm AI',socLi:'Marketing | Thương hiệu',socFb:'Đời sống | Nghề nghiệp',socYt:'Video | Bài giảng',
  liTag:'Góc nhìn chuyên môn',liSub:'người theo dõi LinkedIn, hơn 500 kết nối',fbTag:'Câu chuyện và trải nghiệm',fbSub:'người theo dõi Facebook',
  foot:'© 2026 Cổng thông tin học tập',
  priLbl:'Học riêng',priH:'Muốn học riêng cùng giảng viên?',priP:'Các chương trình chủ yếu được tổ chức theo đặt hàng của nhà trường và doanh nghiệp. Nếu bạn muốn học riêng, hãy nhắn trực tiếp để trao đổi nội dung và lịch học.',priChips:['Tối đa 3 người','Online hoặc trực tiếp','Hiệu quả nhất khi kèm 1:1'],priBtn:'Nhắn Zalo',
@@ -59,6 +60,7 @@ vi:{
  resLbl:'Nghiên cứu học thuật · Cần quyền truy cập',resH:'Công trình khoa học và bài báo công bố',unlock:'Xin quyền truy cập',resP:'Chỉ những email được giảng viên cấp quyền mới mở được. Tài liệu chỉ xem trực tuyến, không tải về.',resOpen:'Đăng nhập để xem',
  instLbl:'Đơn vị kết nối giảng viên',inst:'Viện Ứng dụng Khoa học Tâm lý – Giáo dục',instBtn:'Trao đổi về chương trình đào tạo',
  ctLbl:'Kết nối với giảng viên',ctH:'Kết nối với giảng viên',ctP:'Chương trình học, bài giảng, tài liệu hoặc hợp tác đào tạo',
+ ctAvail:'Thường phản hồi trong ngày',chTh:['Kênh','Thông tin'],chZ:'Nhanh nhất',chE:'Gửi tài liệu, đề nghị hợp tác',chW:'Từ nước ngoài',chP:'Giờ hành chính',chLi:'Góc nhìn chuyên môn',chFb:'Câu chuyện và trải nghiệm',chYt:'Bài giảng và video',open2:'Mở',call:'Gọi',
  infoLbl:'Thông tin liên hệ',lecturer:'Giảng viên',email:'Email',copy:'Sao chép',copied:'Đã sao chép',copyFail:'Hãy chọn và sao chép',phone:'Điện thoại | Zalo | WhatsApp',openZalo:'Mở Zalo',
  qrH:'Quét mã bằng Zalo',qrP:'Gửi lời nhắn trực tiếp',qrAlt:'Mã QR Zalo của giảng viên Đoàn Tuấn Thanh',
  formLbl:'Soạn lời nhắn',fName:'Họ và tên',fTopic:'Chủ đề',fBody:'Nội dung',topics:['Chương trình học','Nội dung bài giảng','Tài liệu tham khảo','Hợp tác đào tạo','Mở khóa công trình nghiên cứu'],
@@ -82,6 +84,7 @@ en:{
  progLbl:'Programs',progH:'Choose a course',seeAll:'View all courses',
  open:'Open',locked:'Paused',all:'All',
  connLbl:'Follow along',connH:'Stay connected',
+ ytTag:'Learn with purpose, put it into practice',ytSub:'Short lessons, skills and AI work',socLi:'Marketing | Branding',socFb:'Life | Career',socYt:'Video | Lessons',
  liTag:'Professional insights',liSub:'LinkedIn followers and 500+ connections',fbTag:'Stories from work and life',fbSub:'Facebook followers',
  foot:'© 2026 Learning Portal',
  priLbl:'One to one',priH:'Want to learn with the lecturer privately?',priP:'Most courses run at the request of schools and companies. If you would like to learn on your own, send a message to agree on topics and schedule.',priChips:['Up to 3 people','Online or in person','Works best one to one'],priBtn:'Message on Zalo',
@@ -114,6 +117,7 @@ en:{
  resLbl:'Research · Access on request',resH:'Publications and research papers',unlock:'Ask for access',resP:'Only emails approved by the lecturer can open this folder. Papers are view only and cannot be downloaded.',resOpen:'Sign in to view',
  instLbl:'Partner institute',inst:'Institute of Applied Psychology and Education Sciences',instBtn:'Discuss a training program',
  ctLbl:'Get in touch',ctH:'Talk to the lecturer',ctP:'Questions about courses, lectures, reading materials or training partnerships',
+ ctAvail:'Usually replies within the day',chTh:['Channel','Details'],chZ:'Fastest reply',chE:'Documents and partnership proposals',chW:'From outside Vietnam',chP:'Office hours',chLi:'Professional insights',chFb:'Stories from work and life',chYt:'Lessons and videos',open2:'Open',call:'Call',
  infoLbl:'Contact details',lecturer:'Lecturer',email:'Email',copy:'Copy',copied:'Copied',copyFail:'Select and copy it',phone:'Phone | Zalo | WhatsApp',openZalo:'Open Zalo',
  qrH:'Scan with Zalo',qrP:'Send a message straight away',qrAlt:'Zalo QR code for lecturer Đoàn Tuấn Thanh',
  formLbl:'Write a message',fName:'Your name',fTopic:'Topic',fBody:'Message',topics:['Courses','Lecture content','Reading materials','Training partnership','Access to research papers'],
@@ -189,6 +193,7 @@ function shell(){
  <span class="sp"></span>
  <a class="ic" href="${LI}" title="LinkedIn" aria-label="LinkedIn">${svg('<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>')}</a>
  <a class="ic" href="${FB}" title="Facebook" aria-label="Facebook">${svg('<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/>')}</a>
+ <a class="ic" href="${YT}" title="YouTube" aria-label="YouTube">${svg('<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z"/>')}</a>
 </nav>
 <div>
 <header class="top glass">${logo}
@@ -203,7 +208,19 @@ function shell(){
 <nav class="tabbar glass" aria-label="${esc(t('portal'))}">${Object.keys(PAGES).filter(k=>k!=='showcase').map(k=>`<a href="${PAGES[k]}"${k===navPage?' aria-current="page"':''}>${svg(ICON[k])}${esc(tab[k])}</a>`).join('')}</nav>`;
 }
 
-const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-doan-logo.webp" alt="THANH ĐOÀN"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
+const BRAND={li:['#0a66c2','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M6.5 8.6H3.6V20h2.9zM5 3.8a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4zM20.4 13.4c0-3-1.6-4.9-4.2-4.9-1.4 0-2.4.7-2.9 1.5V8.6h-2.8V20h2.9v-5.7c0-1.5.6-2.6 2-2.6 1.3 0 2.1.9 2.1 2.6V20h2.9z"/></svg>'],
+ fb:['#1877f2','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.9v3h2.6V21z"/></svg>'],
+ yt:['#ff0033','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M21.6 7.2a2.6 2.6 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.6 2.6 0 0 0 2.4 7.2 27 27 0 0 0 2 12a27 27 0 0 0 .4 4.8 2.6 2.6 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.6 2.6 0 0 0 1.8-1.8A27 27 0 0 0 22 12a27 27 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>'],
+ zalo:['#0068ff','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 3C6.5 3 2 6.8 2 11.5c0 2.6 1.4 4.9 3.6 6.5L5 21l3.4-1.7c1.1.3 2.3.5 3.6.5 5.5 0 10-3.8 10-8.5S17.5 3 12 3zM8.2 13.9H5.6v-.6l1.7-2.4H5.7v-.8h2.5v.6l-1.7 2.4h1.7zm1.9 0h-.8V10h.8zm3.4 0h-.7v-.3a1.3 1.3 0 0 1-.8.3 1.4 1.4 0 0 1 0-2.8c.3 0 .6.1.8.3v-.2h.7zm1.2 0h-.8V9.8h.8zm2.4.1a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9z"/></svg>'],
+ mail:['#C88A24','<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>'],
+ wa:['#25d366','<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M12 2.5A9.5 9.5 0 0 0 3.8 16.8L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5zm5.5 13.4c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8a10.8 10.8 0 0 1-4.3-3.8c-.3-.4-1-1.4-1-2.6s.6-1.8.9-2.1c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.4l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.6 1 1.3 1.6 1.8 2 .7.5 1.2.7 1.5.8.2.1.4.1.5-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .6-.1 1.1z"/></svg>'],
+ tel:['#8B168E','<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.5l1.5 4-2 1.3a11 11 0 0 0 6.7 6.7L16 14l4 1.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>']};
+const tile=k=>`<span class="b-tile" style="--b:${BRAND[k][0]}">${BRAND[k][1]}</span>`;
+const socCard=(k,href,name,big,sub,tag,chip,feat,txt)=>`<a class="soc span4${feat?' feat':''}" href="${href}" target="_blank" rel="noopener" style="--b:${BRAND[k][0]}"><span class="soc-paper" aria-hidden="true"></span>
+ <span class="soc-top">${tile(k)}<span class="soc-go" aria-hidden="true">↗</span></span>
+ <span class="soc-name">${name}</span><span class="soc-big${txt?' txt':''}">${big}</span><span class="soc-sub">${esc(sub)}</span>
+ <span class="soc-foot"><span class="soc-chip">${esc(chip)}</span><span class="soc-tag">${esc(tag)}</span></span></a>`;
+const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-doan-logo.webp" alt="THANH ĐOÀN"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${YT}">YouTube ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
 const crumb=k=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('nav')[k])}</div>`;
 const L=c=>c[lang];
 const card=c=>`<a class="course glass span4" href="${c.href}" style="--t:${c.c}">
@@ -469,11 +486,10 @@ ${quizCard()}</div>
 <div class="sechead"><div><div class="lbl">Blog</div><h2>${esc(t('blogNew'))}</h2></div><a class="btn" href="${PAGES.blog}">${esc(t('blogAll'))} →</a></div>
 <div class="grid blog-tz" id="blogtz"></div>
 <div class="sechead"><div><div class="lbl">${esc(t('connLbl'))}</div><h2>${esc(t('connH'))}</h2></div></div>
-<div class="grid">
-<a class="glass w social span6" href="${LI}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><span class="tag" style="background:#0a66c2">in</span><span class="small muted">${esc(t('liTag'))} ↗</span></div>
- <div><div class="big">${lang==='vi'?'15,2k':'15.2k'}</div><div class="muted">${esc(t('liSub'))}</div></div></a>
-<a class="glass w social span6" href="${FB}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><span class="tag" style="background:#1877f2">f</span><span class="small muted">${esc(t('fbTag'))} ↗</span></div>
- <div><div class="big">${lang==='vi'?'6k':'6k'}</div><div class="muted">${esc(t('fbSub'))}</div></div></a>
+<div class="grid soc-grid">
+${socCard('li',LI,'LinkedIn',lang==='vi'?'15,2k':'15.2k',t('liSub'),t('liTag'),t('socLi'),true)}
+${socCard('fb',FB,'Facebook','6k',t('fbSub'),t('fbTag'),t('socFb'),false)}
+${socCard('yt',YT,'YouTube','Thanh Doan Learning',t('ytSub'),t('ytTag'),t('socYt'),false,true)}
 </div>${footer()}`},
 
 courses:()=>`${crumb('courses')}
@@ -519,17 +535,29 @@ showcase:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> /
 <section class="glass w span12 cont sh-locked" id="shbox">${shTiles(6)}<div class="sh-veil"><b>${esc(t('shSoon'))}</b><a class="btn" href="${PAGES.contact}">${esc(t('orgBtn'))} →</a></div></section>
 </div>${footer()}`,
 
-contact:()=>`${crumb('contact')}
+contact:()=>{const ch=(k,name,note,val,act)=>`<div class="ch-row">${tile(k)}<div class="ch-name"><b>${name}</b><span>${esc(note)}</span></div><div class="ch-val">${val}</div><div class="ch-act">${act}</div></div>`;
+ const ext=(h,l)=>`<a class="btn sm" href="${h}" target="_blank" rel="noopener">${esc(l)} ↗</a>`;
+ const ph=lang==='vi'?'0986 164 209':'+84 986 164 209';
+ return `${crumb('contact')}
 <div class="grid">
-<section class="glass w page-h span12"><div class="lbl">${esc(t('ctLbl'))}</div><h1>${esc(t('ctH'))}</h1><p>${esc(t('ctP'))}</p></section>
+<section class="ct-hero span12"><div class="ct-hero-main"><h1>${esc(t('ctH'))}</h1><p>${esc(t('ctP'))}</p>
+ <div class="ct-avail"><span class="pulse"></span>${esc(t('ctAvail'))}</div>
+ <div class="row ct-quick"><a class="btn pri" href="${ZALO}" target="_blank" rel="noopener">Zalo ↗</a><a class="btn" href="mailto:${MAIL}">Email</a><a class="btn" href="${WA}" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="${TEL}">${esc(t('call'))}</a></div></div>
+ <div class="ct-id"><img class="ct-photo" src="${PHOTO}" alt="${esc(t('photoAlt'))}"><div class="ct-name"><b>Đoàn Tuấn Thanh</b><span>${esc(t('role'))}</span></div>
+ <div class="ct-socials"><a href="${LI}" target="_blank" rel="noopener" aria-label="LinkedIn">${tile('li')}</a><a href="${FB}" target="_blank" rel="noopener" aria-label="Facebook">${tile('fb')}</a><a href="${YT}" target="_blank" rel="noopener" aria-label="YouTube">${tile('yt')}</a></div></div></section>
 <section class="glass w span12 cmp-card" id="cmp"><h2 style="font-size:26px;margin:0 0 6px">${esc(ct('pickH'))}</h2>${cmpPanel(true)}</section>
-<section class="glass w span5"><div class="lbl" style="margin-bottom:6px">${esc(t('infoLbl'))}</div>
- <div class="contact-row"><div class="prof"><img class="avatar" src="${PHOTO}" alt=""><div><div class="small muted">${esc(t('lecturer'))}</div><b>Đoàn Tuấn Thanh</b></div></div></div>
- <div class="contact-row"><div><div class="small muted">${esc(t('email'))}</div><b style="overflow-wrap:anywhere">${MAIL}</b></div><button type="button" data-copy="${MAIL}">${esc(t('copy'))}</button></div>
- <div class="contact-row"><div><div class="small muted">${esc(t('phone'))}</div><b style="white-space:nowrap">${lang==='vi'?'0986 164 209':'+84 986 164 209'}</b></div><span class="row" style="gap:8px;flex-wrap:wrap;justify-content:flex-end"><a class="btn pri" href="${ZALO}">Zalo ↗</a><a class="btn" href="${WA}">WhatsApp ↗</a><a class="btn" href="${TEL}">${esc(lang==='vi'?'Gọi':'Call')}</a></span></div>
- <div class="qr"><img src="${QR}" alt="${esc(t('qrAlt'))}" width="132" height="132"><div class="hint"><b>${esc(t('qrH'))}</b><p>${esc(t('qrP'))}</p></div></div></section>
-${reqCard('span7',false,'')}
-</div>${footer()}`
+<section class="glass w span8 ch-card"><div class="lbl" style="margin-bottom:10px">${esc(t('infoLbl'))}</div>
+ <div class="ch-head"><span>${esc(t('chTh')[0])}</span><span>${esc(t('chTh')[1])}</span></div>
+ ${ch('zalo','Zalo',t('chZ'),`<b>${ph}</b>`,ext(ZALO,t('open2')))}
+ ${ch('mail','Email',t('chE'),`<b class="wrap">${MAIL.replace('@','<wbr>@')}</b>`,`<button type="button" class="btn sm" data-copy="${MAIL}">${esc(t('copy'))}</button>`)}
+ ${ch('wa','WhatsApp',t('chW'),`<b>+84 986 164 209</b>`,ext(WA,t('open2')))}
+ ${ch('tel',esc(lang==='vi'?'Điện thoại':'Phone'),t('chP'),`<b>${ph}</b>`,`<a class="btn sm" href="${TEL}">${esc(t('call'))}</a>`)}
+ ${ch('li','LinkedIn',t('chLi'),`<span class="muted">/in/thanhdoan0990</span>`,ext(LI,t('open2')))}
+ ${ch('fb','Facebook',t('chFb'),`<span class="muted">/dtt0990</span>`,ext(FB,t('open2')))}
+ ${ch('yt','YouTube',t('chYt'),`<span class="muted">@thanhdoan0990</span>`,ext(YT,t('open2')))}</section>
+<section class="span4 qr-fold"><div class="qr-in"><div class="lbl">${esc(t('qrH'))}</div><div class="qr-img"><img src="${QR}" alt="${esc(t('qrAlt'))}" width="180" height="180"></div><p>${esc(t('qrP'))}</p></div></section>
+${reqCard('span12',false,'')}
+</div>${footer()}`}
 };
 
 /* ---------- Vẽ trang và sự kiện ---------- */
