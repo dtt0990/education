@@ -12,21 +12,28 @@ const store = {
   del(k) { try { localStorage.removeItem(k); } catch (e) {} }
 };
 
-async function api(body, tries = 3) {
+/* Lỗi do máy chủ đang bận (nhiều người gửi cùng lúc): được phép tự gửi lại */
+const BUSY_RE = /lock|timeout|too many|simultaneous|service invoked|bận|quá tải/i;
+
+async function api(body, tries = 3, onRetry) {
   let last;
   for (let i = 0; i < tries; i++) {
+    if (i > 0) {
+      if (onRetry) onRetry(i + 1, tries);
+      const wait = 1500 * i + Math.random() * 2500; /* giãn cách ngẫu nhiên để các máy không gửi lại cùng một lúc */
+      await new Promise(r => setTimeout(r, wait));
+    }
     try {
       const r = await fetch(API_URL, {method: 'POST', headers: {'Content-Type': 'text/plain;charset=utf-8'}, body: JSON.stringify(body)});
       const j = await r.json();
-      if (j.error) throw Object.assign(new Error(j.error), {server: true});
+      if (j.error) throw Object.assign(new Error(j.error), {server: !BUSY_RE.test(j.error)});
       return j;
     } catch (e) {
       last = e;
       if (e.server) throw e;
-      await new Promise(r => setTimeout(r, 1200 * (i + 1)));
     }
   }
-  throw new Error('Mất kết nối, thử lại sau ít giây. (' + (last && last.message || '') + ')');
+  throw new Error('Hệ thống đang đông, bài chưa gửi được. Bài làm vẫn còn nguyên trên trang, bạn chờ khoảng nửa phút rồi bấm Nộp bài lại nhé.');
 }
 
 async function apiGet(params) {

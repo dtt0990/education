@@ -43,7 +43,7 @@
 </section>
 </main>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="lop.js"></script>
+<script src="lop.js?v=2"></script>
 <script>
 let S = null, cur = 1, picked = [];
 const cred = () => ({lop: S.lop.maLop, sess: S.sess});
@@ -152,7 +152,12 @@ $('#fMoc').onsubmit = async e => {
     const total = files.reduce((a, f) => a + f.size, 0);
     if (total > 24 * 1048576) throw new Error('Tổng dung lượng vượt 24MB. Bớt tệp hoặc xuất nhẹ hơn.');
     pg.firstElementChild.style.width = '75%';
-    const r = await api({a: 'sv_submit', ...cred(), moc: cur, fields, files}, 2);
+    msg($('#mSubmit'), 'Đang gửi bài, bạn giữ nguyên trang này trong giây lát nhé.', 'info');
+    const r = await api({a: 'sv_submit', ...cred(), moc: cur, fields, files}, 5, (n, max) => {
+      msg($('#mSubmit'), `Lớp đang nộp đông, hệ thống tự gửi lại cho bạn (lần ${n}/${max}). Không cần bấm lại.`, 'info');
+      btn.innerHTML = `<span class="spin"></span> Đang gửi lại ${n}/${max}`;
+    });
+    msg($('#mSubmit'), '', 'info');
     pg.firstElementChild.style.width = '100%';
     store.del(draftKey()); picked = [];
     S.daNop[cur] = {thoiGian: r.thoiGian, nguon: 'online', noiDung: fields, soTep: files.length};
