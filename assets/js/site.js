@@ -664,7 +664,7 @@ function clRain(){
  const cv=document.querySelector('.cl-rain');if(!cv)return;
  const ctx=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const G='01アイ{}<>/=+*TĐAI#',C=['#C88A24','#8B168E','#D51F25','#E9C46A'];
- let W,H,cols,drops,fs=15,dpr=Math.min(2,devicePixelRatio||1),last=0,vis=true;
+ let W,H,cols,drops,fs=innerWidth<600?17:15,dpr=Math.min(innerWidth<600?1.5:2,devicePixelRatio||1),last=0,vis=true;
  const size=()=>{const r=cv.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);cols=Math.ceil(W/fs);drops=Array.from({length:cols},()=>Math.random()*-H/fs)};
  size();
  const light=()=>document.documentElement.dataset.theme==='light';
@@ -682,6 +682,7 @@ function clRain(){
  addEventListener('resize',size,{passive:true});
  clRaf=requestAnimationFrame(draw);
 }
+let lastY=0;addEventListener('scroll',()=>{const y=scrollY,d=y-lastY;if(Math.abs(d)<6)return;document.body.classList.toggle('top-hide',d>0&&y>140&&innerWidth<=820);lastY=y},{passive:true});
 function render(){
  if(page==='contact'&&!CS.k){const h=location.hash.slice(1);if(['school','org','private','other'].includes(h))CS.k=h}
  document.documentElement.lang=lang;

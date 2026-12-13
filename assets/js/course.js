@@ -344,7 +344,7 @@ function render() {
   document.body.innerHTML = frame(inner);
   keepPhrases($('#view'));
   setupFilters(); motion();
-  const tab = $('.ctabs [aria-current]'); if (tab) tab.scrollIntoView({block: 'nearest', inline: 'center'});
+  const tab = $('.ctabs [aria-current]'), row = $('.ctabs-in'); if (tab && row) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
   if (location.hash) { const tg = document.getElementById(location.hash.slice(1)); if (tg) setTimeout(() => tg.scrollIntoView(), 60); }
 }
 function setupFilters() {
@@ -372,6 +372,10 @@ document.addEventListener('change', e => {
   const bar = $('.lp-bar i'); if (bar) bar.style.width = `${Math.round(done.length / all.length * 100)}%`;
 });
 document.addEventListener('keydown', e => { if (e.target.id === 'q' && e.key === 'Enter') { try { sessionStorage.setItem('thanh-q', e.target.value.trim()); } catch (_) {} location.href = PAGES.courses; } });
+
+/* Ẩn thanh trên khi cuộn xuống trên điện thoại, hiện lại khi cuộn lên */
+let lastY = 0;
+addEventListener('scroll', () => { const y = scrollY, d = y - lastY; if (Math.abs(d) < 6) return; document.body.classList.toggle('top-hide', d > 0 && y > 140 && innerWidth <= 820); lastY = y; }, {passive: true});
 
 async function init() {
   viTitle = document.title;
