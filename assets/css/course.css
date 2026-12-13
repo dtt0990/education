@@ -1,6 +1,6 @@
 /* Trang môn học: kính mờ, bento, dải màu loang, kể chuyện khi cuộn. Dùng sau site.css */
 .ic-s{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.rail .ic-s,.tabbar .ic-s{width:22px;height:22px}
+
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .print-only{display:none}
 
@@ -266,3 +266,20 @@
  .grid{display:block}.grid>*{margin-bottom:12px;break-inside:avoid}.tl-node{position:static;display:inline-grid;margin-bottom:6px}.tl{padding:0}.tl-line{display:none}
 }
 #course-practice{scroll-margin-top:170px}@media(max-width:820px){#course-practice{scroll-margin-top:140px}}
+/* Tối ưu điện thoại cho trang môn học */
+@media(max-width:820px){body.top-hide .ctabs{top:8px}.ctabs{transition:top .35s cubic-bezier(.2,.8,.2,1)}}
+@media(max-width:600px){
+ .ch-art{min-height:190px}
+ .ch h1{font-size:clamp(28px,8.6vw,36px)}
+ .ch-facts{padding:8px;gap:6px}.ch-facts span{font-size:12.5px;padding:5px 10px}
+ .sec-h h2{font-size:22px}
+ .lp-steps li{padding:12px 14px}
+ .bento{min-height:0}
+ .tl-card h3{font-size:18px}
+}
+@media(pointer:coarse){
+ .rs-go{min-height:44px}
+ .trk details summary{padding:10px 0;min-height:44px;display:flex;align-items:center}
+ .lp-ck{width:32px;height:32px}
+ .lp-ck input:checked+span::after{left:11px;top:5px}
+}
