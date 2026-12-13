@@ -23,8 +23,8 @@ const S = {
   explore:'Khám phá môn học',exploreP:'Chọn phần bạn cần xem.',sessions:'nội dung',refs:'tài liệu',tools:'công cụ',
   plan:'Kế hoạch nội dung',planP:'Cuộn xuống để đi qua từng phần của môn học.',output:'Sản phẩm / đầu ra',
   prev:'Trước',next:'Tiếp theo',help:'Cần hỗ trợ? Kết nối giảng viên',back:'Quay lại chương trình học',
-  shLbl:'Sản phẩm AI minh họa',shTxt:'Xem các sản phẩm minh họa được làm cùng AI',shSoon:'Sắp mở',
-  classLbl:'Lớp học',classTxt:'Nộp bài theo buổi và xem điểm khi giảng viên công bố',classBtn:'Vào lớp học',
+  shLbl:'Sản phẩm AI minh họa',shTxt:'Xem các sản phẩm minh họa được làm cùng AI',shGo:'Xem sản phẩm',
+  classLbl:'Lớp học',classTxt:'Xem lịch lớp, phòng học và nộp bài theo từng buổi',classBtn:'Vào lớp học',
   locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',
   matNote:'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.',
   matH:'Tài liệu dành cho học viên tham gia khóa học',matNone:'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.',
@@ -41,8 +41,8 @@ const S = {
   explore:'Explore the course',exploreP:'Pick the part you need.',sessions:'topics',refs:'resources',tools:'tools',
   plan:'Content plan',planP:'Scroll down to walk through each part of the course.',output:'Output',
   prev:'Previous',next:'Next',help:'Need help? Contact the lecturer',back:'Back to courses',
-  shLbl:'AI showcase',shTxt:'See sample work made with AI',shSoon:'Opening soon',
-  classLbl:'Classroom',classTxt:'Hand in work for each session and see your score once it is published',classBtn:'Open classroom',
+  shLbl:'AI showcase',shTxt:'See sample work made with AI',shGo:'View showcase',
+  classLbl:'Classroom',classTxt:'See your class schedule and room, and hand in work for each session',classBtn:'Open classroom',
   locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',
   matNote:'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.',
   matH:'Learning materials for enrolled learners',matNone:'Contact the lecturer for your class link.',
@@ -205,8 +205,8 @@ function overview(c) {
   <section class="glass w span12 lp"><div class="lp-h"><h2>${esc(t('path'))}</h2><span class="lp-st" role="status">${esc(t('pathDone')(nDone, nAll))}</span></div>
    <div class="lp-bar" aria-hidden="true"><i style="width:${nAll ? Math.round(nDone / nAll * 100) : 0}%"></i></div>
    <ol class="lp-steps">${steps.map(([id, href, lk], i) => `<li class="${lk ? 'is-lock' : done.includes(id) ? 'is-done' : ''}"><span class="lp-n">${i + 1}</span><a href="${href}">${esc(t('steps')[i])}</a>${lk ? `<small>${icon('lock')} ${esc(t('forEnrolled'))}</small>` : `<label class="lp-ck"><input type="checkbox" data-step="${id}" aria-label="${esc(t('mark') + t('steps')[i])}"${done.includes(id) ? ' checked' : ''}><span></span></label>`}</li>`).join('')}</ol></section>
-  ${CLASSROOM.includes(c.id) ? `<a class="glass span6 strip strip-class" href="lop/"><span class="strip-ic">${icon('cap')}</span><span><small>${esc(t('classLbl'))}</small><b>${esc(t('classTxt'))}</b></span><span class="strip-go">${esc(t('classBtn'))} →</span></a>
-  <a class="glass span6 strip" href="san-pham-ai.html"><span class="strip-ic">${icon('image')}</span><span><small>${esc(t('shLbl'))}</small><b>${esc(t('shTxt'))}</b></span><span class="strip-go">${icon('lock')} ${esc(t('shSoon'))}</span></a>` : ''}
+  ${CLASSROOM.includes(c.id) ? `<a class="glass span6 strip strip-class" href="lop-hoc.html"><span class="strip-ic">${icon('cap')}</span><span><small>${esc(t('classLbl'))}</small><b>${esc(t('classTxt'))}</b></span><span class="strip-go">${esc(t('classBtn'))} →</span></a>
+  <a class="glass span6 strip" href="san-pham-ai.html"><span class="strip-ic">${icon('image')}</span><span><small>${esc(t('shLbl'))}</small><b>${esc(t('shTxt'))}</b></span><span class="strip-go">${esc(t('shGo'))} →</span></a>` : ''}
   <div class="sechead span12"><div><div class="lbl">${esc(t('explore'))}</div><h2>${esc(C('labels','courseContentTitle','Nội dung môn học'))}</h2></div></div>
   ${cards.map(([id, sp, d, meta]) => { const x = SECTIONS.find(z => z.id === id); return `<a class="glass w bento ${sp} b-${id}" href="${secUrl(c, id)}"><span class="bento-ic">${icon(x.icon)}</span><h3>${esc(secLabel(x))}</h3><p>${esc(d)}</p><span class="bento-foot">${meta ? `<span class="status">${esc(meta)}</span>` : '<span></span>'}<span class="bento-go">${icon('arrow')}</span></span></a>`; }).join('')}
  </div>`;
@@ -277,7 +277,7 @@ function support(c) {
       : `<span class="rs-lock">${icon('lock')} ${esc(t('forEnrolled'))}</span>`;
     return `<article class="glass sp-c"><span class="bento-ic">${icon(x.id === 'consult' ? 'contact' : x.id === 'prompts' ? 'image' : x.id === 'tutorials' ? 'book' : 'support')}</span><div><small class="lbl">${esc(x.category || '')}</small><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${act}</div></article>`;
   }).join('');
-  return `<div class="grid cgrid">${head}${material(c, 'support')}${CLASSROOM.includes(c.id) ? `<a class="glass span12 strip strip-class" href="lop/"><span class="strip-ic">${icon('cap')}</span><span><small>${esc(t('classLbl'))}</small><b>${esc(t('classTxt'))}</b></span><span class="strip-go">${esc(t('classBtn'))} →</span></a>` : ''}${items.length ? `<div class="span12 sp-grid">${cards}</div>` : ''}</div>`;
+  return `<div class="grid cgrid">${head}${material(c, 'support')}${items.length ? `<div class="span12 sp-grid">${cards}</div>` : ''}</div>`;
 }
 function lockedPage(c) {
   const fm = (c.formats || []).map(f => `<li><b>${esc(f.name)}: ${esc(f.duration)}</b><span>${esc(f.audience)}</span></li>`).join('');
