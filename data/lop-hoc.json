@@ -1,0 +1,23 @@
+{
+  "ghiChu": "Lịch lớp học. Thêm ngành hoặc lớp mới bằng cách chép một khối tương tự. Giờ theo giờ Việt Nam.",
+  "nganh": [
+    {
+      "id": "thanh-nhac",
+      "ten": "Thanh nhạc",
+      "tenEn": "Vocal Performance",
+      "truong": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
+      "truongEn": "Ho Chi Minh City College of Culture and Arts",
+      "mon": "ai-tech",
+      "nhiemVu": ["Học và thực hành, chưa nộp bài", "Nộp bài buổi 2", "Nộp sản phẩm cuối"],
+      "nhiemVuEn": ["Learn and practise, no submission", "Hand in session 2 work", "Hand in the final product"],
+      "lop": [
+        {"ma": "K31A", "ten": "Thanh nhạc K31A", "phong": "1.1", "siSo": 53,
+         "buoi": [{"ngay": "2027-01-14", "gio": "08:00 - 12:00"}, {"ngay": "2027-01-14", "gio": "13:00 - 17:00"}, {"ngay": "2027-01-15", "gio": "08:00 - 12:00"}]},
+        {"ma": "K31B", "ten": "Thanh nhạc K31B", "phong": "1.2", "siSo": 45,
+         "buoi": [{"ngay": "2027-01-12", "gio": "13:00 - 17:00"}, {"ngay": "2027-01-13", "gio": "08:00 - 12:00"}, {"ngay": "2027-01-13", "gio": "13:00 - 17:00"}]},
+        {"ma": "K31C", "ten": "Thanh nhạc K31C", "phong": "1.3", "siSo": 43,
+         "buoi": [{"ngay": "2027-01-11", "gio": "08:00 - 12:00"}, {"ngay": "2027-01-11", "gio": "13:00 - 17:00"}, {"ngay": "2027-01-12", "gio": "08:00 - 12:00"}]}
+      ]
+    }
+  ]
+}

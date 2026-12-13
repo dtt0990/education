@@ -578,16 +578,6 @@
       ],
       "support": [
         {
-          "id": "nop-bai",
-          "title": "Nộp bài Mini Project",
-          "category": "Lớp học",
-          "description": "Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để nộp bài ở buổi 2, nộp sản phẩm cuối ở buổi 3 và xem điểm khi được công bố.",
-          "status": "open",
-          "url": "lop/",
-          "action": "Vào trang nộp bài",
-          "icon": "upload"
-        },
-        {
           "id": "skills",
           "title": "Bộ quy trình thực hành AI",
           "category": "Bộ công cụ",
@@ -1033,7 +1023,7 @@
           "image": "assets/images/communication-digital.webp"
         }
       ],
-      "classSize": "20–30 học viên",
+      "classSize": "20 - 30 học viên",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Dành cho học viên tham gia học",
@@ -1399,7 +1389,7 @@
           "image": "assets/images/teamwork-community.webp"
         }
       ],
-      "classSize": "20–30 học viên",
+      "classSize": "20 - 30 học viên",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Dành cho học viên tham gia học",
@@ -2236,7 +2226,7 @@
           "image": "assets/images/course06-community.webp"
         }
       ],
-      "classSize": "Từ 20 đến 30 học viên",
+      "classSize": "20 - 30 học viên",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Bài giảng dành cho học viên của lớp",

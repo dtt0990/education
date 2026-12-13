@@ -594,13 +594,6 @@
       ],
       "support": [
         {
-          "id": "nop-bai",
-          "title": "Submit your Mini Project",
-          "category": "Class",
-          "description": "Sign in with the Google account you registered with the lecturer to submit each checkpoint during class and see your score once it is published.",
-          "action": "Open the submission page"
-        },
-        {
           "category": "Toolkit",
           "title": "AI practice workflow",
           "description": "Five steps for working with AI on images, video and writing, with a brief template and a process log.",
@@ -654,7 +647,7 @@
       "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Blended instruction with an emphasis on practice",
-      "classSize": "20–30 learners",
+      "classSize": "20 - 30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "Learn to communicate with a clear purpose and adapt to the situation. Explore what affects a conversation and practice listening, confirming information, asking questions, structuring a message, giving feedback and handling disagreement. The course introduces enough theory to explain why an approach works in one situation and may be less effective in another. Most of the time is spent on pair and small-group practice, case analysis and feedback. The course is designed for 20 to 30 learners and runs over two in-person sessions in the short format.",
@@ -942,7 +935,7 @@
       "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Blended instruction with team practice",
-      "classSize": "20–30 learners",
+      "classSize": "20 - 30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "Learn to coordinate work toward a shared goal. Explore what makes teams effective and practice setting objectives, defining roles, assigning responsibilities, planning, tracking progress, running meetings, making decisions and handling disagreement. The course introduces group processes and individual accountability, with most of the time spent on collaborative tasks, simulations and feedback. It is designed for 20 to 30 learners working in groups of four to five, over two in-person sessions in the short format.",
@@ -1596,7 +1589,7 @@
       "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Discussion and practical exercises",
-      "classSize": "20 to 30 learners",
+      "classSize": "20 - 30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "In the first session, you’ll try ways to study and review material independently, then choose an approach that fits your schedule. In the second session, you’ll work with a team to investigate a problem in your field, build a prototype and revise it after receiving feedback.\\\n\\\nIn the short format, the course runs over two sessions of 180 minutes each, excluding breaks. Classes have 20 to 30 learners, working in teams of four to six.\\\n\\\nThe classroom test helps your team decide what to revise and investigate next. To see whether the solution meets a real need, test it further with the people who would use it. After the course, you can use your personal plan to track and maintain the study routine you chose.",
