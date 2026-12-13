@@ -10,11 +10,11 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/icon-96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="lop.css">
+<link rel="stylesheet" href="lop.css?v=4">
 <style>#gBtn iframe{color-scheme:light}</style>
 </head>
 <body>
-<header class="top"><div class="mark">TĐ</div><div><b>Nộp bài Mini Project</b><small id="hdSub">Kỹ năng ứng dụng công nghệ trong thời đại AI</small></div><div class="sp"></div><button class="btn alt sm hide" id="btnOut">Thoát</button></header>
+<header class="top"><a class="mark" href="/" aria-label="Về trang chủ thanhdoan.pro.vn"><img src="/assets/images/thanh-td.webp" alt="THANH ĐOÀN" width="40" height="40"></a><div><b>Nộp bài Mini Project</b><small id="hdSub">Kỹ năng ứng dụng công nghệ trong thời đại AI</small></div><div class="sp"></div><button class="btn alt sm hide" id="btnOut">Thoát</button></header>
 <main class="wrap" style="max-width:720px">
 
 <section id="vLogin" class="card">
@@ -33,7 +33,7 @@
   <div id="score" class="card hide"></div>
   <div class="tabs" id="mocTabs" role="tablist"></div>
   <div id="mocInfo" class="msg info hide"></div>
-  <form id="fMoc" class="card hide" autocomplete="off">
+  <form id="fMoc" novalidate class="card hide" autocomplete="off">
     <h2 id="fTitle"></h2>
     <p class="mut small" style="margin-top:-4px">Không ghi số điện thoại, địa chỉ hay đưa ảnh khuôn mặt người thật vào bài khi không cần thiết. Bài được AI hỗ trợ gợi ý điểm, xem <a href="quyen-rieng-tu.html">quyền riêng tư</a>.</p>
     <div id="fFields"></div>
@@ -47,9 +47,9 @@
 </section>
 </main>
 <script src="https://accounts.google.com/gsi/client" async></script>
-<script src="lop.js?v=2"></script>
+<script src="lop.js?v=4"></script>
 <script>
-let S = null, cur = 1, picked = [];
+let S = null, cur = 2, picked = [];
 const cred = () => ({lop: S.lop.maLop, sess: S.sess});
 
 async function login(body, silent) {
@@ -88,9 +88,11 @@ function render() {
   sl.classList.toggle('hide', !(S.lopKhac && S.lopKhac.length > 1));
   sl.innerHTML = (S.lopKhac || []).map(l => `<option value="${esc(l.maLop)}" ${l.maLop === S.lop.maLop ? 'selected' : ''}>${esc(l.tenLop)}</option>`).join('');
   sl.onchange = () => { saveDraft(); store.set('sv_lop', sl.value); history.replaceState(null, '', '?l=' + encodeURIComponent(sl.value)); login({sess: S.sess}); };
-  $('#mocTabs').innerHTML = [1, 2, 3, 4].map(m => {
+  const MS = Object.keys(S.moc).map(Number);
+  if (!MS.includes(cur)) cur = MS.find(m => S.lop.mocMo.includes(m)) || MS[0];
+  $('#mocTabs').innerHTML = MS.map(m => {
     const open = S.lop.mocMo.includes(m), done = S.daNop[m];
-    return `<button type="button" class="${m === cur ? 'on' : ''}" data-m="${m}">Mốc ${m}${done ? ' ✓' : open ? ' •' : ''}</button>`;
+    return `<button type="button" class="${m === cur ? 'on' : ''}" data-m="${m}">Buổi ${m}${done ? ' ✓' : open ? ' •' : ''}</button>`;
   }).join('');
   $$('#mocTabs button').forEach(b => b.onclick = () => { saveDraft(); cur = +b.dataset.m; picked = []; render(); });
   renderScore();
@@ -116,15 +118,15 @@ function saveDraft() {
 function renderForm() {
   const M = S.moc[cur], open = S.lop.mocMo.includes(cur), done = S.daNop[cur];
   const info = [];
-  if (done) info.push(`Bạn đã nộp mốc này lúc <b>${timeVN(done.thoiGian)}</b>${done.nguon === 'giay' ? ' (bài viết tay do giảng viên tải lên)' : ''}.${open ? ' Nộp lại sẽ thay bài cũ.' : ''}`);
-  if (!open) info.push(`Mốc ${cur} (${M.gio}) ${done ? 'đã' : 'đang'} đóng. ${done ? '' : 'Chờ giảng viên mở rồi bấm Cập nhật.'}`);
+  if (done) info.push(`Bạn đã nộp bài buổi này lúc <b>${timeVN(done.thoiGian)}</b>${done.nguon === 'giay' ? ' (bài viết tay do giảng viên tải lên)' : ''}.${open ? ' Nộp lại sẽ thay bài cũ.' : ''}`);
+  if (!open) info.push(`Phần nộp bài buổi ${cur} ${done ? 'đã' : 'đang'} đóng. ${done ? '' : 'Chờ giảng viên mở rồi bấm Cập nhật.'}`);
   msg($('#mocInfo'), info.join('<br>'), done ? 'ok' : 'info');
   const f = $('#fMoc'); f.classList.toggle('hide', !open);
   if (!open) return;
-  $('#fTitle').textContent = `Mốc ${cur}: ${M.ten}`;
+  $('#fTitle').textContent = `Buổi ${cur}: ${M.ten}`;
   const draft = store.get(draftKey(), null), prev = done && done.noiDung || {};
-  $('#fFields').innerHTML = M.fields.map(([k, t]) => `<label for="x_${k}">${esc(t)}</label><textarea id="x_${k}" name="${k}" rows="3">${esc((draft && draft[k]) ?? prev[k] ?? '')}</textarea>`).join('');
-  $('#fFileLabel').textContent = M.files.ten + (M.files.req ? ' *' : '') + `, tối đa ${M.files.max} tệp, mỗi tệp dưới 20MB`;
+  $('#fFields').innerHTML = M.fields.map(([k, t]) => `<label for="x_${k}">${esc(t)} <span class="req">*</span></label><textarea id="x_${k}" name="${k}" rows="3" maxlength="1500" required>${esc((draft && draft[k]) ?? prev[k] ?? '')}</textarea>`).join('');
+  $('#fFileLabel').innerHTML = `${esc(M.files.ten)} <span class="req">*</span><br><small class="mut">Tối đa ${M.files.max} tệp, mỗi tệp dưới 30MB. Ảnh chụp bài viết sẽ được giảng viên chuyển thành chữ trước khi chấm.</small>`;
   $('#fFile').accept = M.files.accept;
   $('#draftNote').textContent = draft ? 'Đã lưu nháp trên máy này' : '';
   listFiles(); msg($('#mSubmit'), '');
@@ -146,15 +148,16 @@ $('#fMoc').onsubmit = async e => {
   e.preventDefault();
   const M = S.moc[cur], fields = {};
   $$('#fFields textarea').forEach(t => fields[t.name] = t.value.trim());
-  if (M.files.req && !picked.length) return msg($('#mSubmit'), 'Mốc này cần tải lên tệp sản phẩm.', 'err');
-  if (!Object.values(fields).some(Boolean) && !picked.length) return msg($('#mSubmit'), 'Bài đang trống.', 'err');
+  const miss = M.fields.find(([k]) => (fields[k] || '').length < 5);
+  if (miss) { msg($('#mSubmit'), `Bạn cần trả lời câu: ${esc(miss[1])}.`, 'err'); $('#x_' + miss[0]).focus(); return; }
+  if (!picked.length) return msg($('#mSubmit'), 'Bạn cần tải lên ít nhất một tệp bài làm.', 'err');
   const btn = $('#btnSubmit'); btn.disabled = true; btn.innerHTML = '<span class="spin"></span> Đang nộp';
   const pg = $('#prog'); pg.classList.remove('hide'); pg.firstElementChild.style.width = '15%';
   try {
     const files = [];
     for (const [i, f] of picked.entries()) { files.push(await readFile(f)); pg.firstElementChild.style.width = (15 + 45 * (i + 1) / picked.length) + '%'; }
     const total = files.reduce((a, f) => a + f.size, 0);
-    if (total > 24 * 1048576) throw new Error('Tổng dung lượng vượt 24MB. Bớt tệp hoặc xuất nhẹ hơn.');
+    if (total > 35 * 1048576) throw new Error('Tổng dung lượng vượt 35MB. Bớt tệp hoặc xuất video nhẹ hơn (720p).');
     pg.firstElementChild.style.width = '75%';
     msg($('#mSubmit'), 'Đang gửi bài, bạn giữ nguyên trang này trong giây lát nhé.', 'info');
     const r = await api({a: 'sv_submit', ...cred(), moc: cur, fields, files}, 5, (n, max) => {
@@ -166,7 +169,7 @@ $('#fMoc').onsubmit = async e => {
     store.del(draftKey()); picked = [];
     S.daNop[cur] = {thoiGian: r.thoiGian, nguon: 'online', noiDung: fields, soTep: files.length};
     render();
-    msg($('#mocInfo'), `Đã nộp mốc ${cur} lúc <b>${timeVN(r.thoiGian)}</b>. Giảng viên sẽ chấm sau ít phút.`, 'ok');
+    msg($('#mocInfo'), `Đã nộp bài buổi ${cur} lúc <b>${timeVN(r.thoiGian)}</b>. Giảng viên sẽ chấm và công bố điểm cuối buổi 3.`, 'ok');
     window.scrollTo({top: 0, behavior: 'smooth'});
   } catch (err) {
     msg($('#mSubmit'), esc(err.message), 'err');

@@ -44,22 +44,22 @@ async function apiGet(params) {
   return j;
 }
 
-const FILE_MAX = 20 * 1024 * 1024;
+const FILE_MAX = 30 * 1024 * 1024;
 
-/* Đọc tệp thành base64. Ảnh lớn được thu nhỏ còn cạnh dài 1800px để gửi nhanh. */
+/* Đọc tệp thành base64. Ảnh lớn được thu nhỏ còn cạnh dài 2400px: vẫn đủ nét để giảng viên chép chữ. */
 async function readFile(file) {
   if (/^image\/(jpeg|png|webp|heic|heif)/.test(file.type) && file.size > 900 * 1024) {
     try {
       const bmp = await createImageBitmap(file);
-      const k = Math.min(1, 1800 / Math.max(bmp.width, bmp.height));
+      const k = Math.min(1, 2400 / Math.max(bmp.width, bmp.height));
       const c = document.createElement('canvas');
       c.width = Math.round(bmp.width * k); c.height = Math.round(bmp.height * k);
       c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
-      const data = c.toDataURL('image/jpeg', 0.86).split(',')[1];
+      const data = c.toDataURL('image/jpeg', 0.88).split(',')[1];
       return {name: file.name.replace(/\.\w+$/, '') + '.jpg', mime: 'image/jpeg', data, size: Math.round(data.length * 0.75)};
     } catch (e) { /* trình duyệt không hỗ trợ: gửi bản gốc */ }
   }
-  if (file.size > FILE_MAX) throw new Error(`Tệp "${file.name}" nặng ${(file.size / 1048576).toFixed(1)}MB, vượt mức 20MB. Hãy xuất lại nhẹ hơn (video 720p, tối đa 60 giây).`);
+  if (file.size > FILE_MAX) throw new Error(`Tệp "${file.name}" nặng ${(file.size / 1048576).toFixed(1)}MB, vượt mức 30MB. Hãy xuất lại nhẹ hơn (video 720p, tối đa 60 giây).`);
   const data = await new Promise((res, rej) => {
     const fr = new FileReader();
     fr.onload = () => res(String(fr.result).split(',')[1]);

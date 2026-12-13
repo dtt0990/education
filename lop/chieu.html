@@ -10,7 +10,7 @@
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/images/icon-96.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="lop.css">
+<link rel="stylesheet" href="lop.css?v=4">
 <style>
 body{font-size:17px}
 .hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
@@ -21,12 +21,13 @@ body{font-size:17px}
 .rank td,.rank th{font-size:16px;padding:10px 8px}
 .rank td.tong{font-weight:800;color:var(--gold);font-size:19px}
 .gcard h3{font-size:24px}.grid-g{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}.mrow{grid-template-columns:44px 1fr 92px;font-size:18px;margin:12px 0}.mrow small{white-space:nowrap}.mrow .avg{font-size:22px}.prog{height:12px}.mrow small{font-size:14px}.qr img{width:190px!important;height:190px!important}
+.brandrow{display:flex;align-items:center;gap:12px}.brandrow img{width:44px;height:44px;object-fit:contain}
 </style>
 </head>
 <body>
 <main class="wrap" style="max-width:1400px">
   <div class="hero card">
-    <div class="grow"><div class="mut">Kỹ năng ứng dụng công nghệ trong thời đại AI</div><h1 id="title">Đang tải…</h1><div class="mocs" id="mocs"></div></div>
+    <div class="grow"><div class="brandrow"><img src="/assets/images/thanh-td.webp" alt="THANH ĐOÀN" width="44" height="44"><span class="mut">Kỹ năng ứng dụng công nghệ trong thời đại AI</span></div><h1 id="title">Đang tải…</h1><div class="mocs" id="mocs"></div></div>
     <div style="text-align:center"><div class="qr" id="qr"></div><div class="small mut" style="margin-top:6px">Quét để nộp bài</div><div class="small" id="lopCode"></div></div>
   </div>
   <div id="err" class="msg hide"></div>
@@ -36,10 +37,10 @@ body{font-size:17px}
   <p class="mut small" id="upd" style="text-align:right"></p>
 </main>
 <script src="qrcode.js"></script>
-<script src="lop.js"></script>
+<script src="lop.js?v=4"></script>
 <script>
 const LOP = qs('l').toUpperCase();
-const TEN = {1: 'Brief', 2: 'Kiểm chứng', 3: 'Biên tập', 4: 'Sản phẩm'};
+const TEN = {2: 'Bài nộp buổi 2', 3: 'Sản phẩm cuối'}, MS = [2, 3];
 function qr() {
   try { const q = qrcode(0, 'M'); q.addData(studentLink(LOP)); q.make(); $('#qr').innerHTML = q.createImgTag(5, 8); } catch (e) { $('#qr').textContent = ''; }
   $('#lopCode').innerHTML = `Mã lớp: <b>${esc(LOP)}</b>`;
@@ -50,11 +51,11 @@ async function tick() {
     const d = await apiGet({a: 'board', lop: LOP});
     msg($('#err'), '');
     $('#title').textContent = d.lop.tenLop + (d.lop.ngay ? ' | ' + d.lop.ngay : '');
-    $('#mocs').innerHTML = [1, 2, 3, 4].map(m => `<span class="${d.lop.mocMo.includes(m) ? 'on' : ''}">Mốc ${m}: ${TEN[m]}${d.lop.mocMo.includes(m) ? ' | đang nộp' : ''}</span>`).join('');
+    $('#mocs').innerHTML = MS.map(m => `<span class="${d.lop.mocMo.includes(m) ? 'on' : ''}">Buổi ${m}: ${TEN[m]}${d.lop.mocMo.includes(m) ? ' | đang nộp' : ''}</span>`).join('');
     $('#groups').innerHTML = d.nhom.map(g => {
-      const conf = [1, 2, 3, 4].filter(m => g.moc[m].tb !== null);
+      const conf = MS.filter(m => g.moc[m].tb !== null);
       return `<div class="gcard"><h3><span>${esc(g.ten)}</span><span class="mut" style="font-size:14px;font-weight:400">${g.soSV} SV</span></h3>` +
-        [1, 2, 3, 4].map(m => { const x = g.moc[m], p = g.soSV ? Math.round(x.nop / g.soSV * 100) : 0; return `<div class="mrow"><span>M${m}</span><div><div class="prog"><i style="width:${p}%"></i></div><small class="mut">Đã nộp ${x.nop}/${g.soSV}</small></div><span class="avg">${x.tb === null ? '<span class="mut">·</span>' : fmt(x.tb) + '<small class="mut">/' + fmt(x.max) + '</small>'}</span></div>`; }).join('') +
+        MS.map(m => { const x = g.moc[m], p = g.soSV ? Math.round(x.nop / g.soSV * 100) : 0; return `<div class="mrow"><span>B${m}</span><div><div class="prog"><i style="width:${p}%"></i></div><small class="mut">Đã nộp ${x.nop}/${g.soSV}</small></div><span class="avg">${x.tb === null ? '<span class="mut">·</span>' : fmt(x.tb) + '<small class="mut">/' + fmt(x.max) + '</small>'}</span></div>`; }).join('') +
         (conf.length ? `<div class="small mut" style="margin-top:6px">Điểm bình quân nhóm trên các bài đã xác nhận</div>` : '') + `</div>`;
     }).join('') || '<p class="mut">Lớp chưa có danh sách sinh viên.</p>';
     if (d.bang) {

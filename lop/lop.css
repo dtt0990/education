@@ -5,7 +5,9 @@ a{color:var(--gold)}
 button,input,select,textarea{font:inherit;color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:16px}
 .top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(213,31,37,.18),rgba(139,22,142,.18));position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}
-.top .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--red),var(--pur));display:grid;place-items:center;font-weight:800;font-size:14px;flex:none}
+.top .mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);transition:transform .25s}
+.top .mark img{width:100%;height:100%;object-fit:contain;padding:3px;display:block}
+.top .mark:hover{transform:rotate(-6deg) scale(1.05)}
 .top b{display:block;font-size:15px;line-height:1.2}
 .top small{color:var(--mut);font-size:12px}
 .top .sp{flex:1}
@@ -81,3 +83,7 @@ th{color:var(--mut);font-weight:600;font-size:12px;letter-spacing:.03em}
 .legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
 .scroll{overflow-x:auto}
 @media(max-width:640px){.wrap{padding:10px}.card{padding:13px}.hide-m{display:none}.st{min-width:44px;padding:5px 6px}th,td{padding:7px 4px}.drawer .foot .btn{padding:9px 11px;font-size:14px}}
+.st.choscan{background:rgba(200,138,36,.22);border-color:rgba(200,138,36,.7);color:#fff}
+.msg.warn{background:rgba(200,138,36,.14);border:1px solid rgba(200,138,36,.5)}
+.req{color:var(--gold)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
