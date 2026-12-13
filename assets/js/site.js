@@ -10,20 +10,20 @@ let lang=store.get(LANG_KEY)==='en'?'en':'vi';
 
 const YT='https://www.youtube.com/@thanhdoan0990',LI='https://www.linkedin.com/in/thanhdoan0990/',FB='https://www.facebook.com/dtt0990',ZALO='https://zalo.me/0986164209',MAIL='tuanthanhdoanphd@gmail.com';
 const IMG='assets/images/',PHOTO=IMG+'thanh-portrait.jpg',QR=IMG+'zalo-qr.png';
-const PAGES={home:'index.html',courses:'chuong-trinh.html',about:'gioi-thieu.html',blog:'blog/',contact:'lien-he.html',showcase:'san-pham-ai.html'};
+const PAGES={home:'index.html',courses:'chuong-trinh.html',classroom:'lop-hoc.html',about:'gioi-thieu.html',blog:'blog/',contact:'lien-he.html',showcase:'san-pham-ai.html'};
 
 /* ---------- Nội dung song ngữ ---------- */
 const T={
 vi:{
  portal:'Cổng thông tin học tập',who:'Đoàn Tuấn Thanh · Giảng viên',search:'Tìm môn học',zalo:'Kết nối Zalo',
  blogLbl:'Chia sẻ và phụng sự cho cộng đồng',blogH:'Blog',blogP:'Kiến thức, xu hướng và tài nguyên về kỹ năng, AI và marketing, viết để người học áp dụng được ngay.',blogBack:'Tất cả bài viết',blogMore:'Đọc bài',blogNew:'Bài viết mới',blogAll:'Xem tất cả bài viết',blogVi:'',
- nav:{home:'Trang chủ',courses:'Chương trình học',about:'Giới thiệu',blog:'Blog',contact:'Liên hệ'},
- tab:{home:'Trang chủ',courses:'Môn học',about:'Giảng viên',blog:'Blog',contact:'Liên hệ'},
+ nav:{home:'Trang chủ',courses:'Chương trình học',classroom:'Lớp học',about:'Giới thiệu',blog:'Blog',contact:'Liên hệ'},
+ tab:{home:'Trang chủ',courses:'Môn học',classroom:'Lớp học',about:'Giảng viên',blog:'Blog',contact:'Liên hệ'},
  l1:'Học có định hướng',l2:'Làm có kết quả',lead:'Đề cương, bài giảng và thực hành theo từng môn học',
  explore:'Khám phá chương trình',aboutBtn:'Về giảng viên',role:'Giảng viên thỉnh giảng',
- cont:'Chọn mức học phù hợp',course:'Môn',practice:'thực hành',ringAria:'Thời lượng của mức học',periods:'tiết',fmtNote:'Áp dụng cho môn 02 đến 07',fmtBtn:'Xem chương trình',
- fmts:[['1 ngày','Mức ngắn','8','2 buổi','Học sinh, sinh viên hoặc người đi làm muốn nắm nhanh kỹ năng cốt lõi'],['2 ngày','Mức chuẩn','16','4 buổi','Học sinh, sinh viên, người đi làm hoặc doanh nghiệp, có thời gian luyện tập sâu'],['3 ngày','Mức mở rộng','24','6 buổi','Đào tạo nội bộ doanh nghiệp, có một ngày làm trọn một dự án thật']],
- meta:[['08','tiết'],['02','buổi trực tiếp'],['20/80','lý thuyết / thực hành']],resume:'Học tiếp',
+ cont:'Chọn mức học phù hợp',course:'Môn',practice:'thực hành',ringAria:'Thời lượng của mức học',periods:'buổi',fmtNote:'Áp dụng cho môn 02 đến 07',fmtBtn:'Xem chương trình',
+ fmts:[['1 ngày','Mức ngắn','2','2 buổi','Học sinh, sinh viên hoặc người đi làm muốn nắm nhanh kỹ năng cốt lõi'],['2 ngày','Mức chuẩn','4','4 buổi','Học sinh, sinh viên, người đi làm hoặc doanh nghiệp, có thời gian luyện tập sâu'],['3 ngày','Mức mở rộng','6','6 buổi','Đào tạo nội bộ doanh nghiệp, có một ngày làm trọn một dự án thật']],
+ meta:[['03','buổi'],['02','buổi nộp bài'],['20/80','lý thuyết / thực hành']],resume:'Học tiếp',
  progLbl:'Chương trình đào tạo',progH:'Chọn môn học',seeAll:'Xem tất cả chương trình',
  open:'Đang mở',locked:'Tạm khóa',all:'Tất cả',
  connLbl:'Cùng giữ kết nối',connH:'Kết nối và chia sẻ',
@@ -36,10 +36,10 @@ vi:{
  audLbl:'Bạn là ai?',audPick:'Chọn đối tượng',audAll:'Tất cả',audFit:'Môn phù hợp',audLevel:'Mức phù hợp',audHint:'Chọn nhóm của bạn để xem môn học và mức thời lượng phù hợp',
  aud:{thpt:['Học sinh THPT','THPT','Các môn được tổ chức qua nhà trường. Môn 7 giúp bạn định hướng nghề nghiệp và làm hồ sơ hoạt động, môn 1 giúp bạn dùng AI để học hiệu quả.','Xem các môn'],
   nghe:['Học viên trường nghề','Trường nghề','Học qua chương trình của trường, ít lý thuyết, nhiều tình huống gần với nghề bạn đang học.','Xem các môn'],
-  dh:['Sinh viên cao đẳng, đại học','Cao đẳng, đại học','Học qua chương trình của trường, có đánh giá theo thang điểm. Mức chuẩn 16 tiết cho bạn thêm thời gian luyện tập.','Xem các môn'],
+  dh:['Sinh viên cao đẳng, đại học','Cao đẳng, đại học','Học qua chương trình của trường, có đánh giá theo thang điểm. Mức chuẩn 4 buổi cho bạn thêm thời gian luyện tập.','Xem các môn'],
   work:['Người đi làm','Người đi làm','Muốn học riêng, bạn nhắn trực tiếp giảng viên. Mỗi nhóm tối đa 3 người, online hoặc trực tiếp, hiệu quả nhất khi kèm 1:1.','Nhắn Zalo'],
   org:['Nhà trường, doanh nghiệp','Nhà trường, doanh nghiệp','Chọn môn và mức 1, 2 hoặc 3 ngày. Mức mở rộng có một ngày làm trọn một dự án thật của đơn vị.','Liên hệ trao đổi']},
- lvl:{A:'8 tiết · 1 ngày',B:'16 tiết · 2 ngày',C:'24 tiết · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân','08':'Marketing sáng tạo','09':'Marketing xanh'},
+ lvl:{A:'2 buổi · 1 ngày',B:'4 buổi · 2 ngày',C:'6 buổi · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân','08':'Marketing sáng tạo','09':'Marketing xanh'},
  qzLbl:'Thử nhanh 60 giây',qzH:'Mini test IQ và EQ',qzP:'Năm câu hỏi vui về tư duy logic và cách ứng xử, chỉ để giải trí chứ không phải bài đo chính thức.',qzStart:'Bắt đầu',qzAgain:'Chơi lại',qzOf:'Câu',qzLogic:'Tư duy logic',qzEmo:'Ứng xử',qzGo:'Xem môn gợi ý',
  qzRes:[[5,'Sắc bén cả lý lẫn tình','Bạn vừa suy luận nhanh vừa ứng xử khéo. Thử sức với một tình huống thật trong môn học xem sao.'],[4,'Rất ổn','Bạn chỉ hụt một chút, một môn học ngắn sẽ giúp bạn hoàn thiện nốt phần còn lại.'],[2,'Khá thú vị','Bạn có nền tảng tốt, luyện thêm một chút sẽ thấy khác ngay.'],[0,'Khởi động thôi','Câu hỏi nhanh rất dễ khiến mình vội, bạn thử lại lần nữa và chậm hơn một nhịp nhé.']],
  rqLbl:'Giáo trình theo yêu cầu',rqH:'Chưa có môn bạn cần?',rqP:'Giảng viên nhận xây dựng giáo trình riêng cho cá nhân, nhà trường và doanh nghiệp. Bạn chỉ cần mô tả ngắn nhu cầu, giảng viên sẽ liên hệ lại để trao đổi chi tiết.',rqOpen:'Gửi nhu cầu',
@@ -52,8 +52,9 @@ vi:{
  catLbl:'Danh mục chương trình',catH:'Danh mục môn học',catP:'Mở theo kế hoạch đào tạo',catSearch:'Tìm theo tên hoặc nhóm kỹ năng',filterAria:'Lọc trạng thái',
  none:'Chưa có môn học phù hợp',noneQ:q=>`Chưa có môn học phù hợp với “${q}”`,
  abLbl:'Về giảng viên',abP:'Kết nối kinh nghiệm marketing thực tiễn với nghiên cứu và giảng dạy',contactBtn:'Liên hệ giảng viên',
- stats:[['Marketing','15+ năm','Bán lẻ, B2B, thương hiệu và sự kiện'],['Bán lẻ B2C','8 năm','Trưởng bộ phận Marketing, hệ thống Co.opmart'],['Marketing B2B','6 năm','Thương hiệu, truyền thông, triển lãm quốc tế']],
- quoteLbl:'Góc nhìn của giảng viên',quote:'Chia sẻ lại những gì đã học, đã làm và đã quan sát. Có cơ sở học thuật, luôn gắn với tình huống thực tế, để người học tự tin vận dụng vào công việc',
+ stats:[['Marketing','15+ năm','Bán lẻ, B2B, thương hiệu và sự kiện'],['Bán lẻ B2C','8 năm','Trưởng bộ phận Marketing, hệ thống Co.opmart'],['Marketing B2B','7 năm','Thương hiệu, truyền thông, triển lãm quốc tế']],
+ brLbl:'Thương hiệu cá nhân',brH:'Chia sẻ và phụng sự cho cộng đồng',brP:'Mỗi môn học, bài viết và sản phẩm ở đây đều chung một tinh thần: học để làm được, rồi chia sẻ lại cho người đi sau.',
+ quoteLbl:'Góc nhìn của giảng viên',quote:'Những gì tôi chia sẻ ở đây là điều tôi đã học, đã làm và đã va chạm trong nghề. Lý thuyết là nền, nhưng bài học nào cũng bắt đầu từ một tình huống thật, để bạn học xong có thể mang vào công việc ngay',
  eduLbl:'Nền tảng học thuật',edu:['Cử nhân Marketing','Thạc sĩ Marketing','Nghiên cứu sinh Tiến sĩ Kinh tế và Quản trị, Đại học Tomas Bata ở Zlín, Cộng hòa Séc, bắt đầu từ năm 2027'],
  tLbl:'Hoạt động giảng dạy',tH:'Các cơ sở đã tham gia giảng dạy',tRoles:'Giảng viên thỉnh giảng, báo cáo viên, cố vấn chuyên môn',
  schools:[['Cao đẳng Văn hóa Nghệ thuật TP.HCM','Đơn vị triển khai môn Kỹ năng ứng dụng công nghệ trong thời đại AI'],['Cao đẳng Kinh tế Kỹ thuật TP.HCM',''],['Đại học Mở TP.HCM',''],['Đại học Văn Lang','']],
@@ -67,20 +68,24 @@ vi:{
  fBtn:'Sao chép lời nhắn',fHint:'Dán vào Zalo hoặc email',fOk:'Đã sao chép. Mở Zalo hoặc email và dán để gửi cho giảng viên',fFail:'Không sao chép tự động được. Hãy chọn nội dung và sao chép thủ công',
  msg:(n,t,b)=>`Chào thầy Thanh, em là ${n}.\nChủ đề: ${t}\n\n${b}`,
  photoAlt:'Giảng viên Đoàn Tuấn Thanh trình bày tại hội nghị',profile:'Xem hồ sơ giảng viên',home:'Trang chủ',
- titles:{home:'Đoàn Tuấn Thanh | Chia sẻ và phụng sự cho cộng đồng',courses:'Chương trình học | Đoàn Tuấn Thanh',about:'Giới thiệu | Đoàn Tuấn Thanh',contact:'Liên hệ | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa | Đoàn Tuấn Thanh',blog:'Blog | Đoàn Tuấn Thanh'},
+ titles:{classroom:'Lớp học | Đoàn Tuấn Thanh',home:'Đoàn Tuấn Thanh | Chia sẻ và phụng sự cho cộng đồng',courses:'Chương trình học | Đoàn Tuấn Thanh',about:'Giới thiệu | Đoàn Tuấn Thanh',contact:'Liên hệ | Đoàn Tuấn Thanh',showcase:'Sản phẩm AI minh họa | Đoàn Tuấn Thanh',blog:'Blog | Đoàn Tuấn Thanh'},
+ clLbl:'Không gian lớp học',clP:'Nơi học viên nộp bài theo từng buổi và giảng viên chấm điểm. Dùng chung cho mọi môn có phần nộp bài.',
+ clS:['Dành cho học viên','Nộp bài','Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên, chọn buổi rồi tải bài lên. Bạn xem lại được bài đã nộp và điểm khi giảng viên công bố.',['Nộp file Word, PDF, PowerPoint, ảnh chụp hoặc video','Nộp lại trong thời gian mở sẽ thay bài cũ','Thông tin bài nộp chỉ giảng viên xem được'],'Vào nộp bài'],
+ clT:['Dành cho giảng viên','Chấm điểm','Khu vực riêng của giảng viên: xem bài nộp, AI gợi ý điểm theo tiêu chí, xác nhận điểm và chiếu bảng điểm lên lớp.',['Đăng nhập đúng email Google của giảng viên','Nhập mã PIN giảng viên','Sai PIN 5 lần, trang tự khóa 15 phút'],'Vào trang chấm'],
+ clSec:'Hai lớp bảo vệ',clNote:'Mỗi lớp có mã riêng do giảng viên cấp. Học viên chưa có tên trong danh sách lớp sẽ không vào được phần nộp bài.',
  themeL:'Chuyển sang nền sáng',themeD:'Chuyển sang nền tối',
  langBtn:'Switch to English'
 },
 en:{
  portal:'Learning Portal',who:'Đoàn Tuấn Thanh · Lecturer',search:'Search courses',zalo:'Chat on Zalo',
  blogLbl:'Giving Back to the Community',blogH:'Blog',blogP:'Ideas, trends and resources on skills, AI and marketing, written so learners can put them to use right away.',blogBack:'All posts',blogMore:'Read',blogNew:'Latest posts',blogAll:'See all posts',blogVi:'Posts are written in Vietnamese.',
- nav:{home:'Home',courses:'Courses',about:'About',blog:'Blog',contact:'Contact'},
- tab:{home:'Home',courses:'Courses',about:'Lecturer',blog:'Blog',contact:'Contact'},
+ nav:{home:'Home',courses:'Courses',classroom:'Classroom',about:'About',blog:'Blog',contact:'Contact'},
+ tab:{home:'Home',courses:'Courses',classroom:'Class',about:'Lecturer',blog:'Blog',contact:'Contact'},
  l1:'Learn with purpose',l2:'Deliver results',lead:'Syllabi, lectures and practice for every course',
  explore:'Explore courses',aboutBtn:'Meet the lecturer',role:'Visiting Lecturer',
- cont:'Pick the right format',course:'Course',practice:'practice',ringAria:'Length of the format',periods:'periods',fmtNote:'Available for courses 02 to 07',fmtBtn:'View courses',
- fmts:[['1 day','Short format','8','2 sessions','Students or working professionals who want the core skills fast'],['2 days','Standard format','16','4 sessions','Students, professionals or companies, with time for deeper practice'],['3 days','Extended format','24','6 sessions','In-house corporate training, with a full day on a real project']],
- meta:[['08','class periods'],['02','in person sessions'],['20/80','theory / practice']],resume:'Resume',
+ cont:'Pick the right format',course:'Course',practice:'practice',ringAria:'Length of the format',periods:'sessions',fmtNote:'Available for courses 02 to 07',fmtBtn:'View courses',
+ fmts:[['1 day','Short format','2','2 sessions','Students or working professionals who want the core skills fast'],['2 days','Standard format','4','4 sessions','Students, professionals or companies, with time for deeper practice'],['3 days','Extended format','6','6 sessions','In-house corporate training, with a full day on a real project']],
+ meta:[['03','sessions'],['02','submission sessions'],['20/80','theory / practice']],resume:'Resume',
  progLbl:'Programs',progH:'Choose a course',seeAll:'View all courses',
  open:'Open',locked:'Paused',all:'All',
  connLbl:'Follow along',connH:'Stay connected',
@@ -96,7 +101,7 @@ en:{
   dh:['College and university students','College, university','Taught through your school with graded work. The 16 period format gives you more time to practise.','See courses'],
   work:['Working professionals','Professionals','To learn privately, message the lecturer. Groups of up to 3, online or in person, best one to one.','Message on Zalo'],
   org:['Schools and companies','Schools, companies','Pick a course and a 1, 2 or 3 day format. The extended format includes a full day on a real project.','Start a conversation']},
- lvl:{A:'8 periods · 1 day',B:'16 periods · 2 days',C:'24 periods · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing','08':'Creative marketing','09':'Green marketing'},
+ lvl:{A:'2 sessions · 1 day',B:'4 sessions · 2 days',C:'6 sessions · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing','08':'Creative marketing','09':'Green marketing'},
  qzLbl:'60 second challenge',qzH:'Mini IQ and EQ test',qzP:'Five light questions on logic and people skills. It is just for fun, not a formal test.',qzStart:'Start',qzAgain:'Play again',qzOf:'Question',qzLogic:'Logic',qzEmo:'People skills',qzGo:'See suggested course',
  qzRes:[[5,'Sharp on both fronts','You reason quickly and handle people well. Try a real case in one of the courses.'],[4,'Very good','You slipped on just one. A short course will round off the rest.'],[2,'Nice start','You have a good base, and a little practice will show quickly.'],[0,'Warming up','Quick questions make anyone rush, so try again and take it a little slower.']],
  rqLbl:'Custom courses',rqH:'Looking for a course that is not listed?',rqP:'The lecturer designs custom courses for individuals, schools and companies. Describe what you need in a few lines and the lecturer will get back to you to talk it through.',rqOpen:'Send your request',
@@ -109,8 +114,9 @@ en:{
  catLbl:'Course catalog',catH:'All courses',catP:'Courses open in line with the teaching schedule',catSearch:'Search by name or skill area',filterAria:'Filter by status',
  none:'No matching courses yet',noneQ:q=>`No courses match “${q}”`,
  abLbl:'About the lecturer',abP:'Bringing hands on marketing experience into research and the classroom',contactBtn:'Contact the lecturer',
- stats:[['Marketing','15+ years','Retail, B2B, branding and events'],['B2C retail','8 years','Head of Marketing at Co.opmart supermarkets'],['B2B marketing','6 years','Branding, communications and international trade shows']],
- quoteLbl:'In his words',quote:'I want to pass on what I have learned, done and seen for myself. Every lesson rests on sound theory and stays close to real situations, so students can use it with confidence at work',
+ stats:[['Marketing','15+ years','Retail, B2B, branding and events'],['B2C retail','8 years','Head of Marketing at Co.opmart supermarkets'],['B2B marketing','7 years','Branding, communications and international trade shows']],
+ brLbl:'Personal brand',brH:'Giving back to the community',brP:'Every course, article and project here shares one spirit: learn so you can do it, then pass it on to those who come next.',
+ quoteLbl:'In his words',quote:'What I share here comes from what I have studied, done and run into on the job. Theory is the foundation, but every lesson starts from a real situation, so you can take it straight into your work',
  eduLbl:'Education',edu:['Bachelor of Marketing','Master of Marketing','Incoming PhD candidate in Economics and Management at Tomas Bata University in Zlín, Czech Republic, starting in 2027'],
  tLbl:'Teaching',tH:'Where he has taught',tRoles:'Visiting lecturer, guest speaker and academic advisor',
  schools:[['Ho Chi Minh City College of Culture and Arts','Home of the course Applying Technology in the AI Era'],['Ho Chi Minh City Technical Economic College',''],['Ho Chi Minh City Open University',''],['Van Lang University','']],
@@ -124,7 +130,11 @@ en:{
  fBtn:'Copy message',fHint:'Then paste it into Zalo or an email',fOk:'Copied. Open Zalo or your email and paste it to send',fFail:'Automatic copy did not work. Please select the text and copy it yourself',
  msg:(n,t,b)=>`Hello Mr Thanh, my name is ${n}.\nTopic: ${t}\n\n${b}`,
  photoAlt:'Lecturer Đoàn Tuấn Thanh speaking at a conference',profile:'View lecturer profile',home:'Home',
- titles:{home:'Doan Tuan Thanh | Giving Back to the Community',courses:'Courses | Doan Tuan Thanh',about:'About | Doan Tuan Thanh',contact:'Contact | Doan Tuan Thanh',showcase:'AI showcase | Doan Tuan Thanh',blog:'Blog | Doan Tuan Thanh'},
+ titles:{classroom:'Classroom | Doan Tuan Thanh',home:'Doan Tuan Thanh | Giving Back to the Community',courses:'Courses | Doan Tuan Thanh',about:'About | Doan Tuan Thanh',contact:'Contact | Doan Tuan Thanh',showcase:'AI showcase | Doan Tuan Thanh',blog:'Blog | Doan Tuan Thanh'},
+ clLbl:'Class space',clP:'Where learners hand in work for each session and the lecturer grades it. Shared by every course that has assignments.',
+ clS:['For learners','Hand in work','Sign in with the Google account you registered with the lecturer, pick the session and upload your work. You can review what you sent and see your score once it is published.',['Word, PDF, PowerPoint, photos or video','A new upload while the session is open replaces the old one','Only the lecturer can see your submission'],'Hand in work'],
+ clT:['For the lecturer','Grading','The lecturer\'s own area: review submissions, get AI score suggestions against the rubric, confirm scores and project the class board.',['Sign in with the lecturer\'s Google email','Enter the lecturer PIN','Five wrong PINs lock the page for 15 minutes'],'Open grading'],
+ clSec:'Two layers of protection',clNote:'Each class has its own code from the lecturer. Learners who are not on the class list cannot open the submission page.',
  themeL:'Switch to light mode',themeD:'Switch to dark mode',
  langBtn:'Chuyển sang tiếng Việt'
 }};
@@ -180,7 +190,8 @@ const ICON={
  courses:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
  about:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>',
  contact:'<path d="M4 5h16v11H8l-4 4z"/>',
- blog:'<path d="M5 4h10l4 4v12H5z"/><path d="M14 4v5h5M8 12h8M8 16h6"/>'};
+ blog:'<path d="M5 4h10l4 4v12H5z"/><path d="M14 4v5h5M8 12h8M8 16h6"/>',
+ classroom:'<path d="M2.5 9 12 4.5 21.5 9 12 13.5z"/><path d="M6.5 11v4.6c3.2 2.4 7.8 2.4 11 0V11M21.5 9v5"/>'};
 const svg=d=>`<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
 const logo=`<a class="logo" href="${PAGES.home}" aria-label="${esc(t('nav').home)}"><img src="${IMG}thanh-td.webp" alt="THANH ĐOÀN"></a>`;
 
@@ -220,6 +231,9 @@ const socCard=(k,href,name,big,sub,tag,chip,feat,txt)=>`<a class="soc span4${fea
  <span class="soc-top">${tile(k)}<span class="soc-go" aria-hidden="true">↗</span></span>
  <span class="soc-name">${name}</span><span class="soc-big${txt?' txt':''}">${big}</span><span class="soc-sub">${esc(sub)}</span>
  <span class="soc-foot"><span class="soc-chip">${esc(chip)}</span><span class="soc-tag">${esc(tag)}</span></span></a>`;
+const brandBand=()=>{const L=`${IMG}thanh-doan-logo-600.webp`,n=14;let ex='';for(let i=1;i<=n;i++)ex+=`<img class="br3-x" src="${L}" alt="" style="--z:${-i*0.7}px;--k:${(0.55-i*0.012).toFixed(3)}">`;
+ return `<section class="glass w span12 br3"><div class="br3-stage" aria-hidden="true"><div class="br3-spin"><img class="br3-f" src="${L}" alt="">${ex}<img class="br3-b" src="${L}" alt="" style="--z:${-(n+1)*0.7}px"></div><span class="br3-shadow"></span></div>
+ <div class="br3-txt"><div class="lbl">${esc(t('brLbl'))}</div><h2>${esc(t('brH')).replace('và phụng sự','và&nbsp;phụng&nbsp;sự').replace('cộng đồng','cộng&nbsp;đồng')}</h2><p>${esc(t('brP'))}</p><div class="br3-sig">Giving Back to the Community</div></div></section>`};
 const footer=()=>`<footer class="foot glass"><span class="row" style="gap:14px"><img class="wm" src="${IMG}thanh-doan-logo.webp" alt="THANH ĐOÀN"><span>${esc(t('foot'))}</span></span><span class="row" style="gap:18px"><a href="${LI}">LinkedIn ↗</a><a href="${FB}">Facebook ↗</a><a href="${YT}">YouTube ↗</a><a href="${ZALO}">Zalo ↗</a></span></footer>`;
 const crumb=k=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('nav')[k])}</div>`;
 const L=c=>c[lang];
@@ -480,6 +494,7 @@ home:()=>{const a=COURSES[0];return `<div class="grid">
  <div class="row"><a class="btn pri" href="${PAGES.courses}">${esc(t('explore'))} <span aria-hidden="true">→</span></a><a class="btn" href="${PAGES.about}">${esc(t('aboutBtn'))}</a></div>
  </div>${portrait()}</section>
 ${quizCard()}</div>
+<div class="grid" style="margin-top:18px">${brandBand()}</div>
 <div class="sechead"><div><div class="lbl">${esc(t('progLbl'))}</div><h2>${esc(t('progH'))}</h2></div><a class="btn" href="${PAGES.courses}">${esc(t('seeAll'))} →</a></div>
 <div class="grid">${COURSES.map(card).join('')}</div>
 <div class="grid" style="margin-top:18px">${priCard('span6')}${shTeaser('span6')}</div>
@@ -529,6 +544,11 @@ blog:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / Blo
 post:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / <a href="${PAGES.blog}">Blog</a></div>
 <div class="grid"><section class="glass w span12 post-wrap">${POST}</section>
 <div class="span12 row" style="justify-content:space-between;gap:12px;flex-wrap:wrap"><a class="btn" href="${PAGES.blog}">← ${esc(t('blogBack'))}</a><a class="btn pri" href="${PAGES.contact}">${esc(t('zalo'))} →</a></div></div>`,
+classroom:()=>{const card=(x,href,k)=>`<section class="glass w span6 cl-card cl-${k}"><div class="cl-top"><span class="cl-ico">${svg(k==='t'?'<rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/>':ICON.classroom)}</span><span class="lbl">${esc(x[0])}</span></div><h2>${esc(x[1])}</h2><p class="muted">${esc(x[2])}</p>${k==='t'?`<div class="cl-sec">${esc(t('clSec'))}</div><ol class="cl-steps">${x[3].map(i=>`<li>${esc(i)}</li>`).join('')}</ol>`:`<ul class="cl-list">${x[3].map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`}<a class="btn ${k==='s'?'pri':'ink'}" href="${href}">${esc(x[4])} →</a></section>`;
+ return `${crumb('classroom')}<div class="grid">
+<section class="glass w page-h span12"><div class="lbl">${esc(t('clLbl'))}</div><h1>${esc(t('nav').classroom)}</h1><p>${esc(t('clP'))}</p></section>
+${card(t('clS'),'lop/','s')}${card(t('clT'),'lop/cham.html','t')}
+<p class="span12 small muted cl-note">${esc(t('clNote'))}</p></div>${footer()}`},
 showcase:()=>`<div class="crumb"><a href="${PAGES.home}">${esc(t('home'))}</a> / ${esc(t('shH'))}</div>
 <div class="grid">
 <section class="glass w page-h span12"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h1>${esc(t('shH'))}</h1><p>${esc(t('shP'))}</p><span class="small muted">${esc(t('shCourse'))}</span></section>
@@ -568,7 +588,7 @@ function setupFormats(){
  const F=t('fmts'),arc=box.querySelector('.fmt-arc'),num=box.querySelector('.fmt-num'),nm=box.querySelector('.fmt-name'),ds=box.querySelector('.fmt-desc'),tabs=[...box.querySelectorAll('.fmt-tab')];
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const show=i=>{const f=F[i];box.dataset.i=i;tabs.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
-  arc.setAttribute('stroke-dasharray',`${f[2]/24*314} 314`);
+  arc.setAttribute('stroke-dasharray',`${f[2]/6*314} 314`);
   box.classList.remove('swap');const bar=box.querySelector('.fmt-bar i');bar.style.animation='none';void box.offsetWidth;bar.style.animation='';box.classList.add('swap');
   nm.textContent=`${f[1]} · ${f[3]}`;ds.textContent=f[4];keep(ds);
   if(reduce){num.textContent=f[2];return}
