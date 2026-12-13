@@ -594,3 +594,41 @@ p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
 @media (max-width:980px){.ct-hero{grid-template-columns:1fr}.ch-card.span8,.qr-fold.span4{grid-column:span 12}}
 @media (max-width:620px){.ch-head{display:none}.ch-row{grid-template-columns:44px minmax(0,1fr) auto;row-gap:4px}.ch-val{grid-column:2/3;grid-row:2;font-size:14px}.ch-act{grid-row:1/3;grid-column:3}}
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}.soc,.soc-paper,.soc-go,.qr-img{transition:none}}
+
+/* ===== Logo THANH ĐOÀN xoay 3D ===== */
+.br3{display:grid;grid-template-columns:minmax(220px,340px) 1fr;gap:clamp(20px,4vw,56px);align-items:center;overflow:hidden;
+ background:radial-gradient(70% 120% at 18% 50%,rgba(200,138,36,.18),transparent 60%),radial-gradient(60% 100% at 100% 0%,rgba(139,22,142,.22),transparent 60%),var(--glass2)}
+.br3-stage{position:relative;aspect-ratio:1;perspective:1100px;display:grid;place-items:center}
+.br3-spin{position:relative;width:86%;aspect-ratio:1;transform-style:preserve-3d;animation:br3spin 11s linear infinite}
+.br3-spin img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;-webkit-user-drag:none;user-select:none}
+.br3-f{transform:translateZ(0);backface-visibility:hidden;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35))}
+.br3-x{transform:translateZ(var(--z));filter:brightness(var(--k)) saturate(1.2)}
+.br3-b{transform:translateZ(var(--z)) rotateY(180deg);backface-visibility:hidden}
+.br3-shadow{position:absolute;left:18%;right:18%;bottom:2%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.45),transparent);filter:blur(4px);animation:br3sh 11s linear infinite}
+@keyframes br3spin{from{transform:rotateX(8deg) rotateY(0)}to{transform:rotateX(8deg) rotateY(360deg)}}
+@keyframes br3sh{0%,50%,100%{transform:scaleX(1);opacity:.9}25%,75%{transform:scaleX(.35);opacity:.5}}
+.br3-stage:hover .br3-spin,.br3-stage:hover .br3-shadow{animation-duration:4s}
+.br3-txt h2{font-size:clamp(26px,3.2vw,42px);line-height:1.15;margin:.25em 0 .4em;letter-spacing:-.01em}
+.br3-txt p{color:var(--mute);max-width:52ch;font-size:17px;line-height:1.6;margin:0}
+.br3-sig{margin-top:18px;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:18px;color:var(--acc)}
+@media (max-width:760px){.br3{grid-template-columns:1fr;text-align:center}.br3 .lbl{justify-content:center}.br3-stage{width:min(260px,70vw);margin:0 auto}.br3-txt p{margin:0 auto}}
+@media (prefers-reduced-motion:reduce){.br3-spin{animation:none;transform:rotateX(6deg) rotateY(-18deg)}.br3-shadow{animation:none}}
+/* Lớp học */
+.cl-card{display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden}
+.cl-card::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-90px;top:-110px;filter:blur(60px);opacity:.35;pointer-events:none}
+.cl-s::before{background:var(--acc)}.cl-t::before{background:var(--plum)}
+.cl-top{display:flex;align-items:center;gap:12px}
+.cl-ico{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;background:var(--glass2);border:1px solid var(--line);flex:none}
+.cl-s .cl-ico{background:var(--acc);color:var(--accInk);border-color:transparent}
+.cl-t .cl-ico{background:var(--plum);color:#fff;border-color:transparent}
+.cl-ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.cl-card h2{font-size:clamp(26px,3vw,34px)}
+.cl-card .btn{align-self:flex-start;margin-top:auto}
+.cl-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.cl-list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.cl-list li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);margin-top:9px;flex:none}
+.cl-sec{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--acc)}
+.cl-steps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:8px}
+.cl-steps li{counter-increment:s;display:flex;gap:12px;align-items:center;font-size:15px;padding:10px 12px;border-radius:14px;background:var(--glass2);border:1px solid var(--line)}
+.cl-steps li::before{content:counter(s);width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--plum);color:#fff;flex:none}
+.cl-note{text-align:center;padding:0 10px}
