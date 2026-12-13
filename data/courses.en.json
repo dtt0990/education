@@ -190,7 +190,7 @@
     },
     "teacher": {
       "role": "Visiting Lecturer",
-      "bio": "Thanh has more than 15 years of marketing experience. He spent eight years in B2C retail and led marketing teams at Co.opmart supermarkets. He then worked in B2B marketing for six years, focusing on branding, communications, marketing plans, international events and trade shows.\n\nWorking in both settings shaped an approach to marketing grounded in operations, customer behavior and business decisions.",
+      "bio": "Thanh has more than 15 years of marketing experience. He spent eight years in B2C retail and led marketing teams at Co.opmart supermarkets. He then worked in B2B marketing for seven years, focusing on branding, communications, marketing plans, international events and trade shows.\n\nWorking in both settings shaped an approach to marketing grounded in operations, customer behavior and business decisions.",
       "experience": [
         {
           "years": "8 years",
@@ -198,7 +198,7 @@
           "detail": "Led marketing teams at Co.opmart supermarkets."
         },
         {
-          "years": "6 years",
+          "years": "7 years",
           "area": "B2B marketing",
           "detail": "Focused on branding, corporate communications, marketing plans, international events and trade shows."
         }
@@ -268,7 +268,7 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Use AI in your studies and work.",
-      "duration": "8 instructional periods",
+      "duration": "3 sessions",
       "format": "2 in-person sessions",
       "method": "20% theory · 80% practice",
       "classSize": "",
@@ -530,7 +530,7 @@
           "title": "Working with AI in study and artistic creation",
           "type": "Author’s study guide · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "An 11 page companion that follows the eight topics of the module: the limits of AI, writing a brief, verification and safe use, creating in five disciplines, building a workflow, the four submission checkpoints and the Mini Project. Written with the support of AI, then checked and fully edited by the author. The document is in Vietnamese.",
+          "description": "An 11 page companion that follows the eight topics of the module: the limits of AI, writing a brief, verification and safe use, creating in five disciplines, building a workflow, the two submission rounds and the Mini Project. Written with the support of AI, then checked and fully edited by the author. The document is in Vietnamese.",
           "access": "Read online"
         },
         {
@@ -651,13 +651,13 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Listen to understand, speak to connect and work through problems together.",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Blended instruction with an emphasis on practice",
       "classSize": "20–30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
-        "overview": "Learn to communicate with a clear purpose and adapt to the situation. Explore what affects a conversation and practice listening, confirming information, asking questions, structuring a message, giving feedback and handling disagreement. The course introduces enough theory to explain why an approach works in one situation and may be less effective in another. Most of the time is spent on pair and small-group practice, case analysis and feedback. The course is designed for 20 to 30 learners and runs for eight 45-minute periods over two in-person sessions.",
+        "overview": "Learn to communicate with a clear purpose and adapt to the situation. Explore what affects a conversation and practice listening, confirming information, asking questions, structuring a message, giving feedback and handling disagreement. The course introduces enough theory to explain why an approach works in one situation and may be less effective in another. Most of the time is spent on pair and small-group practice, case analysis and feedback. The course is designed for 20 to 30 learners and runs over two in-person sessions in the short format.",
         "objectives": [
           "Analyze the purpose, participants, context and possible sources of misunderstanding in a conversation.",
           "Listen actively, ask questions, summarize and confirm information.",
@@ -848,8 +848,8 @@
         },
         {
           "category": "Workbook",
-          "title": "Eight-period Practice Workbook",
-          "description": "A summary of each period’s activities, practice instructions and space for notes after each session.",
+          "title": "Practice Workbook: Short Format",
+          "description": "A summary of each activity, practice instructions and space for notes after each session.",
           "id": "comm-2"
         },
         {
@@ -897,7 +897,7 @@
         {
           "id": "outline-3",
           "title": "Syllabus in three formats",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list.",
           "category": "Course information"
         }
       ],
@@ -908,25 +908,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "Vocational, college and university students or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "The eight core topics in two sessions: listening, asking, expressing, feedback and email or meeting communication."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "Vocational, college and university students, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Four sessions, one skill group each, with time to practise again after feedback and a full mini project."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Two days built on the company's own situations and one full day on a real communication case."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "teamwork": {
       "title": "Teamwork Skills",
@@ -939,13 +939,13 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Agree on the goal, clarify responsibilities and coordinate the work.",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Blended instruction with team practice",
       "classSize": "20–30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
-        "overview": "Learn to coordinate work toward a shared goal. Explore what makes teams effective and practice setting objectives, defining roles, assigning responsibilities, planning, tracking progress, running meetings, making decisions and handling disagreement. The course introduces group processes and individual accountability, with most of the time spent on collaborative tasks, simulations and feedback. It is designed for 20 to 30 learners working in groups of four to five, with eight 45-minute periods over two in-person sessions.",
+        "overview": "Learn to coordinate work toward a shared goal. Explore what makes teams effective and practice setting objectives, defining roles, assigning responsibilities, planning, tracking progress, running meetings, making decisions and handling disagreement. The course introduces group processes and individual accountability, with most of the time spent on collaborative tasks, simulations and feedback. It is designed for 20 to 30 learners working in groups of four to five, over two in-person sessions in the short format.",
         "objectives": [
           "Explain the main factors that influence team effectiveness.",
           "Set a shared goal, define the scope and agree on how to work together.",
@@ -1128,8 +1128,8 @@
         },
         {
           "category": "Workbook",
-          "title": "Eight-period Practice Workbook",
-          "description": "Activities for each period, guidance on organizing teams and a reflection form for each activity.",
+          "title": "Practice Workbook: Short Format",
+          "description": "Each activity, guidance on organizing teams and a reflection form for each activity.",
           "id": "team-2"
         },
         {
@@ -1183,7 +1183,7 @@
         {
           "id": "outline-3",
           "title": "Syllabus in three formats",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list.",
           "category": "Course information"
         }
       ],
@@ -1194,25 +1194,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "Vocational, college and university students or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "Two sessions from team agreements, roles and tracking to meetings, decisions and a mini project."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "Vocational, college and university students, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Four sessions around one team project, with peer review and an after action review."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Two days learning in real department teams and one full day delivering a real project for the company."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "presentation-negotiation": {
       "title": "Presentation and Business Negotiation Skills",
@@ -1225,7 +1225,7 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Present a partnership proposal and negotiate its terms.",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Case-based practice",
       "lockedMessage": "Contact the administrator to request access.",
@@ -1340,7 +1340,7 @@
           "id": "outline-04",
           "title": "Syllabus in three formats",
           "category": "Course information",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list."
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list."
         },
         {
           "id": "case-04",
@@ -1378,25 +1378,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "College and university students, and vocational students in business or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "One session on presenting a proposal and one on negotiating, both built on the same sponsorship or partnership case."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "College and university students, and vocational students in business, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Two sessions on presenting and two on negotiating, with video review and several rounds of practice."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Two days on presenting and negotiating with the company's own cases, then a full day on a real proposal and negotiation."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "critical-thinking": {
       "title": "Critical Thinking and Problem Solving",
@@ -1409,7 +1409,7 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Check evidence, diagnose causes and choose a response.",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Case-based practice",
       "lockedMessage": "Contact the administrator to request access.",
@@ -1524,7 +1524,7 @@
           "id": "outline-05",
           "title": "Syllabus in three formats",
           "category": "Course information",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list."
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list."
         },
         {
           "id": "case-05",
@@ -1562,25 +1562,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "Vocational, college and university students or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "One session on arguments and evidence, one on diagnosing and solving a problem, around a single case."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "Vocational, college and university students, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Four sessions adding fallacies, source checking and AI output review, ending with a peer reviewed proposal."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Two days of critical thinking with the company's own data, then a full day on a real open problem."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "effective-learning-entrepreneurship": {
       "title": "Effective Learning and Innovative Entrepreneurship",
@@ -1593,13 +1593,13 @@
         "action": "Contact the lecturer"
       },
       "subtitle": "Find a study routine that works for you and try solving a problem in your field.",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Discussion and practical exercises",
       "classSize": "20 to 30 learners",
       "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
-        "overview": "In the first session, you’ll try ways to study and review material independently, then choose an approach that fits your schedule. In the second session, you’ll work with a team to investigate a problem in your field, build a prototype and revise it after receiving feedback.\\\n\\\nThe course consists of eight 45-minute periods over two sessions. Each session includes 180 minutes of instruction, excluding breaks. Classes have 20 to 30 learners, working in teams of four to six.\\\n\\\nThe classroom test helps your team decide what to revise and investigate next. To see whether the solution meets a real need, test it further with the people who would use it. After the course, you can use your personal plan to track and maintain the study routine you chose.",
+        "overview": "In the first session, you’ll try ways to study and review material independently, then choose an approach that fits your schedule. In the second session, you’ll work with a team to investigate a problem in your field, build a prototype and revise it after receiving feedback.\\\n\\\nIn the short format, the course runs over two sessions of 180 minutes each, excluding breaks. Classes have 20 to 30 learners, working in teams of four to six.\\\n\\\nThe classroom test helps your team decide what to revise and investigate next. To see whether the solution meets a real need, test it further with the people who would use it. After the course, you can use your personal plan to track and maintain the study routine you chose.",
         "objectives": [
           "Set your own learning goals, monitor progress and adjust how you study.",
           "Choose evidence-based study methods and verify information when using AI.",
@@ -1663,7 +1663,7 @@
           }
         ],
         "teachingApproach": [
-          "Each period starts with a short explanation and an example. Then you try the task, receive feedback and revise in class.",
+          "Each part of the lesson starts with a short explanation and an example. Then you try the task, receive feedback and revise in class.",
           "Choose a situation from your field, such as a technical trade, service, arts and culture or community work.",
           "If you meet users between sessions, ask permission before recording information. For simulations, identify your source and plan a follow-up test with actual users.",
           "You can work on paper. AI is optional."
@@ -1861,7 +1861,7 @@
         {
           "id": "outline-3",
           "title": "Syllabus in three formats",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list.",
           "category": "Course information"
         }
       ],
@@ -1872,25 +1872,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "Vocational, college and university students or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "One session on effective learning and checked use of AI, one on entrepreneurial thinking from a real problem."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "Vocational, college and university students, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Two sessions on effective learning and two on entrepreneurial thinking, with a small project tested with users."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Learning at work and in-house innovation, with a full day on a real improvement project."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "marketing-ban-than": {
       "id": "marketing-ban-than",
@@ -1901,7 +1901,7 @@
       "subtitle": "Pick an opportunity you would genuinely like to try. Use what you have already done to introduce yourself to the people making the selection, then decide what to work on over the next 30 days.",
       "description": "A workshop assignment, a class project or a time you helped a team finish its work can all give you something to show. Over two sessions, you will choose relevant experiences, put together an application for one opportunity and revise it after getting feedback.",
       "category": "Learning and career development",
-      "duration": "8, 16 or 24 periods",
+      "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
       "method": "Discussion and practice in class",
       "audienceLabel": "For students, working professionals and companies",
@@ -1910,7 +1910,7 @@
       "tracksTitle": "Choose a practice activity",
       "tracksIntro": "Each group has a different starting point. Choose an opportunity close to what you are studying or want to try.",
       "syllabus": {
-        "overview": "Bring an internship posting, a call for project volunteers, an apprenticeship notice or a club application. If you have nothing in mind yet, choose a practice scenario that suits your age and the field you would like to explore.\n\nIn the first session, you will read the brief, look back on what you have done and consider a direction. In the second, you will prepare an application, practise talking about your work and make a 30-day plan to test that direction. The course consists of eight 45-minute periods, with 180 minutes of class time per session, excluding breaks.",
+        "overview": "Bring an internship posting, a call for project volunteers, an apprenticeship notice or a club application. If you have nothing in mind yet, choose a practice scenario that suits your age and the field you would like to explore.\n\nIn the first session, you will read the brief, look back on what you have done and consider a direction. In the second, you will prepare an application, practise talking about your work and make a 30-day plan to test that direction. In the short format, the course runs over two sessions of 180 minutes each, excluding breaks.",
         "objectives": [
           "Recognise strengths by looking closely at work you actually did.",
           "Work out what a reviewer needs to know and choose experiences that answer those questions.",
@@ -2085,7 +2085,7 @@
         {
           "id": "outline-3",
           "title": "Syllabus in three formats",
-          "description": "The 8, 16 and 24 period plans for each audience, how learners are assessed and the full reading list.",
+          "description": "Plans for the 2, 4 and 6 session formats for each audience, how learners are assessed and the full reading list.",
           "category": "Course information"
         },
         {
@@ -2107,25 +2107,25 @@
           "id": "A",
           "name": "Short format",
           "audience": "High school, vocational, college and university students or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day",
+          "duration": "2 sessions, about 1 day",
           "focus": "Two sessions: pick an opportunity and find evidence, then finish your profile and a 30 day plan."
         },
         {
           "id": "B",
           "name": "Standard format",
           "audience": "High school, vocational, college and university students, working professionals or in-house corporate training",
-          "duration": "16 periods · 4 sessions, about 2 days",
+          "duration": "4 sessions, about 2 days",
           "focus": "Four sessions from self review to profile, mock interviews and a 30 day plan, revised after feedback."
         },
         {
           "id": "C",
           "name": "Extended format",
           "audience": "In-house corporate training",
-          "duration": "24 periods · 6 sessions, about 3 days",
+          "duration": "6 sessions, about 3 days",
           "focus": "Employees as brand representatives: introductions, online profiles, expert sharing, with a full day building a real campaign."
         }
       ],
-      "sessionPlanNote": "The plan below is the short 8 period format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short format of 2 sessions. Detailed plans for all three formats are in the syllabus for enrolled learners."
     },
     "marketing-sang-tao": {
       "title": "Marketing for Creative Professionals",
@@ -2134,7 +2134,7 @@
       "description": "A course for people in graphic design, fine arts, photography, film editing and fashion who want to understand marketing so they can grow in their craft. Learners practise reading a brief the way a brand team does, understanding their client’s customers, positioning their own style, pricing creative work and presenting ideas persuasively.",
       "category": "Cross-disciplinary Marketing",
       "audienceLabel": "For students and professionals in design, fine arts, photography, film editing and fashion",
-      "duration": "8 · 16 · 24 periods",
+      "duration": "2 · 4 · 6 sessions",
       "format": "1 to 3 days in class",
       "method": "Blended learning · Practice on real briefs",
       "lockedMessage": "This course is being developed. If your school or company is interested, please contact the lecturer to talk it through.",
@@ -2143,19 +2143,19 @@
           "id": "A",
           "name": "Short",
           "audience": "Vocational, college and university students in creative fields, or freelancers",
-          "duration": "8 periods · 2 sessions, about 1 day"
+          "duration": "2 sessions, about 1 day"
         },
         {
           "id": "B",
           "name": "Standard",
           "audience": "Students, professionals or in-house creative teams",
-          "duration": "16 periods · 4 sessions, about 2 days"
+          "duration": "4 sessions, about 2 days"
         },
         {
           "id": "C",
           "name": "Extended",
           "audience": "In-house training for studios, agencies and design teams",
-          "duration": "24 periods · 6 sessions, about 3 days"
+          "duration": "6 sessions, about 3 days"
         }
       ]
     },
@@ -2166,7 +2166,7 @@
       "description": "A course that helps learners tell real green commitments apart from inflated claims. Learners explore how to make environmental claims backed by evidence, read labels and certifications, tell an honest sustainability story and prepare for anti greenwashing rules in major export markets.",
       "category": "Cross-disciplinary Marketing",
       "audienceLabel": "For students of economics, management and textiles, and for manufacturers and exporters",
-      "duration": "8 · 16 · 24 periods",
+      "duration": "2 · 4 · 6 sessions",
       "format": "1 to 3 days in class",
       "method": "Blended learning · Case studies from real brands",
       "lockedMessage": "This course is being developed. If your school or company is interested, please contact the lecturer to talk it through.",
@@ -2175,19 +2175,19 @@
           "id": "A",
           "name": "Short",
           "audience": "College and university students in economics, management or textiles, or working professionals",
-          "duration": "8 periods · 2 sessions, about 1 day"
+          "duration": "2 sessions, about 1 day"
         },
         {
           "id": "B",
           "name": "Standard",
           "audience": "Students, professionals or marketing and communication teams",
-          "duration": "16 periods · 4 sessions, about 2 days"
+          "duration": "4 sessions, about 2 days"
         },
         {
           "id": "C",
           "name": "Extended",
           "audience": "In-house training for manufacturers and exporters",
-          "duration": "24 periods · 6 sessions, about 3 days"
+          "duration": "6 sessions, about 3 days"
         }
       ]
     }

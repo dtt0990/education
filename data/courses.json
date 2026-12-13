@@ -30,7 +30,7 @@
       "displayName": "THANH",
       "role": "Giảng viên thỉnh giảng",
       "specialty": "Marketing and Brand Communications",
-      "bio": "Với hơn 15 năm kinh nghiệm trong lĩnh vực marketing, anh từng đảm nhiệm vị trí Trưởng bộ phận Marketing tại các siêu thị thuộc hệ thống Co.opmart, với 08 năm hoạt động trong lĩnh vực bán lẻ B2C. Tiếp đó, anh có 06 năm làm việc trong môi trường B2B, tập trung vào xây dựng thương hiệu, truyền thông, triển khai kế hoạch marketing và tổ chức các sự kiện, triển lãm quốc tế.\n\nNhững trải nghiệm trong hai môi trường kinh doanh khác biệt đã giúp anh hình thành góc nhìn marketing gắn với thực tiễn vận hành, hành vi khách hàng và những quyết định của doanh nghiệp.",
+      "bio": "Với hơn 15 năm kinh nghiệm trong lĩnh vực marketing, anh từng đảm nhiệm vị trí Trưởng bộ phận Marketing tại các siêu thị thuộc hệ thống Co.opmart, với 08 năm hoạt động trong lĩnh vực bán lẻ B2C. Tiếp đó, anh có 07 năm làm việc trong môi trường B2B, tập trung vào xây dựng thương hiệu, truyền thông, triển khai kế hoạch marketing và tổ chức các sự kiện, triển lãm quốc tế.\n\nNhững trải nghiệm trong hai môi trường kinh doanh khác biệt đã giúp anh hình thành góc nhìn marketing gắn với thực tiễn vận hành, hành vi khách hàng và những quyết định của doanh nghiệp.",
       "experience": [
         {
           "years": "8 năm",
@@ -38,7 +38,7 @@
           "detail": "Từng đảm nhiệm vị trí Trưởng bộ phận Marketing tại các siêu thị thuộc hệ thống Co.opmart."
         },
         {
-          "years": "6 năm",
+          "years": "7 năm",
           "area": "Marketing B2B",
           "detail": "Tập trung vào xây dựng thương hiệu, truyền thông doanh nghiệp, triển khai kế hoạch marketing và tổ chức sự kiện, triển lãm quốc tế."
         }
@@ -289,8 +289,8 @@
       "description": "Học cách giao nhiệm vụ cho AI, phát triển ý tưởng, kiểm chứng và hoàn thiện một sản phẩm gắn với chuyên ngành, có hồ sơ thực hành đi kèm.",
       "status": "open",
       "category": "Công nghệ và Năng lực số",
-      "duration": "08 tiết",
-      "format": "02 buổi trực tiếp",
+      "duration": "03 buổi",
+      "format": "03 buổi trực tiếp",
       "method": "20% lý thuyết · 80% thực hành",
       "coverImage": "assets/images/ai-course-cover.webp",
       "accent": "violet",
@@ -399,7 +399,7 @@
           {
             "name": "Mini Project",
             "weight": "Thang 10",
-            "description": "Chấm ngay trong buổi học cuối: sản phẩm, hồ sơ thực hành và phần trình bày, theo 6 tiêu chí."
+            "description": "Chấm qua bài nộp buổi 2 và sản phẩm cuối ở buổi 3: sản phẩm, hồ sơ thực hành và phần trình bày, theo 6 tiêu chí."
           },
           {
             "name": "Bài thi cuối chuyên đề",
@@ -500,7 +500,7 @@
           "language": "Tiếng Việt",
           "type": "Tài liệu biên soạn · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "Tài liệu 11 trang đi theo tám nội dung của chuyên đề: giới hạn của AI, cách viết brief, kiểm chứng và dùng an toàn, sáng tạo theo năm ngành, quy trình, bốn mốc nộp bài và Mini Project. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "description": "Tài liệu 11 trang đi theo tám nội dung của chuyên đề: giới hạn của AI, cách viết brief, kiểm chứng và dùng an toàn, sáng tạo theo năm ngành, quy trình, hai lần nộp bài và Mini Project. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
           "url": "assets/resources/MON01_TAI_LIEU_THAM_KHAO.pdf",
           "access": "Đọc trực tuyến",
           "preview": true
@@ -581,7 +581,7 @@
           "id": "nop-bai",
           "title": "Nộp bài Mini Project",
           "category": "Lớp học",
-          "description": "Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để nộp bài theo từng mốc trong ngày học và xem điểm khi được công bố.",
+          "description": "Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để nộp bài ở buổi 2, nộp sản phẩm cuối ở buổi 3 và xem điểm khi được công bố.",
           "status": "open",
           "url": "lop/",
           "action": "Vào trang nộp bài",
@@ -708,7 +708,7 @@
       "description": "Chương trình giúp người học giao tiếp có mục tiêu trong học tập, công việc. Người học rèn cách lắng nghe, đặt câu hỏi, diễn đạt, phản hồi và xử lý những cuộc trao đổi khó thông qua tình huống thực tế.",
       "status": "open",
       "category": "Kỹ năng cá nhân",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Thực hành là trọng tâm",
       "coverImage": "assets/images/course-advanced-communication.webp",
@@ -717,7 +717,7 @@
       "tracksTitle": "Vận dụng trong nhiều bối cảnh",
       "tracksIntro": "Cùng một nền tảng kỹ năng, người học thực hành trong bối cảnh học tập, công việc, dịch vụ và giao tiếp trên môi trường số.",
       "syllabus": {
-        "overview": "Môn học tập trung phát triển khả năng giao tiếp có mục tiêu và phù hợp với bối cảnh. Người học tìm hiểu các yếu tố ảnh hưởng đến quá trình giao tiếp, cách lắng nghe và xác nhận thông tin, cách đặt câu hỏi, tổ chức thông điệp, đưa ra phản hồi và xử lý bất đồng. Kiến thức được giới thiệu ở mức cần thiết để người học hiểu vì sao một cách giao tiếp có thể hiệu quả trong tình huống này nhưng chưa chắc phù hợp trong tình huống khác. Phần lớn thời lượng dành cho thực hành theo cặp và nhóm nhỏ, phân tích tình huống và nhận phản hồi. Chương trình được thiết kế cho lớp 20 đến 30 người, gồm 8 tiết, mỗi tiết 45 phút, tổ chức trong hai buổi trực tiếp.",
+        "overview": "Môn học tập trung phát triển khả năng giao tiếp có mục tiêu và phù hợp với bối cảnh. Người học tìm hiểu các yếu tố ảnh hưởng đến quá trình giao tiếp, cách lắng nghe và xác nhận thông tin, cách đặt câu hỏi, tổ chức thông điệp, đưa ra phản hồi và xử lý bất đồng. Kiến thức được giới thiệu ở mức cần thiết để người học hiểu vì sao một cách giao tiếp có thể hiệu quả trong tình huống này nhưng chưa chắc phù hợp trong tình huống khác. Phần lớn thời lượng dành cho thực hành theo cặp và nhóm nhỏ, phân tích tình huống và nhận phản hồi. Chương trình được thiết kế cho lớp 20 đến 30 người, ở mức ngắn học trong hai buổi trực tiếp.",
         "objectives": [
           "Phân tích được mục tiêu, người đối thoại, bối cảnh và những yếu tố có thể gây hiểu lầm trong một cuộc trao đổi.",
           "Vận dụng kỹ năng lắng nghe chủ động, đặt câu hỏi, tóm tắt và xác nhận thông tin.",
@@ -907,7 +907,7 @@
         {
           "id": "outline-3",
           "title": "Đề cương ba mức thời lượng",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "category": "Thông tin môn học",
           "status": "enrolled"
         },
@@ -923,9 +923,9 @@
         },
         {
           "id": "comm-2",
-          "title": "Sổ tay thực hành 8 tiết",
+          "title": "Sổ tay thực hành mức ngắn",
           "category": "Sổ tay học tập",
-          "description": "Tóm tắt hoạt động từng tiết, cách tổ chức thực hành và phần ghi chép sau mỗi buổi.",
+          "description": "Tóm tắt từng hoạt động, cách tổ chức thực hành và phần ghi chép sau mỗi buổi.",
           "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
@@ -1045,25 +1045,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Tám chủ đề cốt lõi gói trong hai buổi: lắng nghe, đặt câu hỏi, diễn đạt, phản hồi và giao tiếp qua email, cuộc họp."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Bốn buổi, mỗi buổi một nhóm kỹ năng, có thời gian luyện lại sau phản hồi và một mini project hoàn chỉnh."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Hai ngày học theo tình huống của doanh nghiệp và một ngày xử lý trọn vẹn một tình huống giao tiếp thật."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "teamwork",
@@ -1074,7 +1074,7 @@
       "description": "Chương trình giúp người học tổ chức và phối hợp công việc trong nhóm. Người học rèn cách thống nhất mục tiêu, phân công, lập kế hoạch, theo dõi tiến độ, ra quyết định và xử lý bất đồng thông qua nhiệm vụ thực tế.",
       "status": "open",
       "category": "Kỹ năng hợp tác",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Thực hành theo nhóm",
       "coverImage": "assets/images/course-teamwork.webp",
@@ -1083,7 +1083,7 @@
       "tracksTitle": "Vận dụng trong nhiều môi trường",
       "tracksIntro": "Các nguyên tắc làm việc nhóm được thực hành trong nhóm dự án, nhóm vận hành, nhóm học tập và hoạt động cộng đồng.",
       "syllabus": {
-        "overview": "Môn học tập trung vào khả năng phối hợp để hoàn thành một mục tiêu chung. Người học tìm hiểu các yếu tố tạo nên nhóm làm việc hiệu quả, cách thiết lập mục tiêu, xác định vai trò, phân công trách nhiệm, lập kế hoạch, cập nhật tiến độ, tổ chức cuộc họp, ra quyết định và xử lý bất đồng. Nội dung có nền tảng lý thuyết về quá trình nhóm và trách nhiệm cá nhân, nhưng phần lớn thời lượng dành cho nhiệm vụ cộng tác, mô phỏng và phản hồi. Chương trình dành cho lớp 20 đến 30 người, chia thành các nhóm từ 4 đến 5 thành viên, gồm 8 tiết, mỗi tiết 45 phút, tổ chức trong hai buổi trực tiếp.",
+        "overview": "Môn học tập trung vào khả năng phối hợp để hoàn thành một mục tiêu chung. Người học tìm hiểu các yếu tố tạo nên nhóm làm việc hiệu quả, cách thiết lập mục tiêu, xác định vai trò, phân công trách nhiệm, lập kế hoạch, cập nhật tiến độ, tổ chức cuộc họp, ra quyết định và xử lý bất đồng. Nội dung có nền tảng lý thuyết về quá trình nhóm và trách nhiệm cá nhân, nhưng phần lớn thời lượng dành cho nhiệm vụ cộng tác, mô phỏng và phản hồi. Chương trình dành cho lớp 20 đến 30 người, chia thành các nhóm từ 4 đến 5 thành viên, ở mức ngắn học trong hai buổi trực tiếp.",
         "objectives": [
           "Giải thích được những yếu tố cơ bản ảnh hưởng đến hiệu quả của một nhóm làm việc.",
           "Thiết lập mục tiêu chung, phạm vi công việc và thỏa thuận phối hợp.",
@@ -1263,7 +1263,7 @@
         {
           "id": "outline-3",
           "title": "Đề cương ba mức thời lượng",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "category": "Thông tin môn học",
           "status": "enrolled"
         },
@@ -1279,9 +1279,9 @@
         },
         {
           "id": "team-2",
-          "title": "Sổ tay thực hành 8 tiết",
+          "title": "Sổ tay thực hành mức ngắn",
           "category": "Sổ tay học tập",
-          "description": "Tóm tắt hoạt động từng tiết, cách tổ chức nhóm và phiếu nhìn lại sau mỗi hoạt động.",
+          "description": "Tóm tắt từng hoạt động, cách tổ chức nhóm và phiếu nhìn lại sau mỗi hoạt động.",
           "status": "enrolled",
           "label": "Có tài liệu",
           "icon": "book-open",
@@ -1411,25 +1411,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Hai buổi từ thỏa thuận nhóm, phân công, theo dõi tiến độ đến họp, ra quyết định và một mini project."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Bốn buổi với một dự án nhóm xuyên suốt, có đánh giá đồng đẳng và nhìn lại sau hoạt động."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Hai ngày học theo đúng nhóm làm việc của phòng ban và một ngày cùng thực hiện một dự án thật của đơn vị."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "presentation-negotiation",
@@ -1440,7 +1440,7 @@
       "description": "Bạn sẽ thử thuyết phục một doanh nghiệp tài trợ cho ngày hội nghề nghiệp, sau đó thương lượng về ngân sách, gian hàng và quyền lợi truyền thông.",
       "status": "open",
       "category": "Kỹ năng nghề nghiệp",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Thực hành theo tình huống",
       "coverImage": "assets/images/course-presentation-negotiation.webp",
@@ -1576,7 +1576,7 @@
           "id": "outline-04",
           "title": "Đề cương ba mức thời lượng",
           "category": "Thông tin môn học",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "status": "enrolled"
         },
         {
@@ -1630,25 +1630,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Sinh viên cao đẳng, đại học, sinh viên trung cấp và cao đẳng nghề khối kinh tế hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Một buổi thuyết trình đề xuất và một buổi đàm phán, đi theo cùng một tình huống tài trợ hoặc hợp tác."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Sinh viên cao đẳng, đại học, sinh viên trung cấp và cao đẳng nghề khối kinh tế, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Hai buổi cho thuyết trình, hai buổi cho đàm phán, có quay video, xem lại và mô phỏng nhiều vòng."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Hai ngày luyện trình bày và đàm phán theo tình huống của doanh nghiệp, ngày thứ ba thực hiện một đề xuất và một cuộc thương lượng thật."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "critical-thinking",
@@ -1659,7 +1659,7 @@
       "description": "Một hội thảo có 200 lượt đăng ký nhưng chỉ 70 người đến. Bạn sẽ kiểm tra những cách giải thích khác nhau, rồi đề xuất một cách xử lý có thể thử và đo được.",
       "status": "open",
       "category": "Tư duy và Giải quyết vấn đề",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Thực hành theo tình huống",
       "coverImage": "assets/images/course-critical-thinking.webp",
@@ -1795,7 +1795,7 @@
           "id": "outline-05",
           "title": "Đề cương ba mức thời lượng",
           "category": "Thông tin môn học",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "status": "enrolled"
         },
         {
@@ -1849,25 +1849,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Một buổi kiểm tra lập luận và bằng chứng, một buổi chẩn đoán và xử lý vấn đề, đi theo cùng một tình huống."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Bốn buổi có thêm ngụy biện, đánh giá nguồn tin, kiểm tra nội dung do AI tạo ra và một đề xuất có phản biện chéo."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Hai ngày rèn phản biện và xử lý vấn đề với dữ liệu của doanh nghiệp, ngày thứ ba giải quyết một vấn đề thật của bộ phận."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "effective-learning-entrepreneurship",
@@ -1878,7 +1878,7 @@
       "description": "Bạn sẽ tập tự học, sắp xếp thời gian và giữ tập trung. Sau đó, bạn cùng nhóm tìm hiểu một vấn đề thực tế, làm mẫu thử và sửa ý tưởng dựa trên phản hồi.",
       "status": "open",
       "category": "Học tập và phát triển nghề nghiệp",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Kết hợp trao đổi và thực hành",
       "coverImage": "assets/images/course06-cover.webp",
@@ -1887,7 +1887,7 @@
       "tracksTitle": "Vận dụng theo ngành học",
       "tracksIntro": "Chọn một vấn đề gần với ngành mình học và có thể thử giải quyết bằng những gì nhóm đang có.",
       "syllabus": {
-        "overview": "Ở buổi đầu của môn học, bạn thử những cách tự học và ôn tập, rồi chọn cách phù hợp với lịch của mình. Sang buổi thứ hai, bạn cùng nhóm tìm hiểu một vấn đề gần với ngành học, làm mẫu thử và điều chỉnh sau khi nghe phản hồi.\n\nMôn học gồm 8 tiết, mỗi tiết 45 phút, chia thành 2 buổi. Mỗi buổi có 180 phút học, chưa tính giờ nghỉ. Lớp có từ 20 đến 30 học viên, chia thành các nhóm từ 4 đến 6 người.\n\nThử nghiệm trên lớp giúp nhóm biết nên sửa gì và cần tìm hiểu thêm điều gì. Để biết giải pháp có đáp ứng nhu cầu thực tế hay không, nhóm cần thử tiếp với những người sẽ sử dụng nó. Sau khóa học, bạn có thể dùng kế hoạch cá nhân để theo dõi và duy trì cách học đã chọn.",
+        "overview": "Ở buổi đầu của môn học, bạn thử những cách tự học và ôn tập, rồi chọn cách phù hợp với lịch của mình. Sang buổi thứ hai, bạn cùng nhóm tìm hiểu một vấn đề gần với ngành học, làm mẫu thử và điều chỉnh sau khi nghe phản hồi.\n\nỞ mức ngắn, môn học gồm 2 buổi, mỗi buổi 180 phút học, chưa tính giờ nghỉ. Lớp có từ 20 đến 30 học viên, chia thành các nhóm từ 4 đến 6 người.\n\nThử nghiệm trên lớp giúp nhóm biết nên sửa gì và cần tìm hiểu thêm điều gì. Để biết giải pháp có đáp ứng nhu cầu thực tế hay không, nhóm cần thử tiếp với những người sẽ sử dụng nó. Sau khóa học, bạn có thể dùng kế hoạch cá nhân để theo dõi và duy trì cách học đã chọn.",
         "objectives": [
           "Biết tự đặt mục tiêu, theo dõi và điều chỉnh cách học của mình.",
           "Biết chọn phương pháp học dựa trên nghiên cứu và kiểm tra lại thông tin khi dùng AI.",
@@ -1966,7 +1966,7 @@
           }
         ],
         "teachingApproach": [
-          "Mỗi tiết bắt đầu bằng một phần giải thích ngắn và ví dụ. Sau đó bạn làm thử, nhận góp ý và sửa bài ngay tại lớp.",
+          "Mỗi phần học bắt đầu bằng một lời giải thích ngắn và ví dụ. Sau đó bạn làm thử, nhận góp ý và sửa bài ngay tại lớp.",
           "Bạn chọn tình huống phù hợp với ngành đang học, từ nghề kỹ thuật, dịch vụ đến văn hóa nghệ thuật và hoạt động cộng đồng.",
           "Nếu gặp được người dùng giữa hai buổi, hãy xin phép trước khi ghi nhận thông tin. Nếu dùng tình huống mô phỏng, hãy ghi rõ nguồn và lên kế hoạch kiểm tra lại với người dùng thực tế.",
           "Bạn có thể làm bài trên giấy. AI là công cụ hỗ trợ tùy chọn."
@@ -2090,7 +2090,7 @@
         {
           "id": "outline-3",
           "title": "Đề cương ba mức thời lượng",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "category": "Thông tin môn học",
           "status": "enrolled"
         },
@@ -2248,25 +2248,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Học sinh trung cấp, sinh viên cao đẳng nghề, cao đẳng và đại học hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Một buổi về cách học hiệu quả và dùng AI có kiểm chứng, một buổi tư duy khởi nghiệp từ một vấn đề thật."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Học sinh trung cấp, sinh viên cao đẳng nghề, cao đẳng và đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Hai buổi cho học tập hiệu quả và hai buổi cho tư duy khởi nghiệp, có dự án nhỏ được kiểm chứng với người dùng."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Học tập trong công việc và đổi mới trong nội bộ doanh nghiệp, ngày thứ ba thực hiện một dự án cải tiến thật."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "marketing-ban-than",
@@ -2277,7 +2277,7 @@
       "subtitle": "Chọn một cơ hội bạn thật sự muốn thử. Từ những việc đã làm, bạn sẽ tìm cách giới thiệu mình với người tuyển chọn và quyết định nên luyện thêm điều gì trong 30 ngày tới.",
       "description": "Một bài ở xưởng, một dự án trên lớp hay lần bạn đứng ra giúp nhóm hoàn thành công việc đều có thể đưa vào hồ sơ. Trong hai buổi, bạn chọn những trải nghiệm có liên quan, soạn hồ sơ cho một cơ hội cụ thể và sửa lại sau khi nghe góp ý.",
       "category": "Học tập và phát triển nghề nghiệp",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Trao đổi và thực hành tại lớp",
       "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
@@ -2286,7 +2286,7 @@
       "tracksTitle": "Chọn bài thực hành phù hợp với bạn",
       "tracksIntro": "Mỗi nhóm học viên có một bối cảnh khác nhau. Chọn cơ hội gần với việc bạn đang học hoặc muốn thử.",
       "syllabus": {
-        "overview": "Bạn có thể mang đến lớp một thông báo tuyển thực tập, lời mời tham gia dự án, thông tin tuyển học việc hoặc đơn đăng ký vào câu lạc bộ. Nếu chưa có cơ hội cụ thể, bạn có thể chọn một tình huống mô phỏng phù hợp với lứa tuổi và ngành đang tìm hiểu.\n\nBuổi đầu dành cho việc đọc yêu cầu, xem lại những gì bạn từng làm và cân nhắc một hướng đi. Sang buổi hai, bạn viết hồ sơ, tập kể về công việc mình đã làm và chuẩn bị một kế hoạch 30 ngày để thử hướng đã chọn. Môn học gồm tám tiết, mỗi tiết 45 phút. Mỗi buổi có 180 phút học, chưa tính giờ nghỉ.",
+        "overview": "Bạn có thể mang đến lớp một thông báo tuyển thực tập, lời mời tham gia dự án, thông tin tuyển học việc hoặc đơn đăng ký vào câu lạc bộ. Nếu chưa có cơ hội cụ thể, bạn có thể chọn một tình huống mô phỏng phù hợp với lứa tuổi và ngành đang tìm hiểu.\n\nBuổi đầu dành cho việc đọc yêu cầu, xem lại những gì bạn từng làm và cân nhắc một hướng đi. Sang buổi hai, bạn viết hồ sơ, tập kể về công việc mình đã làm và chuẩn bị một kế hoạch 30 ngày để thử hướng đã chọn. Ở mức ngắn, môn học gồm 2 buổi, mỗi buổi 180 phút học, chưa tính giờ nghỉ.",
         "objectives": [
           "Nhận ra một số thế mạnh qua những việc bạn đã trực tiếp thực hiện.",
           "Hiểu người xét hồ sơ cần biết gì và chọn trải nghiệm phù hợp để trình bày.",
@@ -2454,7 +2454,7 @@
         {
           "id": "outline-3",
           "title": "Đề cương ba mức thời lượng",
-          "description": "Kế hoạch 8 tiết, 16 tiết và 24 tiết theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi theo từng đối tượng, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
           "category": "Thông tin môn học",
           "status": "enrolled"
         },
@@ -2499,25 +2499,25 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Học sinh THPT, học viên trường nghề, sinh viên cao đẳng và đại học hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày",
+          "duration": "2 buổi, tương đương 1 ngày",
           "focus": "Hai buổi: chọn một cơ hội và tìm minh chứng, rồi hoàn thiện hồ sơ và lập kế hoạch 30 ngày."
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Học sinh THPT, học viên trường nghề, sinh viên cao đẳng và đại học, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày",
+          "duration": "4 buổi, tương đương 2 ngày",
           "focus": "Bốn buổi từ tìm hiểu bản thân đến hồ sơ, phỏng vấn thử và kế hoạch 30 ngày, có sửa sau góp ý."
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ doanh nghiệp",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày",
+          "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Nhân viên đại diện cho thương hiệu: giới thiệu bản thân, hồ sơ trực tuyến, chia sẻ chuyên môn, ngày thứ ba xây một chiến dịch thật."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 8 tiết. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     },
     {
       "id": "marketing-sang-tao",
@@ -2535,23 +2535,23 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Sinh viên trung cấp, cao đẳng, đại học các ngành sáng tạo hoặc người làm nghề tự do",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày"
+          "duration": "2 buổi, tương đương 1 ngày"
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Sinh viên, người làm nghề hoặc nhóm sáng tạo trong doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày"
+          "duration": "4 buổi, tương đương 2 ngày"
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ cho studio, agency, phòng thiết kế",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày"
+          "duration": "6 buổi, tương đương 3 ngày"
         }
       ],
       "status": "locked",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Thực hành trên bài tập thật",
       "lockedMessage": "Môn học đang được xây dựng nội dung. Nếu nhà trường hoặc doanh nghiệp của bạn quan tâm, hãy liên hệ giảng viên để trao đổi trước.",
@@ -2577,23 +2577,23 @@
           "id": "A",
           "name": "Mức ngắn",
           "audience": "Sinh viên cao đẳng, đại học khối kinh tế, quản trị, dệt may hoặc người đi làm",
-          "duration": "8 tiết · 2 buổi, tương đương 1 ngày"
+          "duration": "2 buổi, tương đương 1 ngày"
         },
         {
           "id": "B",
           "name": "Mức chuẩn",
           "audience": "Sinh viên, người đi làm hoặc bộ phận marketing, truyền thông của doanh nghiệp",
-          "duration": "16 tiết · 4 buổi, tương đương 2 ngày"
+          "duration": "4 buổi, tương đương 2 ngày"
         },
         {
           "id": "C",
           "name": "Mức mở rộng",
           "audience": "Đào tạo nội bộ cho doanh nghiệp sản xuất, xuất khẩu",
-          "duration": "24 tiết · 6 buổi, tương đương 3 ngày"
+          "duration": "6 buổi, tương đương 3 ngày"
         }
       ],
       "status": "locked",
-      "duration": "8 · 16 · 24 tiết",
+      "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
       "method": "Đào tạo kết hợp · Phân tích tình huống thương hiệu thật",
       "lockedMessage": "Môn học đang được xây dựng nội dung. Nếu nhà trường hoặc doanh nghiệp của bạn quan tâm, hãy liên hệ giảng viên để trao đổi trước.",
