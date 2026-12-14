@@ -713,3 +713,5 @@ p,li,small,.muted,.lead,.small,dd,figcaption,label{text-wrap:pretty}
  .btn.sm{min-height:44px}
  .crumb a{display:inline-block;padding:6px 0}
 }
+.cl-acts{gap:10px}@media(max-width:600px){.cl-acts .btn{flex:1;justify-content:center}}
+@media(max-width:600px){.cl-acts .btn{flex:1 1 100%}}
