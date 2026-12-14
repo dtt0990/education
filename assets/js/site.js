@@ -72,7 +72,7 @@ vi:{
  clLbl:'Không gian lớp học',clP:'Chọn ngành, chọn lớp để xem lịch học từng buổi, phòng học và vào nộp bài đúng lớp của bạn.',
  clS:['Dành cho học viên','Nộp bài','Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên, chọn buổi rồi tải bài lên. Bạn xem lại được bài đã nộp và điểm khi giảng viên công bố.',['Nộp file Word, PDF, PowerPoint, ảnh chụp hoặc video','Nộp lại trong thời gian mở sẽ thay bài cũ','Thông tin bài nộp chỉ giảng viên xem được'],'Vào nộp bài'],
  clT:['Dành cho giảng viên','Chấm điểm','Khu vực dành riêng cho giảng viên.','Vào trang chấm'],
- clStep1:'Chọn ngành',clStep2:'Chọn lớp',clPick:'Chọn một lớp để xem lịch học.',clLoading:'Đang tải lịch lớp',clErr:'Chưa tải được lịch lớp. Vui lòng tải lại trang.',
+ clMat:'Mở bài giảng của ngành',clMatNote:'Bài giảng mở bằng tài khoản Google đã đăng ký với giảng viên, mỗi ngành chỉ xem được bài giảng của ngành mình.',clStep1:'Chọn ngành',clStep2:'Chọn lớp',clPick:'Chọn một lớp để xem lịch học.',clLoading:'Đang tải lịch lớp',clErr:'Chưa tải được lịch lớp. Vui lòng tải lại trang.',
  clCur:'Lớp đang chọn',clRoom:'Phòng',clSize:'Sĩ số',clSess:'buổi',clB:'Buổi',clNext:n=>`Buổi ${n} bắt đầu sau`,clLive:n=>`Đang diễn ra buổi ${n}, còn`,clDone:'Lớp đã hoàn thành cả ba buổi',
  clU:['ngày','giờ','phút','giây'],clSt:{soon:'Sắp diễn ra',live:'Đang diễn ra',done:'Đã xong'},clGo:m=>`Nộp bài lớp ${m}`,clFirst:'Buổi đầu',clStudents:'học viên',
  clWd:['Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'],clNote:'Mỗi lớp có mã riêng do giảng viên cấp. Học viên chưa có tên trong danh sách lớp sẽ không vào được phần nộp bài.',
@@ -137,7 +137,7 @@ en:{
  clLbl:'Class space',clP:'Pick your major and class to see the schedule for each session, the room, and hand in work to the right class.',
  clS:['For learners','Hand in work','Sign in with the Google account you registered with the lecturer, pick the session and upload your work. You can review what you sent and see your score once it is published.',['Word, PDF, PowerPoint, photos or video','A new upload while the session is open replaces the old one','Only the lecturer can see your submission'],'Hand in work'],
  clT:['For the lecturer','Grading','This area is for the lecturer only.','Open grading'],
- clStep1:'Pick a major',clStep2:'Pick a class',clPick:'Pick a class to see its schedule.',clLoading:'Loading class schedule',clErr:'Could not load the class schedule. Please reload the page.',
+ clMat:'Open your major\'s lectures',clMatNote:'Lectures open with the Google account you registered with the lecturer. Each major can only see its own lectures.',clStep1:'Pick a major',clStep2:'Pick a class',clPick:'Pick a class to see its schedule.',clLoading:'Loading class schedule',clErr:'Could not load the class schedule. Please reload the page.',
  clCur:'Selected class',clRoom:'Room',clSize:'Class size',clSess:'sessions',clB:'Session',clNext:n=>`Session ${n} starts in`,clLive:n=>`Session ${n} is on now, ends in`,clDone:'All three sessions are complete',
  clU:['days','hrs','min','sec'],clSt:{soon:'Upcoming',live:'On now',done:'Done'},clGo:m=>`Hand in work for ${m}`,clFirst:'First session',clStudents:'learners',
  clWd:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],clNote:'Each class has its own code from the lecturer. Learners who are not on the class list cannot open the submission page.',
@@ -643,7 +643,7 @@ async function clPaint(){
    <div class="cl-meta"><span><small>${esc(t('clRoom'))}</small><b>${esc(l.phong)}</b></span><span><small>${esc(t('clSize'))}</small><b>${esc(l.siSo)}</b></span><span><small>${esc(t('clB'))}</small><b>${l.buoi.length}</b></span></div></div>
    <div class="cl-count"><small id="cdl"></small><div class="cl-digits" id="cdd"></div></div>
    <ol class="cl-sched">${l.buoi.map((b,i)=>`<li data-i="${i}"><span class="cl-bn">${esc(t('clB'))} ${i+1}</span><span class="cl-when"><b>${esc(clDate(b.ngay))}</b><span>${esc(b.gio)}</span></span><span class="cl-task">${esc(nv[i]||'')}</span><span class="cl-st"></span></li>`).join('')}</ol>
-   <a class="btn pri cl-go" href="lop/?l=${encodeURIComponent(l.ma)}">${esc(t('clGo')(l.ma))} →</a>`;keep(det);keep(cls);keep(maj);
+   <div class="row cl-acts"><a class="btn pri cl-go" href="lop/?l=${encodeURIComponent(l.ma)}">${esc(t('clGo')(l.ma))} →</a>${n.hocLieu?`<a class="btn cl-go" href="${esc(n.hocLieu)}" target="_blank" rel="noopener">${esc(t('clMat'))} ↗</a>`:''}</div>${n.hocLieu?`<p class="small muted">${esc(t('clMatNote'))}</p>`:''}`;keep(det);keep(cls);keep(maj);
   const tick=()=>{const now=Date.now(),lab=document.getElementById('cdl'),dd=document.getElementById('cdd');if(!lab)return;
    let target=null,txt=t('clDone');
    l.buoi.forEach((b,i)=>{const a=clStart(b).getTime(),z=clStart(b,1).getTime(),li=det.querySelector(`li[data-i="${i}"]`),st=now>=z?'done':now>=a?'live':'soon';li.className='is-'+st;li.querySelector('.cl-st').textContent=t('clSt')[st];

@@ -25,7 +25,7 @@ const S = {
   prev:'Trước',next:'Tiếp theo',help:'Cần hỗ trợ? Kết nối giảng viên',back:'Quay lại chương trình học',
   shLbl:'Sản phẩm AI minh họa',shTxt:'Xem các sản phẩm minh họa được làm cùng AI',shGo:'Xem sản phẩm',
   classLbl:'Lớp học',classTxt:'Xem lịch lớp, phòng học và nộp bài theo từng buổi',classBtn:'Vào lớp học',
-  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',
+  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',lectOf:'Bài giảng',
   matNote:'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.',
   matH:'Tài liệu dành cho học viên tham gia khóa học',matNone:'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.',
   count:n=>n?`${n} tài liệu`:'Không có tài liệu phù hợp với bộ lọc.',fLang:'Lọc theo ngôn ngữ tài liệu',fType:'Lọc theo loại tài liệu',
@@ -43,7 +43,7 @@ const S = {
   prev:'Previous',next:'Next',help:'Need help? Contact the lecturer',back:'Back to courses',
   shLbl:'AI showcase',shTxt:'See sample work made with AI',shGo:'View showcase',
   classLbl:'Classroom',classTxt:'See your class schedule and room, and hand in work for each session',classBtn:'Open classroom',
-  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',
+  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',lectOf:'Lectures:',
   matNote:'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.',
   matH:'Learning materials for enrolled learners',matNone:'Contact the lecturer for your class link.',
   count:n=>n?`${n} ${n===1?'resource':'resources'}`:'No resources match these filters.',fLang:'Filter by resource language',fType:'Filter by resource type',
@@ -60,7 +60,11 @@ const SECTIONS = [
 ];
 const FOLDERS = {
   'marketing-ban-than':[{code:'MKT-01',slides:'1XuYguQEihQ-JgDk9bnwS1LExYEFYmiV2',support:'1ASccLWvLj_oDRl7fGKwurRfqyhcQq60h'}],
-  'ai-tech':[{code:'AI-01',slides:'1cKxnHpGzqe81JxucsHupVPyG23g8sicd',support:'1cW2qxyItzv5aq1PY5BidUvC_3pr_eGeo'}],
+  /* Môn 01: mỗi ngành một thư mục bài giảng riêng, chia sẻ cho đúng lớp của ngành đó */
+  'ai-tech':[{code:'AI-01',support:'1cW2qxyItzv5aq1PY5BidUvC_3pr_eGeo'},
+    {code:'Âm nhạc',slides:'1PXQNUvYqDIf-S6LL1nuDVtNv5BL5PJtI'},{code:'Điện ảnh',slides:'1gSJH37SC8bI7Xbpq_ZYE5-9XaVMa7MKy'},
+    {code:'Nhiếp ảnh',slides:'17kupRLPTYijAJrWl8Y_S3HJyt6hGBv_V'},{code:'Hội họa',slides:'1SrAwtIPgmZM3WwRvk0m4L8VOatE14nkM'},
+    {code:'Thiết kế',slides:'1YOO2Yhd8uQ3LV_CxieEsYj26lvztexRF'}],
   'advanced-communication':[{code:'COMM-01',slides:'1_oUSX9WRXSsJt3WTrHyZF0hbtV_wdBlI',support:'1fuwMBgnERwPqLr9UVHPr6pbqSJZVTLvi'}],
   'presentation-negotiation':[{code:'PRES-01',slides:'1adtI4dxkJV2EuI1a_3ncWMZBlXln5tRS',support:'18UiWZvfnmcI2ZTpkporlbTKQTGQY-4aU'}],
   'critical-thinking':[{code:'CRIT-01',slides:'17nJcB6lv1O_AHRao6JTFT-KHv5zI_DQY',support:'1VCKKke518tNV7hPRp9MhNQ6Hp0YbEGnU'}],
@@ -185,7 +189,7 @@ function material(c, section) {
   const pending = section === 'slides' && c.lectureAccess?.pending === true;
   const links = pending ? [] : (FOLDERS[c.id] || []).filter(g => /^[A-Za-z0-9_-]+$/.test(g[section] || ''));
   return `<section class="glass w span12 mat"><span class="mat-ic">${icon('lock')}</span><div class="mat-txt"><h3>${esc(t('matH'))}</h3><p>${pending ? esc(c.lectureAccess.pendingMessage) : esc(t('matNote'))}</p></div>
-  <div class="row mat-act">${pending ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${esc(t('signIn'))} · ${esc(g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`}<a class="btn" href="${PAGES.contact}">${esc(t('contactL'))}</a></div></section>`;
+  <div class="row mat-act">${pending ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${links.length > 1 ? esc(t('lectOf')) + ' ' + esc(g.code) : esc(t('signIn')) + ' · ' + esc(g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`}<a class="btn" href="${PAGES.contact}">${esc(t('contactL'))}</a></div></section>`;
 }
 
 /* ---------- Tổng quan ---------- */
