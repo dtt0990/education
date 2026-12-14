@@ -735,3 +735,6 @@ document.addEventListener('submit',async e=>{if(e.target.id==='rqf'){e.preventDe
 
 render();
 }
+
+/* Trợ lý hỏi đáp */
+(()=>{const s=document.createElement("script");s.src=new URL("assets/js/chat.js?v=20261215",document.baseURI).href;s.defer=true;document.head.append(s)})();
