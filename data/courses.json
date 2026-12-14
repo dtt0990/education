@@ -329,64 +329,56 @@
             "title": "Tổng quan AI",
             "focus": "Nhận diện khả năng và giới hạn của AI.",
             "method": "Giới thiệu, minh họa, thảo luận",
-            "output": "Danh sách nhiệm vụ có thể dùng AI hỗ trợ.",
-            "duration": "45 phút"
+            "output": "Danh sách nhiệm vụ có thể dùng AI hỗ trợ."
           },
           {
             "number": 2,
             "title": "Giao nhiệm vụ cho AI",
             "focus": "Xây dựng yêu cầu và hướng dẫn phù hợp với mục tiêu.",
             "method": "Hướng dẫn và thực hành",
-            "output": "Bản mô tả nhiệm vụ và yêu cầu gửi AI.",
-            "duration": "45 phút"
+            "output": "Bản mô tả nhiệm vụ và yêu cầu gửi AI."
           },
           {
             "number": 3,
             "title": "Nghiên cứu, phát triển ý tưởng",
             "focus": "Tạo, so sánh và lựa chọn phương án sáng tạo.",
             "method": "Thực hành tình huống",
-            "output": "Các phương án và lý do lựa chọn.",
-            "duration": "45 phút"
+            "output": "Các phương án và lý do lựa chọn."
           },
           {
             "number": 4,
             "title": "Kiểm chứng và sử dụng an toàn",
             "focus": "Đối chiếu nguồn, rà soát quyền sử dụng và chỉnh sửa kết quả.",
             "method": "Phân tích tình huống",
-            "output": "Ghi chú đối chiếu và xử lý tư liệu.",
-            "duration": "45 phút"
+            "output": "Ghi chú đối chiếu và xử lý tư liệu."
           },
           {
             "number": 5,
             "title": "Sáng tạo theo chuyên ngành",
             "focus": "Tạo bản nháp sản phẩm gắn với lĩnh vực đào tạo.",
             "method": "Thực hành theo nhóm ngành",
-            "output": "Bản nháp sản phẩm.",
-            "duration": "45 phút"
+            "output": "Bản nháp sản phẩm."
           },
           {
             "number": 6,
             "title": "Biên tập và hậu kỳ",
             "focus": "Chỉnh sửa và hoàn thiện chất lượng sản phẩm.",
             "method": "Thực hành trên sản phẩm",
-            "output": "Sản phẩm đã biên tập, kèm ví dụ trước và sau chỉnh sửa.",
-            "duration": "45 phút"
+            "output": "Sản phẩm đã biên tập, kèm ví dụ trước và sau chỉnh sửa."
           },
           {
             "number": 7,
             "title": "Kết nối quy trình",
             "focus": "Xây dựng quy trình làm việc có AI hỗ trợ.",
             "method": "Thực hành quy trình",
-            "output": "Các bước thực hiện và khâu sinh viên tự quyết định.",
-            "duration": "45 phút"
+            "output": "Các bước thực hiện và khâu sinh viên tự quyết định."
           },
           {
             "number": 8,
             "title": "Mini Project",
             "focus": "Hoàn thành, trình bày và giải thích cách thực hiện sản phẩm.",
             "method": "Trình bày, phản biện, đánh giá",
-            "output": "Sản phẩm hoàn chỉnh kèm hồ sơ thực hành.",
-            "duration": "45 phút"
+            "output": "Sản phẩm hoàn chỉnh kèm hồ sơ thực hành."
           }
         ],
         "teachingApproach": [
@@ -658,11 +650,11 @@
         {
           "short": "ÂM NHẠC",
           "title": "Âm nhạc",
-          "subtitle": "Phát triển và xử lý một đoạn âm thanh có chủ đích.",
-          "task": "Hoàn thiện một đoạn âm thanh cho mục đích sử dụng cụ thể.",
-          "workflow": "Xác định mục đích → phát triển bản nháp → nghe đối chiếu → xử lý đoạn chuyển → xuất bản cuối.",
-          "product": "Đoạn âm thanh 30 đến 60 giây.",
-          "tools": "Trợ lý hội thoại, công cụ thu và chỉnh âm, CapCut. AI tạo nhạc chỉ dùng có kiểm soát.",
+          "subtitle": "Thu một bản hát 30 - 60 giây bằng chính giọng của em, có AI hỗ trợ nhạc đệm.",
+          "task": "Chọn bài, viết brief, tìm tông hợp giọng và thu một bản hát hoàn chỉnh bằng điện thoại.",
+          "workflow": "Viết brief → phân tích bài, chọn tông → dựng nhạc đệm → thu 3 lần → sửa lỗi, giữ dấu ấn, master → ghi nhận phần AI.",
+          "product": "Bản thu 30 - 60 giây (mp3) và hồ sơ thực hành 1 - 2 trang.",
+          "tools": "Gemini, ChatGPT hoặc Claude để viết brief; Moises tách giọng, đổi tông; BandLab thu âm và master. Đều dùng bản miễn phí.",
           "image": "assets/images/ai-track-vocal.webp"
         }
       ],
@@ -687,7 +679,8 @@
           "Nguồn đã đối chiếu",
           "Bản quyền và quyền riêng tư"
         ]
-      }
+      },
+      "sessionPlanNote": "Môn học gồm 3 buổi, áp dụng chung cho cả 5 ngành. Buổi 1 gồm nội dung 1 - 3, buổi 2 gồm nội dung 4 - 5, buổi 3 gồm nội dung 6 - 8."
     },
     {
       "id": "advanced-communication",

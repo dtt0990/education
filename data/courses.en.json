@@ -308,64 +308,56 @@
             "title": "AI today",
             "focus": "Recognise what AI can and cannot do.",
             "method": "Introduction, demos, discussion",
-            "output": "A list of tasks AI can help with.",
-            "duration": "45 minutes"
+            "output": "A list of tasks AI can help with."
           },
           {
             "number": 2,
             "title": "Briefing AI",
             "focus": "Write prompts and instructions that fit the goal.",
             "method": "Guided practice",
-            "output": "A task brief and the prompts sent to AI.",
-            "duration": "45 minutes"
+            "output": "A task brief and the prompts sent to AI."
           },
           {
             "number": 3,
             "title": "Research and ideas",
             "focus": "Generate, compare and choose creative options.",
             "method": "Case practice",
-            "output": "Options and the reasons for the choice.",
-            "duration": "45 minutes"
+            "output": "Options and the reasons for the choice."
           },
           {
             "number": 4,
             "title": "Verification and safe use",
             "focus": "Check sources, usage rights and correct the output.",
             "method": "Case analysis",
-            "output": "Verification notes and how materials were handled.",
-            "duration": "45 minutes"
+            "output": "Verification notes and how materials were handled."
           },
           {
             "number": 5,
             "title": "Creating in your field",
             "focus": "Draft a piece of work in your own discipline.",
             "method": "Practice by discipline",
-            "output": "A draft of the work.",
-            "duration": "45 minutes"
+            "output": "A draft of the work."
           },
           {
             "number": 6,
             "title": "Editing and post-production",
             "focus": "Edit and raise the quality of the work.",
             "method": "Practice on your own work",
-            "output": "Edited work with a before and after example.",
-            "duration": "45 minutes"
+            "output": "Edited work with a before and after example."
           },
           {
             "number": 7,
             "title": "Connecting the workflow",
             "focus": "Build a workflow with AI support.",
             "method": "Workflow practice",
-            "output": "The steps taken and the decisions you made yourself.",
-            "duration": "45 minutes"
+            "output": "The steps taken and the decisions you made yourself."
           },
           {
             "number": 8,
             "title": "Mini Project",
             "focus": "Finish, present and explain how the work was made.",
             "method": "Presentation, critique, assessment",
-            "output": "Finished work with a practice portfolio.",
-            "duration": "45 minutes"
+            "output": "Finished work with a practice portfolio."
           }
         ],
         "teachingApproach": [
@@ -516,11 +508,11 @@
         {
           "short": "MUSIC",
           "title": "Music",
-          "subtitle": "Develop and shape an audio piece with intent.",
-          "task": "Finish an audio piece for a specific use.",
-          "workflow": "Set the purpose → develop a draft → listen and compare → fix transitions → export.",
-          "product": "A 30 to 60 second audio piece.",
-          "tools": "Conversational assistant, recording and audio editing tools, CapCut. AI music only under control.",
+          "subtitle": "Record a 30 - 60 second vocal in your own voice, with AI help on the backing track.",
+          "task": "Pick a song, write a brief, find a key that suits your voice and record a finished take on your phone.",
+          "workflow": "Write the brief → study the song, pick the key → build the backing track → record 3 takes → fix errors, keep your character, master → credit the AI.",
+          "product": "A 30 - 60 second recording (mp3) and a 1 - 2 page practice portfolio.",
+          "tools": "Gemini, ChatGPT or Claude for the brief; Moises to split vocals and change key; BandLab to record and master. All on free plans.",
           "image": "assets/images/ai-track-vocal.webp"
         }
       ],
@@ -631,7 +623,8 @@
           "Sources checked",
           "Copyright and privacy"
         ]
-      }
+      },
+      "sessionPlanNote": "The course runs over three sessions, the same for all five disciplines. Session 1 covers topics 1 - 3, session 2 covers topics 4 - 5 and session 3 covers topics 6 - 8."
     },
     "advanced-communication": {
       "title": "Advanced Communication Skills",
