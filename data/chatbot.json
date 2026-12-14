@@ -1,0 +1,1042 @@
+{
+  "ghiChu": "Kho câu hỏi của chatbot. Mỗi mục: q là các cách hỏi (tiếng Việt có dấu hoặc không dấu đều được), a là câu trả lời, act là nút bấm [nhãn, đường dẫn]. Thông tin về môn học và lịch lớp chatbot tự đọc từ courses.json và lop-hoc.json, không cần ghi ở đây.",
+  "lienHe": {
+    "phone": "0986164209",
+    "phoneText": "0986 164 209",
+    "zalo": "https://zalo.me/0986164209",
+    "email": "tuanthanhdoanphd@gmail.com",
+    "gio": "9:00 - 17:00"
+  },
+  "faq": [
+    {
+      "id": "chao",
+      "topic": "chat",
+      "q": [
+        "xin chào",
+        "chào thầy",
+        "hello",
+        "hi",
+        "chào bạn",
+        "alo",
+        "có ai không",
+        "chào ad"
+      ],
+      "a": "Chào bạn, mình là trợ lý tự động của cổng học tập THANH ĐOÀN. Mình trả lời nhanh về các môn học, lịch lớp, cách nộp bài và cách học riêng cùng giảng viên. Bạn muốn hỏi gì?",
+      "en": {
+        "q": [
+          "hello",
+          "hi there",
+          "good morning",
+          "hey"
+        ],
+        "a": "Hi, I am the automatic assistant of the THANH ĐOÀN learning portal. I can help with courses, class schedules, submissions and private lessons. What would you like to know?"
+      }
+    },
+    {
+      "id": "ban-la-ai",
+      "topic": "chat",
+      "q": [
+        "bạn là ai",
+        "bạn là người hay máy",
+        "đây là chatbot à",
+        "có phải thầy trả lời không",
+        "bạn là AI à"
+      ],
+      "a": "Mình là trợ lý tự động, trả lời dựa trên thông tin có sẵn trên web. Mình không phải giảng viên. Câu nào mình chưa chắc, mình sẽ gửi bạn tới thầy Thanh qua Zalo hoặc điện thoại.",
+      "en": {
+        "q": [
+          "who are you",
+          "are you a bot",
+          "is this a real person"
+        ],
+        "a": "I am an automatic assistant that answers from the information on this website. I am not the lecturer. When I am not sure, I will point you to Mr Thanh on Zalo or by phone."
+      }
+    },
+    {
+      "id": "cam-on",
+      "topic": "chat",
+      "q": [
+        "cảm ơn",
+        "cám ơn",
+        "thanks",
+        "ok cảm ơn",
+        "cảm ơn bạn nhiều",
+        "tks"
+      ],
+      "a": "Không có gì ạ. Bạn cần thêm gì cứ hỏi mình nhé.",
+      "en": {
+        "q": [
+          "thank you",
+          "thanks a lot",
+          "thanks"
+        ],
+        "a": "You are welcome. Ask me anything else you need."
+      }
+    },
+    {
+      "id": "tam-biet",
+      "topic": "chat",
+      "q": [
+        "tạm biệt",
+        "bye",
+        "hẹn gặp lại",
+        "chào nhé"
+      ],
+      "a": "Chúc bạn học tốt. Hẹn gặp lại bạn!",
+      "en": {
+        "q": [
+          "bye",
+          "goodbye",
+          "see you"
+        ],
+        "a": "Good luck with your studies. See you!"
+      }
+    },
+    {
+      "id": "giang-vien",
+      "topic": "gv",
+      "q": [
+        "thầy là ai",
+        "giảng viên là ai",
+        "giới thiệu giảng viên",
+        "thầy thanh là ai",
+        "kinh nghiệm của thầy",
+        "thầy dạy ở đâu",
+        "thầy làm nghề gì",
+        "ai dạy môn này",
+        "ai là giảng viên",
+        "người dạy là ai",
+        "giảng viên môn này là ai"
+      ],
+      "a": "Thầy Đoàn Tuấn Thanh là giảng viên thỉnh giảng về marketing và truyền thông thương hiệu, có hơn 15 năm kinh nghiệm: 8 năm bán lẻ B2C, từng là Trưởng bộ phận Marketing tại các siêu thị Co.opmart, và 7 năm B2B về thương hiệu, truyền thông, sự kiện và triển lãm quốc tế.",
+      "act": [
+        [
+          "Giới thiệu giảng viên",
+          "gioi-thieu.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "who is the lecturer",
+          "about the teacher",
+          "lecturer experience"
+        ],
+        "a": "Đoàn Tuấn Thanh is a visiting lecturer in marketing and brand communications with more than 15 years of experience: 8 years in B2C retail, including Head of Marketing at Co.opmart supermarkets, and 7 years in B2B branding, communications, events and international trade fairs.",
+        "act": [
+          [
+            "About the lecturer",
+            "gioi-thieu.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truong",
+      "topic": "gv",
+      "q": [
+        "thầy dạy những trường nào",
+        "đơn vị hợp tác",
+        "trường đối tác",
+        "đã dạy ở trường nào"
+      ],
+      "a": "Thầy đã và đang giảng dạy tại các trường như Cao đẳng Văn hóa Nghệ thuật TP.HCM, Cao đẳng Kinh tế Kỹ thuật TP.HCM, Đại học Mở TP.HCM và Đại học Văn Lang. Danh sách đầy đủ có ở trang Giới thiệu.",
+      "act": [
+        [
+          "Xem trang Giới thiệu",
+          "gioi-thieu.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "which schools",
+          "partner schools",
+          "where do you teach"
+        ],
+        "a": "He teaches at schools such as Ho Chi Minh City College of Culture and Arts, HCMC College of Economics and Technology, Ho Chi Minh City Open University and Van Lang University. The full list is on the About page.",
+        "act": [
+          [
+            "About page",
+            "gioi-thieu.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cac-mon",
+      "topic": "mon",
+      "q": [
+        "có những môn nào",
+        "danh sách môn học",
+        "thầy dạy môn gì",
+        "các khóa học",
+        "chương trình học gồm gì",
+        "có khóa nào",
+        "dạy những gì"
+      ],
+      "a": "@COURSES",
+      "act": [
+        [
+          "Xem chương trình học",
+          "chuong-trinh.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "what courses",
+          "list of courses",
+          "what do you teach"
+        ],
+        "a": "@COURSES",
+        "act": [
+          [
+            "See all courses",
+            "chuong-trinh.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chon-mon",
+      "topic": "mon",
+      "q": [
+        "nên học môn nào",
+        "môn nào phù hợp với em",
+        "tư vấn chọn môn",
+        "em là sinh viên nên học gì",
+        "người đi làm nên học gì"
+      ],
+      "a": "Tùy bạn đang ở đâu: học sinh THPT hợp với môn 7 (marketing bản thân) và môn 1 (ứng dụng AI); sinh viên cao đẳng, đại học hợp với các môn kỹ năng 2 đến 6; người đi làm thường chọn giao tiếp, thuyết trình đàm phán hoặc phản biện. Trang Chương trình học có ô \"Bạn là ai?\" để lọc môn hợp với bạn.",
+      "act": [
+        [
+          "Lọc môn theo đối tượng",
+          "chuong-trinh.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "which course should i take",
+          "recommend a course"
+        ],
+        "a": "It depends on where you are: high school students suit course 7 (personal marketing) and course 1 (using AI); college students suit skills courses 2 to 6; working people often choose communication, presentation and negotiation, or critical thinking. The Courses page has a \"Who are you?\" filter.",
+        "act": [
+          [
+            "Filter courses",
+            "chuong-trinh.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ba-muc",
+      "topic": "mon",
+      "q": [
+        "mức ngắn mức chuẩn mức mở rộng",
+        "ba mức thời lượng",
+        "học 1 ngày 2 ngày 3 ngày",
+        "2 buổi 4 buổi 6 buổi khác gì nhau",
+        "mức nào phù hợp"
+      ],
+      "a": "Mỗi môn có ba mức: mức ngắn 2 buổi (1 ngày) để nắm các ý cốt lõi; mức chuẩn 4 buổi (2 ngày) có thời gian luyện lại và một mini project; mức mở rộng 6 buổi (3 ngày) dành cho doanh nghiệp, có một ngày làm trọn một dự án thật của đơn vị.",
+      "act": [
+        [
+          "Xem chương trình học",
+          "chuong-trinh.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "short standard extended",
+          "three formats",
+          "1 day 2 days 3 days"
+        ],
+        "a": "Each course comes in three lengths: short, 2 sessions (1 day) for the core ideas; standard, 4 sessions (2 days) with practice time and a mini project; extended, 6 sessions (3 days) for companies, with one full day on a real project.",
+        "act": [
+          [
+            "See courses",
+            "chuong-trinh.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mon-khoa",
+      "topic": "mon",
+      "q": [
+        "môn tạm khóa là sao",
+        "khi nào mở môn 8",
+        "khi nào mở môn 9",
+        "môn bị khóa",
+        "tại sao không xem được môn"
+      ],
+      "a": "Môn đang \"tạm khóa\" là môn đã có ý tưởng và đề cương sơ bộ, đang được hoàn thiện. Khi môn mở, trang môn học sẽ có đầy đủ đề cương và tài liệu. Nếu đơn vị của bạn quan tâm sớm, cứ nhắn thầy để trao đổi.",
+      "act": [
+        [
+          "Nhắn Zalo cho thầy",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "locked course",
+          "when will course 8 open"
+        ],
+        "a": "A locked course has a draft outline and is still being prepared. Once it opens, its page will show the full syllabus and materials. If your organisation is interested early, message the lecturer.",
+        "act": [
+          [
+            "Message on Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hoc-rieng",
+      "topic": "dk",
+      "q": [
+        "học riêng",
+        "học kèm 1 1",
+        "muốn học riêng với thầy",
+        "học online được không",
+        "học nhóm nhỏ",
+        "cá nhân đăng ký học thế nào",
+        "em muốn học thầy",
+        "dạy kèm"
+      ],
+      "a": "Các khóa chủ yếu tổ chức theo đặt hàng của nhà trường và doanh nghiệp. Nếu bạn muốn học riêng: mỗi nhóm tối đa 3 người, học online hoặc trực tiếp, hiệu quả nhất là kèm 1:1. Bạn nhắn Zalo cho thầy để trao đổi nội dung và lịch học.",
+      "act": [
+        [
+          "Nhắn Zalo cho thầy",
+          "@ZALO"
+        ],
+        [
+          "Soạn tin đăng ký",
+          "lien-he.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "private lessons",
+          "one to one",
+          "can i learn online",
+          "study privately"
+        ],
+        "a": "Courses are mainly run for schools and companies. For private lessons: groups of up to 3 people, online or in person, and 1:1 works best. Message the lecturer on Zalo to agree on content and schedule.",
+        "act": [
+          [
+            "Message on Zalo",
+            "@ZALO"
+          ],
+          [
+            "Write a request",
+            "lien-he.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hoc-phi",
+      "topic": "dk",
+      "q": [
+        "học phí bao nhiêu",
+        "giá khóa học",
+        "chi phí",
+        "bao nhiêu tiền",
+        "phí học",
+        "có mất phí không",
+        "giá"
+      ],
+      "a": "Học phí phụ thuộc hình thức học (lớp của trường, đào tạo doanh nghiệp hay học riêng), số người và thời lượng, nên thầy báo trực tiếp cho từng trường hợp. Bạn nhắn Zalo kèm môn muốn học và số người, thầy sẽ phản hồi.",
+      "act": [
+        [
+          "Hỏi học phí qua Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "how much",
+          "price",
+          "fee",
+          "cost"
+        ],
+        "a": "Fees depend on the format (school class, company training or private lessons), group size and length, so the lecturer quotes each case directly. Message him on Zalo with the course and number of people.",
+        "act": [
+          [
+            "Ask on Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "moi-giang",
+      "topic": "dk",
+      "q": [
+        "mời thầy giảng dạy",
+        "trường muốn mời thầy",
+        "doanh nghiệp đào tạo nội bộ",
+        "đặt khóa cho công ty",
+        "hợp tác đào tạo",
+        "thuê giảng viên"
+      ],
+      "a": "Nhà trường hoặc doanh nghiệp chọn môn và mức 1, 2 hoặc 3 ngày. Giáo trình được điều chỉnh theo đối tượng và mục tiêu của đơn vị. Trang Liên hệ có mẫu soạn sẵn để gửi đề nghị nhanh.",
+      "act": [
+        [
+          "Gửi đề nghị hợp tác",
+          "lien-he.html"
+        ],
+        [
+          "Nhắn Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "invite the lecturer",
+          "company training",
+          "in house training",
+          "partnership"
+        ],
+        "a": "Schools and companies pick a course and a 1, 2 or 3 day format. The content is adapted to the learners and goals of your organisation. The Contact page has a ready template to send a request.",
+        "act": [
+          [
+            "Send a request",
+            "lien-he.html"
+          ],
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "giao-trinh-rieng",
+      "topic": "dk",
+      "q": [
+        "làm giáo trình riêng",
+        "thiết kế khóa học theo yêu cầu",
+        "không có môn em cần",
+        "dạy chủ đề khác được không",
+        "xây dựng chương trình riêng"
+      ],
+      "a": "Được bạn nhé. Thầy nhận xây dựng giáo trình riêng theo yêu cầu của đơn vị. Bạn mô tả đối tượng, mục tiêu và thời lượng mong muốn ở trang Liên hệ hoặc nhắn Zalo.",
+      "act": [
+        [
+          "Gửi yêu cầu",
+          "lien-he.html"
+        ],
+        [
+          "Nhắn Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "custom course",
+          "tailored training",
+          "different topic"
+        ],
+        "a": "Yes. The lecturer builds custom curricula on request. Describe your learners, goals and preferred length on the Contact page or on Zalo.",
+        "act": [
+          [
+            "Send a request",
+            "lien-he.html"
+          ],
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "chung-nhan",
+      "topic": "dk",
+      "q": [
+        "có chứng chỉ không",
+        "có giấy chứng nhận không",
+        "học xong có bằng không",
+        "certificate"
+      ],
+      "a": "Với lớp của nhà trường, kết quả và chứng nhận do trường cấp theo quy định của trường. Với học riêng hoặc đào tạo doanh nghiệp, bạn hỏi thầy trực tiếp để thống nhất.",
+      "act": [
+        [
+          "Hỏi thầy qua Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "certificate",
+          "do i get a certificate"
+        ],
+        "a": "For school classes, results and certificates are issued by the school under its own rules. For private or company training, agree this directly with the lecturer.",
+        "act": [
+          [
+            "Ask on Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lien-he",
+      "topic": "lh",
+      "q": [
+        "liên hệ thầy",
+        "số điện thoại",
+        "zalo của thầy",
+        "email thầy",
+        "gặp thầy",
+        "nói chuyện với thầy",
+        "cách liên hệ",
+        "gọi thầy"
+      ],
+      "a": "@CONTACT",
+      "en": {
+        "q": [
+          "contact",
+          "phone number",
+          "email",
+          "talk to the lecturer"
+        ],
+        "a": "@CONTACT"
+      }
+    },
+    {
+      "id": "gio-lam",
+      "topic": "lh",
+      "q": [
+        "mấy giờ liên hệ được",
+        "giờ làm việc",
+        "thầy trả lời khi nào",
+        "tối nhắn được không",
+        "cuối tuần liên hệ được không"
+      ],
+      "a": "Thầy nhận cuộc gọi và trả lời tin nhắn trong khung 9:00 - 17:00. Ngoài giờ, bạn cứ nhắn Zalo, thầy sẽ trả lời sớm nhất có thể.",
+      "act": [
+        [
+          "Nhắn Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "office hours",
+          "when can i call"
+        ],
+        "a": "The lecturer takes calls and replies to messages between 9:00 and 17:00. Outside those hours, leave a Zalo message and he will reply as soon as he can.",
+        "act": [
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "lop-hoc",
+      "topic": "lop",
+      "q": [
+        "trang lớp học",
+        "lớp học ở đâu",
+        "xem lịch lớp",
+        "lịch học",
+        "chọn ngành chọn lớp",
+        "lớp em học phòng nào",
+        "lịch lớp"
+      ],
+      "a": "Trang Lớp học cho bạn chọn ngành rồi chọn lớp để xem lịch từng buổi, phòng học, việc cần làm và nút nộp bài đúng lớp. Bạn có thể hỏi mình luôn, ví dụ \"lịch lớp K31C\".",
+      "act": [
+        [
+          "Mở trang Lớp học",
+          "lop-hoc.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "classroom page",
+          "class schedule",
+          "which room"
+        ],
+        "a": "The Classroom page lets you pick your major and class to see each session, the room, what to do and the right submission button. You can also ask me, for example \"K31C schedule\".",
+        "act": [
+          [
+            "Open Classroom",
+            "lop-hoc.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nop-bai",
+      "topic": "lop",
+      "q": [
+        "nộp bài ở đâu",
+        "nộp bài thế nào",
+        "cách nộp bài",
+        "nộp mini project",
+        "upload bài",
+        "gửi bài cho thầy",
+        "nộp file"
+      ],
+      "a": "Bạn vào trang Lớp học, chọn đúng ngành và lớp, bấm nút nộp bài rồi đăng nhập bằng tài khoản Google đã đăng ký đầu khóa. Mỗi lần nộp gồm tệp bài (Word, PDF, PowerPoint, ảnh, mp3 hoặc video) và vài câu trả lời ngắn bắt buộc. Môn 01 không nộp ở buổi 1; nộp lần 1 ở buổi 2, lần 2 là sản phẩm cuối ở buổi 3.",
+      "act": [
+        [
+          "Mở trang Lớp học",
+          "lop-hoc.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "how to submit",
+          "where to submit",
+          "upload my work"
+        ],
+        "a": "Go to the Classroom page, pick your major and class, press the submit button and sign in with the Google account you registered at the start. Each submission has your file (Word, PDF, PowerPoint, photo, mp3 or video) plus a few required short answers. Course 01 has no submission in session 1; submission 1 is in session 2 and the final product in session 3.",
+        "act": [
+          [
+            "Open Classroom",
+            "lop-hoc.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nop-lai",
+      "topic": "lop",
+      "q": [
+        "nộp lại được không",
+        "nộp nhầm file",
+        "sửa bài đã nộp",
+        "nộp sai"
+      ],
+      "a": "Trong thời gian buổi đó còn mở, bạn nộp lại là bài mới thay bài cũ. Khi buổi đã đóng thì không nộp lại được, bạn báo thầy trực tiếp.",
+      "act": [
+        [
+          "Mở trang Lớp học",
+          "lop-hoc.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "resubmit",
+          "wrong file"
+        ],
+        "a": "While the session is open, a new upload replaces the old one. Once it closes you cannot resubmit; tell the lecturer directly.",
+        "act": [
+          [
+            "Open Classroom",
+            "lop-hoc.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "khong-dang-nhap",
+      "topic": "lop",
+      "q": [
+        "không đăng nhập được",
+        "báo không có tên trong lớp",
+        "không vào được trang nộp bài",
+        "lỗi đăng nhập",
+        "sai tài khoản google",
+        "không có trong danh sách"
+      ],
+      "a": "Thường là do bạn đăng nhập bằng một tài khoản Google khác với tài khoản đã đăng ký đầu khóa. Bạn thử đăng xuất rồi chọn đúng tài khoản. Nếu vẫn không được, nhắn thầy kèm họ tên, lớp và email bạn dùng.",
+      "act": [
+        [
+          "Nhắn Zalo cho thầy",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "cannot sign in",
+          "not on the class list",
+          "login error"
+        ],
+        "a": "Usually you signed in with a different Google account from the one you registered. Sign out and pick the right account. If it still fails, message the lecturer with your name, class and email.",
+        "act": [
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "khong-co-may",
+      "topic": "lop",
+      "q": [
+        "không có máy tính",
+        "không có điện thoại nộp bài",
+        "viết giấy được không",
+        "nộp bản giấy"
+      ],
+      "a": "Không sao, bạn viết bài ra giấy. Giảng viên sẽ chụp lại và đưa vào thư mục của bạn, bài vẫn được chấm như bình thường.",
+      "en": {
+        "q": [
+          "no laptop",
+          "paper submission"
+        ],
+        "a": "No problem, write your work on paper. The lecturer will photograph it and add it to your folder, and it will be graded as usual."
+      }
+    },
+    {
+      "id": "dang-ky-dau-khoa",
+      "topic": "lop",
+      "q": [
+        "quét mã qr",
+        "đăng ký vào lớp",
+        "đăng ký email đầu khóa",
+        "form đăng ký lớp",
+        "chưa đăng ký email"
+      ],
+      "a": "Đầu buổi 1, giảng viên chiếu mã QR để cả lớp đăng ký: đăng nhập Google, điền họ tên, chọn lớp. Sau buổi học, tài khoản đó mở được bài giảng của ngành và nộp được bài. Nếu bạn vắng buổi 1, nhắn thầy để được thêm vào.",
+      "act": [
+        [
+          "Nhắn Zalo cho thầy",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "qr code",
+          "register for class"
+        ],
+        "a": "At the start of session 1 the lecturer shows a QR code: sign in with Google, enter your name and class. After class that account can open your major's lectures and submit work. If you missed session 1, message the lecturer.",
+        "act": [
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bai-giang",
+      "topic": "lop",
+      "q": [
+        "xem bài giảng ở đâu",
+        "slide bài giảng",
+        "tải slide",
+        "không mở được bài giảng",
+        "xin slide",
+        "file bài giảng",
+        "tài liệu học"
+      ],
+      "a": "Bài giảng chỉ mở cho học viên đã đăng ký, bằng đúng tài khoản Google đó, và mỗi ngành chỉ xem bài giảng của ngành mình. Bài giảng để xem trực tuyến, không tải về. Nếu bạn đã đăng ký mà vẫn không mở được, nhắn thầy kèm email bạn dùng.",
+      "act": [
+        [
+          "Mở trang Lớp học",
+          "lop-hoc.html"
+        ],
+        [
+          "Nhắn Zalo",
+          "@ZALO"
+        ]
+      ],
+      "en": {
+        "q": [
+          "lecture slides",
+          "cannot open lectures",
+          "download slides"
+        ],
+        "a": "Lectures open only to registered learners, with that same Google account, and each major sees only its own lectures. They are view only. If you registered and still cannot open them, message the lecturer with your email.",
+        "act": [
+          [
+            "Open Classroom",
+            "lop-hoc.html"
+          ],
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tai-lieu-tk",
+      "topic": "lop",
+      "q": [
+        "tài liệu tham khảo",
+        "sách đọc thêm",
+        "tài liệu miễn phí",
+        "đọc thêm ở đâu"
+      ],
+      "a": "Mỗi môn có trang Tài liệu tham khảo gồm nguồn công khai, miễn phí, ưu tiên tiếng Việt, kèm một tài liệu do giảng viên biên soạn. Bạn hỏi tên môn, mình gửi đúng trang.",
+      "act": [
+        [
+          "Xem chương trình học",
+          "chuong-trinh.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "references",
+          "further reading",
+          "free materials"
+        ],
+        "a": "Each course has a References page with free public sources, Vietnamese first, plus one document written by the lecturer. Tell me the course and I will send the right page.",
+        "act": [
+          [
+            "See courses",
+            "chuong-trinh.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "danh-gia",
+      "topic": "lop",
+      "q": [
+        "chấm điểm thế nào",
+        "tiêu chí chấm",
+        "đánh giá ra sao",
+        "rubric",
+        "điểm mini project tính sao"
+      ],
+      "a": "Mỗi môn có tiêu chí đánh giá ghi rõ trong đề cương, phần \"Đánh giá kết quả\". Với môn 01, Mini Project chấm theo sáu tiêu chí, tổng 10 điểm; mỗi bạn nộp sản phẩm riêng dù học theo nhóm.",
+      "act": [
+        [
+          "Đề cương môn 01",
+          "mon-hoc/ai-tech/de-cuong.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "grading criteria",
+          "how is it graded",
+          "rubric"
+        ],
+        "a": "Each course lists its assessment in the syllabus under \"Assessment\". For course 01 the Mini Project uses six criteria totalling 10 points; everyone submits their own product even when working in groups.",
+        "act": [
+          [
+            "Course 01 syllabus",
+            "mon-hoc/ai-tech/de-cuong.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nhay-cam-diem",
+      "topic": "kin",
+      "q": [
+        "điểm của em bao nhiêu",
+        "xem điểm",
+        "phúc khảo",
+        "khiếu nại điểm",
+        "sao em bị điểm thấp",
+        "sửa điểm",
+        "em được mấy điểm"
+      ],
+      "a": "Điểm là thông tin riêng của từng bạn nên mình không trả lời ở đây. Điểm được công bố trên trang Lớp học sau khi giảng viên duyệt. Nếu bạn cần trao đổi về điểm, nhắn trực tiếp thầy nhé.",
+      "act": [
+        [
+          "Nhắn Zalo cho thầy",
+          "@ZALO"
+        ]
+      ],
+      "handoff": true,
+      "en": {
+        "q": [
+          "my score",
+          "grade appeal",
+          "why low score"
+        ],
+        "a": "Scores are personal, so I do not answer them here. They appear on the Classroom page once the lecturer approves them. To discuss a score, message the lecturer directly.",
+        "act": [
+          [
+            "Zalo",
+            "@ZALO"
+          ]
+        ],
+        "handoff": true
+      }
+    },
+    {
+      "id": "nhay-cam-thi",
+      "topic": "kin",
+      "q": [
+        "đề thi",
+        "đáp án",
+        "ngân hàng câu hỏi",
+        "câu hỏi thi",
+        "đề thi cuối kỳ",
+        "cho em xin đề",
+        "thi gì"
+      ],
+      "a": "Bài thi do nhà trường tổ chức và đề thi không được chia sẻ trước. Cách ôn tốt nhất là xem lại bài giảng, đề cương và làm lại Mini Project của mình.",
+      "act": [
+        [
+          "Xem đề cương môn 01",
+          "mon-hoc/ai-tech/de-cuong.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "exam questions",
+          "answer key",
+          "final exam"
+        ],
+        "a": "Exams are run by the school and questions are not shared in advance. The best preparation is to review the lectures, the syllabus and your own Mini Project.",
+        "act": [
+          [
+            "Course 01 syllabus",
+            "mon-hoc/ai-tech/de-cuong.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "san-pham-ai",
+      "topic": "web",
+      "q": [
+        "sản phẩm ai",
+        "video làm bằng ai",
+        "ví dụ sản phẩm ai",
+        "showcase",
+        "xem mẫu ai làm"
+      ],
+      "a": "Trang Sản phẩm AI minh họa có hình ảnh, video và nội dung làm cùng AI để bạn tham khảo cách làm và chất lượng có thể đạt được.",
+      "act": [
+        [
+          "Xem sản phẩm AI",
+          "san-pham-ai.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "ai showcase",
+          "ai examples"
+        ],
+        "a": "The AI Showcase page has images, videos and content made with AI so you can see the approach and the quality you can reach.",
+        "act": [
+          [
+            "Open the showcase",
+            "san-pham-ai.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blog",
+      "topic": "web",
+      "q": [
+        "blog",
+        "bài viết mới",
+        "đọc bài viết",
+        "tin mới",
+        "kiến thức hay"
+      ],
+      "a": "Blog có bài mới mỗi tuần về AI trong công việc, kỹ năng nghề nghiệp, marketing thương hiệu và marketing xanh.",
+      "act": [
+        [
+          "Đọc Blog",
+          "blog/"
+        ]
+      ],
+      "en": {
+        "q": [
+          "blog",
+          "articles",
+          "news"
+        ],
+        "a": "The blog has new posts every week on AI at work, career skills, brand marketing and green marketing.",
+        "act": [
+          [
+            "Read the blog",
+            "blog/"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ngon-ngu",
+      "topic": "web",
+      "q": [
+        "chuyển tiếng anh",
+        "có tiếng anh không",
+        "english"
+      ],
+      "a": "Web có hai ngôn ngữ. Bạn bấm nút VI/EN ở thanh trên cùng để chuyển.",
+      "en": {
+        "q": [
+          "switch to vietnamese",
+          "change language"
+        ],
+        "a": "The site is bilingual. Use the VI/EN button in the top bar to switch."
+      }
+    },
+    {
+      "id": "nen-sang",
+      "topic": "web",
+      "q": [
+        "nền sáng",
+        "đổi màu nền",
+        "chữ khó đọc",
+        "giao diện tối"
+      ],
+      "a": "Bạn bấm nút hình mặt trời ở thanh trên cùng để chuyển sang nền sáng, bấm lần nữa để về nền tối.",
+      "en": {
+        "q": [
+          "light mode",
+          "dark mode"
+        ],
+        "a": "Press the sun button in the top bar for light mode, and again to go back to dark."
+      }
+    },
+    {
+      "id": "ai-cong-cu",
+      "topic": "kt",
+      "q": [
+        "nên dùng ai nào",
+        "công cụ ai miễn phí",
+        "chatgpt hay gemini",
+        "dùng ai gì để học",
+        "ai miễn phí tốt nhất"
+      ],
+      "a": "Trong môn 01, thầy dạy công cụ miễn phí và ổn định trước, như Gemini, ChatGPT, Claude bản miễn phí, rồi mới giới thiệu bản trả phí và nói rõ bản trả phí làm tốt hơn ở đâu. Công cụ cụ thể cho từng ngành có trong đề cương môn 01.",
+      "act": [
+        [
+          "Đề cương môn 01",
+          "mon-hoc/ai-tech/de-cuong.html"
+        ]
+      ],
+      "en": {
+        "q": [
+          "which ai tool",
+          "free ai tools",
+          "chatgpt or gemini"
+        ],
+        "a": "In course 01 the lecturer starts with stable free tools such as Gemini, ChatGPT and Claude's free plans, then introduces paid versions and what they do better. The tools for each major are in the course 01 syllabus.",
+        "act": [
+          [
+            "Course 01 syllabus",
+            "mon-hoc/ai-tech/de-cuong.html"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ai-dao-van",
+      "topic": "kt",
+      "q": [
+        "dùng ai làm bài có bị trừ điểm không",
+        "dùng ai có được không",
+        "ai làm hộ bài",
+        "chép ai"
+      ],
+      "a": "Được dùng AI, nhưng bạn phải ghi rõ AI hỗ trợ bước nào và phần nào do bạn tự quyết. Bài chỉ chép nguyên kết quả của AI, không có dấu ấn riêng, sẽ khó đạt điểm cao vì tiêu chí chấm coi trọng cách bạn giao việc, kiểm chứng và chỉnh sửa.",
+      "en": {
+        "q": [
+          "can i use ai",
+          "is ai cheating"
+        ],
+        "a": "You may use AI, but state which steps it helped with and which parts you decided yourself. Work that just copies AI output with no personal touch will score low, since the criteria value how you brief, check and refine."
+      }
+    }
+  ]
+}
