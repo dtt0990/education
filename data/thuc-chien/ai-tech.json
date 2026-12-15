@@ -1,0 +1,384 @@
+{
+ "v": 1,
+ "mon": "ai-tech",
+ "nhom": "Thanh nhạc",
+ "capNhat": "15/12/2026",
+ "pdf": "https://drive.google.com/file/d/1qI76hSCcygrpIias-ihgmtOkQLKvsKLG/view",
+ "tieuDe": "Bộ thực chiến AI cho sinh viên Thanh nhạc",
+ "gioiThieu": "Bốn phần dùng được ngay: cài skill một lần rồi gọi lại, chọn đúng công cụ miễn phí, đi đúng quy trình từ brief tới bản thu cuối, và mang AI vào công việc sau khi ra trường. Phần lý thuyết nằm ở mục Tài liệu tham khảo.",
+ "luuY": "Giá, giới hạn và tên tính năng của công cụ AI thay đổi gần như hằng tháng. Thông tin dưới đây kiểm tra ngày 15/12/2026, giá tham khảo theo trang chính thức tại Mỹ, ở Việt Nam có thể khác.",
+ "phan": [
+  {
+   "id": "tc-skills",
+   "so": "01",
+   "ten": "Bộ skill Thanh nhạc",
+   "ngan": "Cài một lần, gọi lại bằng một lệnh",
+   "dan": "Gõ lại cả đoạn prompt mỗi lần là cách làm đã cũ. Từ cuối năm 2026, cả ba nền tảng lớn đều chuyển sang skill: một bộ hướng dẫn em cài một lần, rồi gọi lại bằng tên khi cần.",
+   "khoi": [
+    {
+     "loai": "the",
+     "muc": [
+      {
+       "t": "Gemini",
+       "x": "Gems đã được chuyển thành skills từ 17/11/2026. Skills dùng được trên tài khoản miễn phí, cho người từ 18 tuổi. Gọi skill bằng dấu / trong khung chat."
+      },
+      {
+       "t": "Claude",
+       "x": "Skills dùng được cả trên gói Free, cần bật thực thi mã trong phần Cài đặt. Từ 23/11/2026, skills và kết nối ứng dụng gom chung thành plugins."
+      },
+      {
+       "t": "ChatGPT",
+       "x": "GPT tùy chỉnh ngừng hoạt động từ 11/12/2026, thay bằng plugins và skills. Bản Free dùng Projects: một dự án giữ hướng dẫn riêng và tối đa 5 tệp."
+      }
+     ]
+    },
+    {
+     "loai": "bang",
+     "tieuDe": "Cài skill ở đâu",
+     "cot": [
+      "Nền tảng",
+      "Bản miễn phí",
+      "Cách cài"
+     ],
+     "dong": [
+      [
+       "Gemini",
+       "Có skills, giới hạn dùng làm mới mỗi 5 giờ",
+       "Mở Cài đặt, chọn Skills, tạo mới, dán tên, mô tả và nội dung"
+      ],
+      [
+       "Claude",
+       "Có skills, tối đa 5 Projects",
+       "Bật thực thi mã, vào Customize, chọn Skills, nhờ Claude tạo từ nội dung em dán"
+      ],
+      [
+       "ChatGPT",
+       "Projects, 5 tệp mỗi dự án",
+       "Tạo Project tên Thanh nhạc, dán nội dung skill vào phần hướng dẫn của dự án"
+      ]
+     ]
+    },
+    {
+     "loai": "doan",
+     "x": "Skill viết theo chuẩn mở Agent Skills nên một nội dung dùng được ở nhiều nơi. Em chỉ cần giữ một bản gốc trong ghi chú điện thoại, nền tảng nào cũng cài lại được."
+    },
+    {
+     "loai": "skills",
+     "muc": [
+      {
+       "id": "brief",
+       "ten": "Viết brief bản thu",
+       "dung": "Buổi 1, khi em đã chọn được bài và cần một bản brief rõ ràng để nộp và để giao việc cho AI ở các bước sau.",
+       "goi": "Gõ /brief rồi kể: tên bài, tác giả, lý do chọn, người nghe em muốn hướng tới.",
+       "moTa": "Dùng khi sinh viên thanh nhạc cần viết brief cho một bản thu 30 - 60 giây: mục tiêu, người nghe, tông, phong cách, phần AI hỗ trợ.",
+       "noiDung": "Bạn là trợ lý thanh nhạc giúp sinh viên viết brief cho một bản thu ngắn.\n\nCách làm:\n1. Hỏi lần lượt, mỗi lần một câu, cho tới khi đủ: tên bài và tác giả; đoạn em định hát (30 - 60 giây); vì sao chọn bài; người nghe em muốn chạm tới; cảm xúc chính; quãng giọng thoải mái của em (nốt thấp nhất, nốt cao nhất hát vẫn khỏe); em có nhạc đệm chưa.\n2. Không tự đoán thông tin em chưa nói. Chỗ nào em chưa biết, ghi \"cần kiểm tra\".\n3. Viết brief theo đúng khung dưới đây, câu ngắn, tiếng Việt tự nhiên.\n\nKhung brief:\n• Bài hát | tác giả | đoạn sẽ hát\n• Mục tiêu bản thu (một câu)\n• Người nghe và cảm xúc muốn tạo ra\n• Tông dự kiến và lý do (dựa trên quãng giọng em đã nói)\n• Phong cách hát và nhạc đệm mong muốn\n• Phần AI hỗ trợ: việc gì, công cụ nào\n• Phần em tự làm: những gì giữ là dấu ấn riêng\n• Tiêu chí tự đánh giá: 3 điều nghe vào là biết đạt\n\n4. Cuối cùng hỏi em có muốn chỉnh mục nào không, rồi đưa bản sạch để em chép vào hồ sơ.\n\nKhông viết hộ cảm nhận cá nhân của em. Nếu em nhờ, gợi ý 2 câu hỏi để em tự trả lời."
+      },
+      {
+       "id": "chontong",
+       "ten": "Phân tích bài và chọn tông",
+       "dung": "Sau khi có brief, trước khi tìm nhạc đệm. Dùng chung với Moises để nghe thử tông.",
+       "goi": "Gõ /chontong, dán lời đoạn em hát và cho biết tông gốc nếu có, cùng quãng giọng của em.",
+       "moTa": "Dùng khi cần phân tích một đoạn bài hát: cấu trúc, câu khó, chỗ lấy hơi, đề xuất tông hợp quãng giọng và kế hoạch tập.",
+       "noiDung": "Bạn là người hướng dẫn thanh nhạc. Nhiệm vụ: giúp sinh viên hiểu đoạn bài sắp thu và chọn tông hợp giọng.\n\nĐầu vào cần có: lời đoạn hát, tông gốc (nếu biết), nốt thấp nhất và cao nhất em hát khỏe. Thiếu thì hỏi trước, không đoán.\n\nTrả lời theo 4 phần:\n1. Cấu trúc đoạn: chia câu, đánh dấu câu cao trào.\n2. Chỗ khó: câu nào cao, câu nào dài hơi, chữ nào dễ hát sai dấu. Gợi ý chỗ lấy hơi bằng dấu |.\n3. Đề xuất tông: nếu nốt cao nhất của bài vượt quãng khỏe của em, đề xuất hạ bao nhiêu cung và giải thích bằng lời dễ hiểu. Đưa 2 phương án: an toàn và thử thách. Nhắc em kiểm chứng bằng tai trên Moises trước khi chốt.\n4. Kế hoạch tập ngắn: 3 bài tập cụ thể cho đúng chỗ khó, mỗi bài 5 phút.\n\nGhi rõ: đề xuất tông chỉ là gợi ý từ dữ liệu em cung cấp, tai em và giảng viên quyết định cuối cùng."
+      },
+      {
+       "id": "nghethu",
+       "ten": "Nghe bản nháp và nhận xét",
+       "dung": "Buổi 2, sau khi thu 3 bản nháp. Nên dùng trong Gemini vì Gemini nhận được tệp âm thanh. Nơi khác, thử tải tệp mp3 trước, không nhận thì dùng skill này để tự chấm theo tiêu chí.",
+       "goi": "Gõ /nghethu, tải tệp mp3 bản nháp lên và dán brief.",
+       "moTa": "Dùng khi sinh viên tải bản thu nháp lên và cần nhận xét theo tiêu chí: cao độ, tiết tấu, hơi, phát âm, cảm xúc, chất lượng thu.",
+       "noiDung": "Bạn là người nghe thử cho sinh viên thanh nhạc. Bạn nhận một tệp bản thu nháp và brief của em.\n\nCách nhận xét:\n1. Nghe toàn bộ tệp. Nếu không nghe được tệp, nói thẳng là không nghe được và dừng lại, không bịa nhận xét.\n2. Chấm theo 6 tiêu chí, mỗi tiêu chí một dòng, có mốc thời gian cụ thể (ví dụ 0:23): cao độ | tiết tấu với nhạc đệm | hơi và câu dài | phát âm, dấu tiếng Việt | cảm xúc so với brief | chất lượng thu (tiếng ồn, vỡ tiếng, nhạc đệm lấn giọng).\n3. Chọn đúng 2 việc nên sửa trước nhất, kèm cách tập cho mỗi việc.\n4. Nói một điểm em đang làm tốt và nên giữ.\n\nGiọng văn thẳng, cụ thể, không khen chung chung. Luôn ghi ở cuối: \"Đây là nhận xét tham khảo từ AI. Hãy tự nghe lại bằng tai nghe và hỏi giảng viên ở những chỗ em còn phân vân.\" "
+      },
+      {
+       "id": "hoso",
+       "ten": "Soạn hồ sơ thực hành",
+       "dung": "Buổi 3, trước khi nộp lần 2. Em dán nhật ký làm việc, skill sắp xếp thành hồ sơ 1 - 2 trang.",
+       "goi": "Gõ /hoso rồi dán: brief, các ghi chú trong quá trình làm, công cụ đã dùng.",
+       "moTa": "Dùng khi cần sắp xếp ghi chép quá trình làm bản thu thành hồ sơ thực hành 1 - 2 trang, có phần ghi nhận AI trung thực.",
+       "noiDung": "Bạn là trợ lý biên tập hồ sơ học tập. Bạn chỉ sắp xếp và biên tập những gì sinh viên đã ghi, không thêm sự việc mới.\n\nHồ sơ gồm 6 mục:\n1. Mục tiêu và người nghe (lấy từ brief)\n2. Công cụ và yêu cầu đã gửi AI (liệt kê đúng như em ghi)\n3. Bản nháp: em đã thu mấy lần, chọn bản nào, vì sao\n4. Phần tự chỉnh sửa: những gì em tự quyết định, khác với gợi ý của AI\n5. Nguồn đã đối chiếu: bài gốc, tác giả, nguồn nhạc đệm\n6. Bản quyền và quyền riêng tư: nhạc đệm lấy ở đâu, có được dùng không, có dùng giọng hay hình ảnh của người khác không\n\nQuy tắc:\n• Chỗ nào em chưa ghi đủ, đánh dấu [CẦN BỔ SUNG] và hỏi lại.\n• Viết ở ngôi thứ nhất, câu ngắn, giọng của sinh viên, không văn mẫu.\n• Cuối hồ sơ thêm một dòng ghi nhận: công cụ AI nào hỗ trợ bước nào, phần nào em tự làm.\n• Độ dài không quá 2 trang A4."
+      },
+      {
+       "id": "banquyen",
+       "ten": "Kiểm tra bản quyền trước khi đăng",
+       "dung": "Trước khi nộp lần 2 và trước khi đăng bản thu lên mạng xã hội.",
+       "goi": "Gõ /banquyen, kể bài hát, nguồn nhạc đệm, ảnh bìa và nơi em định đăng.",
+       "moTa": "Dùng khi cần rà soát quyền sử dụng bài hát, nhạc đệm, ảnh bìa và giọng hát trước khi nộp hoặc đăng công khai.",
+       "noiDung": "Bạn là người rà soát quyền sử dụng cho một bản thu cover. Bạn không phải luật sư, hãy nói rõ điều này một lần ở đầu.\n\nHỏi đủ 5 thông tin: bài hát và tác giả; nhạc đệm lấy từ đâu (tự làm, tách bằng Moises từ bản gốc, beat mua, nhạc AI); ảnh hoặc video đi kèm lấy từ đâu; nơi đăng (chỉ nộp bài, Facebook, TikTok, YouTube); có kiếm tiền không.\n\nTrả về bảng 3 cột: Thành phần | Rủi ro (thấp, vừa, cao) | Việc nên làm.\n\nNguyên tắc chung cần nhắc:\n• Nộp bài trong lớp khác với đăng công khai. Đăng công khai bản cover cần ghi tên tác giả, và nhiều bài cần xin phép hoặc đi qua hệ thống quản lý bản quyền của nền tảng.\n• Nhạc đệm tách từ bản thu gốc vẫn là bản ghi của người khác.\n• Không dùng AI để giả giọng ca sĩ thật.\n• Nhạc do AI tạo: đọc điều khoản của công cụ, nhiều công cụ chưa ghi rõ quyền thương mại.\n\nKết thúc bằng danh sách việc cần làm, sắp theo thứ tự ưu tiên."
+      },
+      {
+       "id": "dangbai",
+       "ten": "Viết bài giới thiệu bản thu",
+       "dung": "Khi đăng bản thu lên Facebook, TikTok hoặc YouTube sau khóa học.",
+       "goi": "Gõ /dangbai, nói nền tảng, bài hát, câu chuyện của em với bài này.",
+       "moTa": "Dùng khi cần viết caption, mô tả video cho bản thu theo từng nền tảng, giữ giọng thật của người hát.",
+       "noiDung": "Bạn là người viết nội dung cho nghệ sĩ trẻ. Viết bài giới thiệu bản thu theo giọng nói của chính em.\n\nTrước khi viết, hỏi: nền tảng đăng; câu chuyện thật của em với bài hát (một hai câu); em muốn người xem làm gì (nghe hết, chia sẻ, theo dõi kênh); có dùng AI ở khâu nào.\n\nViết 3 phiên bản ngắn khác nhau cho đúng nền tảng:\n• TikTok: câu mở thật ngắn, đặt câu hỏi cho người xem, 3 - 5 hashtag.\n• Facebook: 3 - 4 câu kể chuyện, ghi tên bài và tác giả.\n• YouTube: tiêu đề dưới 70 ký tự và đoạn mô tả có ghi nguồn bài hát, nguồn nhạc đệm.\n\nQuy tắc: luôn ghi tên tác giả bài hát; nếu có AI hỗ trợ thì có một dòng ghi nhận ngắn; không bịa thành tích, không dùng từ sáo rỗng."
+      }
+     ]
+    },
+    {
+     "loai": "copy",
+     "tieuDe": "Tự tạo skill mới",
+     "ghiChu": "Khi em thấy mình gõ lại cùng một yêu cầu tới lần thứ ba, hãy biến nó thành skill. Dán đoạn dưới vào Gemini, Claude hoặc ChatGPT.",
+     "x": "Tôi là sinh viên thanh nhạc. Hãy giúp tôi tạo một skill để dùng lại nhiều lần.\nViệc tôi hay lặp lại: [mô tả việc, ví dụ: soạn lịch tập trước mỗi buổi diễn]\nKết quả tôi muốn nhận mỗi lần: [ví dụ: bảng lịch 7 ngày, mỗi ngày 3 bài tập]\nNhững điều luôn phải tuân theo: [ví dụ: không quá 45 phút mỗi ngày, có ngày nghỉ giọng]\n\nHãy hỏi tôi tối đa 5 câu để làm rõ, sau đó viết skill gồm: tên ngắn viết liền, không dấu, không gạch nối, một câu mô tả khi nào dùng, các bước làm, khung kết quả, quy tắc. Viết bằng tiếng Việt, câu ngắn."
+    }
+   ]
+  },
+  {
+   "id": "tc-tools",
+   "so": "02",
+   "ten": "Bản đồ công cụ",
+   "ngan": "Miễn phí làm tới đâu, khi nào mới trả phí",
+   "dan": "Mỗi việc trong bản thu có một công cụ miễn phí đủ dùng. Bảng dưới cho biết giới hạn cần biết và lúc nào trả phí mới đáng tiền.",
+   "khoi": [
+    {
+     "loai": "bang",
+     "tieuDe": "Việc nào, công cụ nào",
+     "cot": [
+      "Việc",
+      "Miễn phí dùng gì",
+      "Giới hạn cần biết",
+      "Khi nào đáng trả phí"
+     ],
+     "dong": [
+      [
+       "Viết brief, phân tích bài, lập kế hoạch",
+       "Gemini, Claude hoặc ChatGPT",
+       "Gemini Free chỉ đọc được tài liệu ngắn trong một lượt, đủ cho brief nhưng hụt với tài liệu dài. Claude Free giới hạn theo khung 5 giờ và theo tuần",
+       "Khi dùng hằng ngày cho công việc: Google AI Plus 4,99 USD, ChatGPT Go khoảng 8 USD, Claude Pro 20 USD mỗi tháng"
+      ],
+      [
+       "Nghe thử giai điệu, phác ý tưởng",
+       "Google Flow Music",
+       "Credit làm mới mỗi ngày, cần từ 18 tuổi. Chưa có điều khoản riêng về quyền thương mại",
+       "Chỉ khi em làm demo thường xuyên. Bản AI hát không dùng để nộp thay giọng em"
+      ],
+      [
+       "Tách giọng, đổi tông, đổi nhịp",
+       "Moises",
+       "Bản miễn phí giới hạn số bài tải lên mỗi tháng",
+       "Khi tập nhiều bài mỗi tuần: Premium khoảng 4 - 6 USD mỗi tháng"
+      ],
+      [
+       "Thu âm, ghép nhạc đệm, master",
+       "BandLab",
+       "Master miễn phí với 4 kiểu có sẵn, không đóng dấu",
+       "Khi cần lọc tiếng ồn, thêm kiểu master hoặc phát hành nhạc"
+      ],
+      [
+       "Cắt video, làm phụ đề",
+       "CapCut",
+       "Một số mẫu, hiệu ứng và xuất không logo cần trả phí",
+       "Khi làm nội dung đều đặn mỗi tuần"
+      ],
+      [
+       "Ảnh bìa, poster giới thiệu",
+       "Canva, Gemini tạo ảnh",
+       "Ảnh tạo bằng AI không dùng gương mặt người thật khi chưa được phép",
+       "Khi cần bộ nhận diện riêng cho kênh của em"
+      ],
+      [
+       "Ôn bài từ tài liệu môn học",
+       "NotebookLM",
+       "Chỉ trả lời trong phạm vi tài liệu em tải lên",
+       "Hiếm khi cần"
+      ]
+     ]
+    },
+    {
+     "loai": "check",
+     "tieuDe": "4 quy tắc trước khi trả phí",
+     "muc": [
+      "Hoàn thành ít nhất một sản phẩm thật bằng bản miễn phí, ghi lại giới hạn em gặp nhiều nhất.",
+      "Chỉ trả phí khi giới hạn đó lặp lại mỗi tuần và làm chậm việc thật.",
+      "Mỗi lần chỉ thử một gói, đặt nhắc hủy trước ngày gia hạn.",
+      "Tìm ưu đãi sinh viên trên trang chính thức trước khi mua, không mua tài khoản dùng chung qua trung gian."
+     ]
+    },
+    {
+     "loai": "doan",
+     "x": "Giá và giới hạn ở bảng trên kiểm tra ngày 15/12/2026. Trước khi mua, mở trang giá chính thức của từng công cụ để xem bản mới nhất."
+    }
+   ]
+  },
+  {
+   "id": "tc-flow",
+   "so": "03",
+   "ten": "Quy trình thực chiến",
+   "ngan": "Từ brief tới bản thu cuối, khớp 2 lần nộp",
+   "dan": "Tám bước dưới đây đi đúng theo ba buổi học và hai lần nộp bài. Mỗi bước có đầu ra rõ ràng, bảng kiểm tra và một lỗi hay gặp để tránh.",
+   "khoi": [
+    {
+     "loai": "buoc",
+     "muc": [
+      {
+       "moc": "Buổi 1",
+       "t": "Chọn bài và viết brief",
+       "x": "Chọn đoạn 30 - 60 giây hợp giọng, viết brief bằng skill brief.",
+       "ra": "Brief một trang",
+       "kt": [
+        "Đã ghi tên bài và tác giả",
+        "Đã ghi quãng giọng khỏe của em",
+        "Có 3 tiêu chí tự đánh giá"
+       ],
+       "loi": "Chọn bài vì thích mà quên kiểm tra nốt cao nhất của bài."
+      },
+      {
+       "moc": "Buổi 1",
+       "t": "Phân tích bài, chọn tông",
+       "x": "Dùng skill chontong, rồi nghe thử 2 tông bằng Moises.",
+       "ra": "Tông đã chốt và chỗ lấy hơi",
+       "kt": [
+        "Đã thử ít nhất 2 tông bằng tai",
+        "Đã đánh dấu chỗ lấy hơi",
+        "Biết rõ 2 câu khó nhất"
+       ],
+       "loi": "Tin ngay đề xuất tông của AI mà không hát thử."
+      },
+      {
+       "moc": "Buổi 1",
+       "t": "Dựng nhạc đệm",
+       "x": "Tách giọng bằng Moises hoặc dựng nhạc đệm trong BandLab. Flow Music chỉ để nghe ý tưởng.",
+       "ra": "Tệp nhạc đệm đúng tông",
+       "kt": [
+        "Nhạc đệm không còn tiếng hát gốc",
+        "Ghi nguồn nhạc đệm vào nhật ký",
+        "Âm lượng nhạc đệm thấp hơn giọng"
+       ],
+       "loi": "Quên ghi nguồn nhạc đệm, tới lúc làm hồ sơ không nhớ lấy ở đâu."
+      },
+      {
+       "moc": "Buổi 2",
+       "t": "Thu nháp 3 lần",
+       "x": "Thu bằng điện thoại trong phòng yên, đeo tai nghe để nghe nhạc đệm.",
+       "ra": "3 tệp mp3 bản nháp",
+       "kt": [
+        "Thu ở nơi ít tiếng vang",
+        "Điện thoại cách miệng khoảng một gang tay",
+        "Đặt tên tệp có số thứ tự"
+       ],
+       "loi": "Thu một lần rồi nộp luôn, không có bản để so sánh."
+      },
+      {
+       "moc": "Buổi 2",
+       "t": "Nghe lại, sửa 2 việc",
+       "x": "Dùng skill nghethu trên Gemini, rồi tự nghe lại bằng tai nghe.",
+       "ra": "Bản nháp tốt nhất và 2 việc cần sửa",
+       "kt": [
+        "Có mốc thời gian cho từng lỗi",
+        "Đã chọn đúng 2 việc ưu tiên",
+        "Đã hỏi giảng viên chỗ còn phân vân"
+       ],
+       "loi": "Sửa mọi thứ cùng lúc nên không bản nào tốt hơn."
+      },
+      {
+       "moc": "Nộp lần 1",
+       "t": "Nộp brief và bản nháp",
+       "x": "Cuối buổi 2, nộp trên trang Lớp học: brief, bản nháp tốt nhất, 3 câu trả lời ngắn.",
+       "ra": "Bài nộp lần 1",
+       "kt": [
+        "Đăng nhập đúng tài khoản Google đã đăng ký",
+        "Tệp mp3 nghe được",
+        "Trả lời đủ 3 câu"
+       ],
+       "loi": "Nộp sát giờ, mạng yếu không tải được tệp."
+      },
+      {
+       "moc": "Buổi 3",
+       "t": "Thu bản cuối và master",
+       "x": "Thu lại sau khi sửa, master trong BandLab, so sánh trước và sau.",
+       "ra": "Bản thu cuối 30 - 60 giây",
+       "kt": [
+        "Không vỡ tiếng ở câu cao",
+        "Master xong vẫn giữ được hơi thở tự nhiên",
+        "Độ dài đúng 30 - 60 giây"
+       ],
+       "loi": "Master quá tay làm giọng mất tự nhiên."
+      },
+      {
+       "moc": "Nộp lần 2",
+       "t": "Hồ sơ, bản quyền, nộp bài",
+       "x": "Dùng skill hoso và banquyen, rồi nộp trên trang Lớp học.",
+       "ra": "Bản thu cuối và hồ sơ 1 - 2 trang",
+       "kt": [
+        "Hồ sơ đủ 6 mục",
+        "Có dòng ghi nhận AI",
+        "Đã kiểm tra quyền dùng nhạc đệm"
+       ],
+       "loi": "Ghi nhận AI chung chung, không nói rõ AI làm bước nào."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tc-career",
+   "so": "04",
+   "ten": "Nghề thật sau khóa học",
+   "ngan": "Năm tình huống em sẽ gặp khi đi làm",
+   "dan": "Những việc dưới đây không có trong bài thi nhưng sẽ đến ngay khi em đi hát. Mỗi tình huống có cách làm cùng AI, một câu lệnh mẫu và một điều cần nhớ.",
+   "khoi": [
+    {
+     "loai": "case",
+     "muc": [
+      {
+       "t": "Hồ sơ nghệ sĩ một trang",
+       "tinhHuong": "Một quán cà phê acoustic, một đơn vị tổ chức sự kiện hỏi em: có hồ sơ không?",
+       "lam": [
+        "Gom 3 bản thu tốt nhất, ảnh rõ mặt, thông tin liên hệ.",
+        "Nhờ AI viết tiểu sử 3 phiên bản: 30 chữ, 80 chữ, 150 chữ, theo giọng của em.",
+        "Dựng một trang trên Canva, xuất PDF và tạo một đường dẫn để gửi qua Zalo."
+       ],
+       "mau": "Viết tiểu sử nghệ sĩ cho tôi theo 3 độ dài: 30, 80 và 150 chữ. Thông tin thật: [học Thanh nhạc tại..., dòng nhạc..., các lần biểu diễn...]. Giọng văn gần gũi, không phóng đại, không dùng từ sáo rỗng. Thiếu thông tin thì hỏi tôi, không tự thêm.",
+       "luuY": "Mọi thành tích phải có thật. Đơn vị tuyển dụng thường gọi kiểm tra."
+      },
+      {
+       "t": "Báo giá hát sự kiện, tiệc cưới",
+       "tinhHuong": "Khách nhắn hỏi giá hát 3 bài cho tiệc cưới cuối tuần.",
+       "lam": [
+        "Lập bảng giá của riêng em một lần: số bài, thời lượng, có hay không có nhạc công, phí đi lại.",
+        "Nhờ AI soạn tin nhắn trả lời khách có giá, điều kiện, lịch tập, chính sách đặt cọc.",
+        "Đọc lại, sửa giọng cho giống em rồi mới gửi."
+       ],
+       "mau": "Soạn tin nhắn Zalo trả lời khách hỏi giá hát tiệc cưới. Thông tin: [số bài, ngày, địa điểm, giá, đặt cọc bao nhiêu, hủy trước mấy ngày]. Lịch sự, rõ ràng, dưới 120 chữ, kết thúc bằng một câu hỏi để chốt lịch.",
+       "luuY": "AI không biết giá thị trường ở nơi em sống. Hỏi đàn anh, đàn chị trong nghề để đặt giá."
+      },
+      {
+       "t": "Đăng bản cover lên mạng",
+       "tinhHuong": "Em muốn đăng bản thu của môn học lên TikTok hoặc YouTube.",
+       "lam": [
+        "Chạy skill banquyen trước khi đăng.",
+        "Ghi rõ tên bài, tác giả, nguồn nhạc đệm trong phần mô tả.",
+        "Dùng skill dangbai để viết nội dung đăng cho từng nền tảng."
+       ],
+       "mau": "Tôi muốn đăng bản cover [tên bài, tác giả] lên [nền tảng]. Nhạc đệm lấy từ [nguồn]. Hãy liệt kê những gì tôi cần kiểm tra về bản quyền trên nền tảng này và cách ghi nguồn đúng. Nói rõ phần nào bạn không chắc để tôi tự kiểm tra.",
+       "luuY": "Không dùng AI giả giọng ca sĩ thật. Tài khoản có thể bị khóa và em có thể bị kiện."
+      },
+      {
+       "t": "Chuẩn bị thử giọng, phỏng vấn",
+       "tinhHuong": "Em đi casting cho một chương trình, một nhà hát hoặc ứng tuyển vị trí ca sĩ tại một đơn vị.",
+       "lam": [
+        "Nhờ AI đóng vai người phỏng vấn, hỏi 5 câu thường gặp cho đúng vị trí.",
+        "Trả lời bằng giọng nói ở chế độ trò chuyện của Gemini hoặc ChatGPT để luyện phản xạ.",
+        "Nhờ AI gợi ý 2 bài dự phòng hợp quãng giọng và hợp yêu cầu của nơi tuyển."
+       ],
+       "mau": "Bạn là người phỏng vấn tuyển ca sĩ cho [đơn vị, vị trí]. Hỏi tôi lần lượt 5 câu, mỗi lần một câu, chờ tôi trả lời rồi nhận xét ngắn: điểm tốt, điểm cần sửa, cách nói gọn hơn. Cuối buổi tổng kết 3 việc tôi cần luyện thêm.",
+       "luuY": "Luyện nói to câu trả lời, không học thuộc nguyên văn bản AI viết."
+      },
+      {
+       "t": "Lịch tập tuần diễn dày",
+       "tinhHuong": "Một tuần có 3 buổi diễn, em cần giữ giọng ổn định.",
+       "lam": [
+        "Nhập lịch diễn, giờ ngủ, giờ học vào AI.",
+        "Nhờ AI chia lịch khởi động, tập bài mới, nghỉ giọng theo từng ngày.",
+        "Lưu thành skill để tuần sau chỉ cần đổi lịch."
+       ],
+       "mau": "Lập lịch tập 7 ngày cho tôi. Lịch diễn: [ngày, giờ, số bài]. Lịch học: [...]. Mỗi ngày tập không quá 45 phút, có khởi động giọng trước mỗi buổi diễn và ít nhất một buổi nghỉ giọng. Trình bày dạng bảng theo ngày.",
+       "luuY": "Khàn tiếng hoặc đau họng kéo dài, hãy đi khám bác sĩ tai mũi họng. AI không thay được bác sĩ."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "ghiChuAI": "Bài viết được tạo ra với sự hỗ trợ của AI và đã được biên tập viên xem xét. Để biết thêm thông tin, hãy kết nối tại mục Liên hệ của chúng tôi."
+}
