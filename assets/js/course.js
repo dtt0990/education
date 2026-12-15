@@ -25,7 +25,7 @@ const S = {
   prev:'Trước',next:'Tiếp theo',help:'Cần hỗ trợ? Kết nối giảng viên',back:'Quay lại chương trình học',
   shLbl:'Sản phẩm AI minh họa',shTxt:'Xem các sản phẩm minh họa được làm cùng AI',shGo:'Xem sản phẩm',
   classLbl:'Lớp học',classTxt:'Xem lịch lớp, phòng học và nộp bài theo từng buổi',classBtn:'Vào lớp học',
-  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',lectOf:'Bài giảng',
+  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',lectOf:'Bài giảng',forClass:'Dành cho học viên của lớp',openFolder:'Mở trong thư mục học liệu',accOut:'Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để mở học liệu của lớp mình.',accNone:e=>`Tài khoản ${e} chưa có trong danh sách lớp học môn này. Nếu bạn đã đăng ký, hãy đăng nhập đúng tài khoản hoặc liên hệ giảng viên.`,accWho:e=>`Đang đăng nhập: ${e}`,accGv:'Quyền giảng viên: xem được toàn bộ học liệu.',signOut:'Đăng xuất',accErr:'Chưa mở được đăng nhập Google, bạn thử tải lại trang hoặc liên hệ giảng viên.',accSv:l=>`Lớp ${l}`,gvView:'Bạn đang xem môn này với quyền giảng viên. Học viên vẫn thấy trang tạm khóa.',
   matNote:'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.',
   matH:'Tài liệu dành cho học viên tham gia khóa học',matNone:'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.',
   count:n=>n?`${n} tài liệu`:'Không có tài liệu phù hợp với bộ lọc.',fLang:'Lọc theo ngôn ngữ tài liệu',fType:'Lọc theo loại tài liệu',
@@ -43,7 +43,7 @@ const S = {
   prev:'Previous',next:'Next',help:'Need help? Contact the lecturer',back:'Back to courses',
   shLbl:'AI showcase',shTxt:'See sample work made with AI',shGo:'View showcase',
   classLbl:'Classroom',classTxt:'See your class schedule and room, and hand in work for each session',classBtn:'Open classroom',
-  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',lectOf:'Lectures:',
+  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',lectOf:'Lectures:',forClass:'For learners in the class',openFolder:'Open in the class folder',accOut:'Sign in with the Google Account you registered with the lecturer to open your class materials.',accNone:e=>`${e} is not on the class list for this course. If you registered, sign in with that account or contact the lecturer.`,accWho:e=>`Signed in: ${e}`,accGv:'Lecturer access: all materials are open.',signOut:'Sign out',accErr:'Google sign-in could not start. Reload the page or contact the lecturer.',accSv:l=>`Class ${l}`,gvView:'You are viewing this course as the lecturer. Learners still see the locked page.',
   matNote:'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.',
   matH:'Learning materials for enrolled learners',matNone:'Contact the lecturer for your class link.',
   count:n=>n?`${n} ${n===1?'resource':'resources'}`:'No resources match these filters.',fLang:'Filter by resource language',fType:'Filter by resource type',
@@ -71,6 +71,68 @@ const FOLDERS = {
   'effective-learning-entrepreneurship':[{code:'LEARN-01',slides:'1fLtx-itgAJ65AkY3yyxQVQtPDc050Ht0',support:'19VRUM9NyOA5fkuJt55Gc5_KU3vKr8Chu'}],
   'teamwork':[{code:'TEAM-PILOT',slides:'140nGjR1xFefs5lL24MlmrP9KH2uNYPDJ',support:'1t8hVFnTqgTlxtAma0Y7CflBlUfHhjOpc'}]
 };
+/* ---------- Quyền xem học liệu theo lớp, ngành, môn ----------
+   Danh sách lớp nằm ở data/quyen-hoc.json dưới dạng mã băm email, không lộ email.
+   Khóa thật vẫn là quyền chia sẻ thư mục Drive cho đúng email học viên. */
+const ACC_KEY = 'td_acc', ACC_API = 'https://script.google.com/macros/s/AKfycbwEhLP9_tz-QulcEzy7q68RAhMGl62lfUnj_LFegStlFpyTDvdo3o1vphrey_v1KdhOjw/exec';
+const NGANH_FOLDER = {'thanh-nhac':'Âm nhạc','am-nhac':'Âm nhạc','dien-anh':'Điện ảnh','nhiep-anh':'Nhiếp ảnh','hoi-hoa':'Hội họa','thiet-ke':'Thiết kế'};
+let ROSTER = {gv: [], lop: {}, sv: {}}, ACC = null, CUR = null;
+try { ACC = JSON.parse(localStorage.getItem(ACC_KEY)); if (!ACC || !ACC.h || ACC.exp < Date.now()) ACC = null; } catch (_) { ACC = null; }
+async function loadRoster() {
+  try { const r = await fetch(new URL('data/quyen-hoc.json', document.baseURI), {cache: 'no-cache'}); if (r.ok) { const j = await r.json(); ROSTER = {salt: j.salt || '', gv: j.gv || [], lop: j.lop || {}, sv: j.sv || {}}; } } catch (_) {}
+}
+async function hashEmail(e) {
+  const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode((ROSTER.salt || '') + String(e).trim().toLowerCase()));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('').slice(0, 32);
+}
+function access(c) {
+  if (!ACC) return {st: 'out'};
+  if (ROSTER.gv.includes(ACC.h)) return {st: 'ok', gv: true};
+  const lops = (ROSTER.sv[ACC.h] || []).filter(l => ROSTER.lop[l] && (ROSTER.lop[l].mon || []).includes(c.id));
+  if (!lops.length) return {st: 'none'};
+  return {st: 'ok', lops, nganh: new Set(lops.map(l => NGANH_FOLDER[ROSTER.lop[l].nganh] || ROSTER.lop[l].nganh))};
+}
+const supportFolder = c => (FOLDERS[c.id] || []).find(g => g.support)?.support || '';
+function accBar(A) {
+  if (!ACC) return '';
+  const who = A.gv ? t('accGv') : A.lops ? A.lops.map(l => t('accSv')(l)).join(', ') : '';
+  return `<p class="acc small"><span>${esc(t('accWho')(ACC.email))}${who ? ' · ' + esc(who) : ''}</span> <button type="button" class="acc-out" data-signout>${esc(t('signOut'))}</button></p>`;
+}
+let gsiState = 0;
+function loadGsi() {
+  if (window.google?.accounts?.id) return Promise.resolve();
+  return new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://accounts.google.com/gsi/client'; s.async = true; s.onload = res; s.onerror = rej; document.head.append(s); });
+}
+async function clientId() {
+  const k = 'td_gcid', c = store.get(k); if (c) return c;
+  const r = await fetch(ACC_API + '?a=cfg'), j = await r.json();
+  if (j && j.clientId) store.set(k, j.clientId);
+  return j && j.clientId;
+}
+function decodeJwt(tok) {
+  const b = tok.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+  return JSON.parse(decodeURIComponent([...atob(b + '='.repeat((4 - b.length % 4) % 4))].map(ch => '%' + ch.charCodeAt(0).toString(16).padStart(2, '0')).join('')));
+}
+async function mountGsi() {
+  const box = $('#gsiBtn'); if (!box) return;
+  try {
+    const id = await clientId(); if (!id) throw new Error('cfg');
+    await loadGsi();
+    if (gsiState !== 1) {
+      google.accounts.id.initialize({client_id: id, ux_mode: 'popup', auto_select: false, callback: async r => {
+        try {
+          const p = decodeJwt(r.credential); if (!p.email || p.email_verified === false) throw new Error('email');
+          ACC = {h: await hashEmail(p.email), email: p.email, exp: Date.now() + 30 * 864e5};
+          store.set(ACC_KEY, JSON.stringify(ACC));
+          const y = scrollY; render(); scrollTo(0, y);
+        } catch (_) { box.insertAdjacentHTML('afterend', `<p class="small muted">${esc(t('accErr'))}</p>`); }
+      }});
+      gsiState = 1;
+    }
+    google.accounts.id.renderButton(box, {theme: isLight() ? 'outline' : 'filled_black', size: 'large', shape: 'pill', text: 'signin_with', locale: locale === 'en' ? 'en' : 'vi', width: Math.min(300, box.clientWidth || 280)});
+  } catch (_) { box.innerHTML = `<span class="small muted">${esc(t('accErr'))}</span>`; }
+}
+
 /* Môn có phần nộp bài trực tuyến */
 const CLASSROOM = ['ai-tech'];
 
@@ -187,14 +249,27 @@ function bullets(items) {
 }
 function material(c, section) {
   const pending = section === 'slides' && c.lectureAccess?.pending === true;
-  const links = pending ? [] : (FOLDERS[c.id] || []).filter(g => /^[A-Za-z0-9_-]+$/.test(g[section] || ''));
-  return `<section class="glass w span12 mat"><span class="mat-ic">${icon('lock')}</span><div class="mat-txt"><h3>${esc(t('matH'))}</h3><p>${pending ? esc(c.lectureAccess.pendingMessage) : esc(t('matNote'))}</p></div>
-  <div class="row mat-act">${pending ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${links.length > 1 ? esc(t('lectOf')) + ' ' + esc(g.code) : esc(t('signIn')) + ' · ' + esc(g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`}<a class="btn" href="${PAGES.contact}">${esc(t('contactL'))}</a></div></section>`;
+  const A = access(c);
+  const all = (FOLDERS[c.id] || []).filter(g => /^[A-Za-z0-9_-]+$/.test(g[section] || ''));
+  /* Môn có nhiều thư mục bài giảng theo ngành: học viên chỉ thấy thư mục ngành mình */
+  const links = pending || A.st !== 'ok' ? [] : A.gv || all.length < 2 || section !== 'slides' ? all : all.filter(g => A.nganh.has(g.code));
+  const text = pending ? c.lectureAccess.pendingMessage : A.st === 'out' ? t('accOut') : A.st === 'none' ? t('accNone')(ACC.email) : t('matNote');
+  const acts = pending ? '' : A.st === 'out' ? '<div id="gsiBtn" class="gsi-btn"></div>'
+    : A.st === 'none' ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${all.length > 1 && section === 'slides' ? esc(t('lectOf')) + ' ' + esc(g.code) : esc(t('openFolder')) + ' · ' + esc(g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`;
+  return `<section class="glass w span12 mat"><span class="mat-ic">${icon('lock')}</span><div class="mat-txt"><h3>${esc(t('matH'))}</h3><p>${esc(text)}</p>${accBar(A)}</div>
+  <div class="row mat-act">${acts}<a class="btn" href="${PAGES.contact}">${esc(t('contactL'))}</a></div></section>`;
+}
+/* Nút mở một mục đang khóa: chỉ hiện khi đã đăng nhập đúng lớp của môn */
+function lockedAct(c, url, label) {
+  const A = access(c), f = supportFolder(c);
+  const href = url ? asset(url) : f ? `https://drive.google.com/drive/folders/${f}` : '';
+  if (A.st === 'ok' && href) return `<a class="rs-go" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label || t('openFolder'))} ${icon('arrow')}</a>`;
+  return `<span class="rs-lock">${icon('lock')} ${esc(t('forClass'))}</span>`;
 }
 
 /* ---------- Tổng quan ---------- */
 function overview(c) {
-  const locked = c.lectureAccess?.mode === 'enrolled_only';
+  const locked = c.lectureAccess?.mode === 'enrolled_only' && access(c).st !== 'ok';
   const st = read(PROGRESS_KEY + c.id), done = Array.isArray(st) ? st : [];
   const steps = [['syllabus', secUrl(c,'syllabus'), false], ['slides', secUrl(c,'slides'), locked], ['practice', secUrl(c,'syllabus') + '#course-practice', false]];
   const s = c.syllabus || {};
@@ -249,7 +324,7 @@ function syllabus(c) {
 function resourceCard(x) {
   const lk = x.language === 'Tiếng Anh' ? 'English' : x.language;
   const langLbl = lk === 'English' ? C('course','english','English') : lk === 'Tiếng Việt' ? C('course','vietnamese','Tiếng Việt') : lk === 'Tiếng Việt / English' ? C('labels','bilingualResource',lk) : lk || '';
-  return `<article class="glass rs" data-lang="${esc(lk || '')}" data-type="${esc(x.type || '')}"><div class="rs-meta"><span class="chip-s">${esc(x.type || '')}</span><small>${esc(langLbl)}</small></div><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${x.publisher ? `<small class="rs-pub">${esc(x.publisher)}</small>` : ''}${x.locked || !x.url ? `<span class="rs-lock">${icon('lock')} ${esc(x.access || t('forEnrolled'))}</span>` : `<a class="rs-go" href="${esc(asset(x.url))}" target="_blank" rel="noopener">${x.preview ? `<span class="fit">${esc(t('free'))}</span>` : ''}${esc(x.access || C('course','defaultResourceAction',C('course','openResource','Mở tài liệu')))} ${icon('arrow')}</a>`}</article>`;
+  return `<article class="glass rs" data-lang="${esc(lk || '')}" data-type="${esc(x.type || '')}"><div class="rs-meta"><span class="chip-s">${esc(x.type || '')}</span><small>${esc(langLbl)}</small></div><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${x.publisher ? `<small class="rs-pub">${esc(x.publisher)}</small>` : ''}${x.locked || !x.url ? lockedAct(CUR, x.locked ? x.url : '') : `<a class="rs-go" href="${esc(asset(x.url))}" target="_blank" rel="noopener">${x.preview ? `<span class="fit">${esc(t('free'))}</span>` : ''}${esc(x.access || C('course','defaultResourceAction',C('course','openResource','Mở tài liệu')))} ${icon('arrow')}</a>`}</article>`;
 }
 function slides(c) {
   const head = `<section class="glass w span12">${intro(C('labels','classMaterials','Học liệu theo lớp'), C('course','slides','Nội dung bài giảng'), C('course','slidesIntro','Slide và tài liệu giảng dạy được cập nhật theo từng buổi học.'))}</section>`;
@@ -278,7 +353,7 @@ function support(c) {
     const act = x.url && x.status === 'open' ? `<a class="rs-go" href="${esc(asset(x.url))}">${esc(x.action || t('open'))} ${icon('arrow')}</a>`
       : link ? `<a class="rs-go" href="${esc(asset(link))}" target="_blank" rel="noopener">${esc(C('course','consult','Kết nối Zalo với giảng viên'))} ${icon('arrow')}</a>`
       : x.id === 'consult' ? `<span class="small muted">${esc(t('contactL'))}</span>`
-      : `<span class="rs-lock">${icon('lock')} ${esc(t('forEnrolled'))}</span>`;
+      : lockedAct(c, x.url, x.action);
     return `<article class="glass sp-c"><span class="bento-ic">${icon(x.id === 'consult' ? 'contact' : x.id === 'prompts' ? 'image' : x.id === 'tutorials' ? 'book' : 'support')}</span><div><small class="lbl">${esc(x.category || '')}</small><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${act}</div></article>`;
   }).join('');
   return `<div class="grid cgrid">${head}${material(c, 'support')}${items.length ? `<div class="span12 sp-grid">${cards}</div>` : ''}</div>`;
@@ -335,19 +410,20 @@ function onScroll() {
 function render() {
   const id = document.body.dataset.courseId, sid = document.body.dataset.courseSection || 'overview';
   const c = DB.courses.find(x => x.id === id);
+  CUR = c;
   let inner;
   if (!c) inner = `<section class="glass w"><h1>${esc(t('notFound'))}</h1><p><a class="btn" href="${PAGES.courses}">${esc(t('back'))}</a></p></section>`;
-  else if (c.status !== 'open') inner = lockedPage(c);
+  else if (c.status !== 'open' && !access(c).gv) inner = lockedPage(c);
   else {
     const s = SECTIONS.find(x => x.id === sid) || SECTIONS[0];
     store.set(RESUME_KEY, JSON.stringify({courseId: id, section: s.id}));
     const body = s.id === 'syllabus' ? syllabus(c) : s.id === 'slides' ? slides(c) : s.id === 'references' ? references(c) : s.id === 'support' ? support(c) : overview(c);
-    inner = `${crumb(c, s)}${hero(c, s)}${tabs(c, s)}<div class="cmain" data-sec="${s.id}"><div class="print-only"><strong>${esc(c.title)}</strong><p>${esc(secLabel(s))} · ${esc(DB.portal.teacher?.name || DB.portal.owner || '')}</p></div>${body}${pager(c, s)}</div>`;
+    inner = `${crumb(c, s)}${c.status !== 'open' ? `<p class="note gv-note">${esc(t('gvView'))}</p>` : ''}${hero(c, s)}${tabs(c, s)}<div class="cmain" data-sec="${s.id}"><div class="print-only"><strong>${esc(c.title)}</strong><p>${esc(secLabel(s))} · ${esc(DB.portal.teacher?.name || DB.portal.owner || '')}</p></div>${body}${pager(c, s)}</div>`;
   }
   if (c) document.title = locale === 'vi' ? viTitle : `${c.title} | Doan Tuan Thanh`;
   document.body.innerHTML = frame(inner);
   keepPhrases($('#view'));
-  setupFilters(); motion();
+  setupFilters(); motion(); mountGsi();
   const tab = $('.ctabs [aria-current]'), row = $('.ctabs-in'); if (tab && row) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
   if (location.hash) { const tg = document.getElementById(location.hash.slice(1)); if (tg) setTimeout(() => tg.scrollIntoView(), 60); }
 }
@@ -361,6 +437,7 @@ function setupFilters() {
 }
 
 document.addEventListener('click', async e => {
+  if (e.target.closest('[data-signout]')) { ACC = null; store.del ? store.del(ACC_KEY) : localStorage.removeItem(ACC_KEY); try { google.accounts.id.disableAutoSelect(); } catch (_) {} const y = scrollY; render(); scrollTo(0, y); return; }
   if (e.target.closest('[data-print]')) { window.print(); return; }
   if (e.target.closest('#themet')) { const L = !isLight(); if (L) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme; store.set('thanh-theme', L ? 'light' : 'dark'); const b = $('#themet'); if (b) b.outerHTML = themeBtn(); return; }
   const lb = e.target.closest('#lang');
@@ -386,7 +463,7 @@ async function init() {
   try {
     const r = await fetch(new URL('data/courses.json', document.baseURI), {cache: 'no-cache'});
     if (!r.ok) throw new Error('data');
-    VI = DB = await r.json();
+    [VI] = await Promise.all([r.json(), loadRoster()]); DB = VI;
     if (!Array.isArray(DB.courses)) throw new Error('schema');
     if (store.get(LANG_KEY) === 'en') { try { await selectLocale('en'); } catch (_) {} }
     render();
