@@ -498,12 +498,122 @@
       ],
       "references": [
         {
+          "id": "tn-cisac-ai",
+          "title": "Study on the economic impact of Generative AI in Music and Audiovisual industries",
+          "language": "English",
+          "type": "Research report · Web",
+          "publisher": "CISAC and PMP Strategy · 2024",
+          "description": "The first global estimate of generative AI's economic impact on music and screen creators, including revenue at risk by 2028. Read it to see why your own voice and style matter more.",
+          "url": "https://www.cisac.org/cisacpmp-strategy-ai-study",
+          "access": "Read the summary",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-vcpmc",
+          "title": "Understanding music copyright (VCPMC)",
+          "language": "Tiếng Việt",
+          "type": "Article · Web",
+          "publisher": "Vietnam Center for Protection of Music Copyright (VCPMC)",
+          "description": "How VCPMC represents songwriters, licenses and collects royalties on websites, apps and digital platforms. The basis for knowing when singing someone else's song needs permission.",
+          "url": "https://vcpmc.org/hieu-dung-ve-ban-quyen-tac-gia-am-nhac-n2791.html",
+          "access": "Read the article",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-cover-law",
+          "title": "Do cover singers and street performers pay royalties?",
+          "language": "Tiếng Việt",
+          "type": "Legal analysis · Web",
+          "publisher": "Minh Khue Law Firm",
+          "description": "A reading of Vietnam's IP law: a cover is a new performance of a published work, and using recordings, arrangements or karaoke tracks also involves performers' and producers' rights.",
+          "url": "https://luatminhkhue.vn/hat-cover-nhac-bieu-dien-duong-pho-co-bat-buoc-phai-dong-tien-tac-quyen.aspx",
+          "access": "Read the article",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-youtube-music",
+          "title": "Restrictions on claimed music",
+          "language": "English",
+          "type": "Platform guide · Web",
+          "publisher": "YouTube Help",
+          "description": "Rights holders decide how their music is used on YouTube: monetise your video, block it worldwide or in some countries. Read before posting a cover.",
+          "url": "https://support.google.com/youtube/answer/6364458",
+          "access": "Open the guide",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-bandlab-master",
+          "title": "Using BandLab Mastering on your songs",
+          "language": "English",
+          "type": "Tool guide · Web",
+          "publisher": "BandLab Help Center",
+          "description": "BandLab's official mastering guide: free presets, what needs Pro or Max, and mastering from Studio or your library.",
+          "url": "https://help.bandlab.com/hc/en-us/articles/360001374513-How-do-I-master-my-music-on-BandLab",
+          "access": "Open the guide",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-bandlab-guide",
+          "title": "How to use BandLab: The Ultimate Creator Guide",
+          "language": "English",
+          "type": "Tool guide · Web",
+          "publisher": "BandLab",
+          "description": "Step by step guides for singers: recording vocals, cleaning them up, building a track and mastering. Use alongside the draft and final recording steps.",
+          "url": "https://promo.bandlab.com/how-to-use-bandlab",
+          "access": "Open the guide",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-moises",
+          "title": "Moises Help Center",
+          "language": "English",
+          "type": "Tool guide · Web",
+          "publisher": "Moises",
+          "description": "Moises' official help: split vocals, change key and tempo, detect chords. Use when analysing the song and building the backing track.",
+          "url": "https://help.moises.ai/hc/en-us",
+          "access": "Open the guide",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-flow-music",
+          "title": "Create and manage music videos in Google Flow Music",
+          "language": "Tiếng Việt",
+          "type": "Tool guide · Web",
+          "publisher": "Google Flow Help",
+          "description": "Google's Vietnamese guide to Flow Music music videos. Use Flow Music to try out melody ideas, never to submit an AI voice in place of your own.",
+          "url": "https://support.google.com/flow/answer/17084421?hl=vi",
+          "access": "Open the guide",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
           "id": "mon01-tai-lieu-tac-gia",
           "title": "Working with AI in study and artistic creation",
-          "type": "Author’s study guide · PDF",
+          "type": "Author’s study guide · PDF on Drive",
           "publisher": "Đoàn Tuấn Thanh · 2026",
           "description": "An 11 page companion that follows the eight topics of the module: the limits of AI, writing a brief, verification and safe use, creating by discipline group, building a workflow, the two submission rounds and the Mini Project. Written with the support of AI, then checked and fully edited by the author. The document is in Vietnamese.",
-          "access": "Read online"
+          "access": "Read online",
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ],
+          "url": "https://drive.google.com/file/d/16WXhbIAb8vAwvP30w7via21jg8pVDWaG/view"
         },
         {
           "id": "unesco-ai-vn",
@@ -511,7 +621,11 @@
           "type": "Competency framework · PDF",
           "publisher": "UNESCO · 2024",
           "description": "Official Vietnamese edition covering a human-centred mindset, AI ethics, AI techniques and applications, and AI system design.",
-          "access": "For enrolled learners"
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "unesco-genai-vn",
@@ -519,7 +633,11 @@
           "type": "International guidance · PDF",
           "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
           "description": "Vietnamese edition of UNESCO guidance on safe and responsible use of generative AI in learning and research.",
-          "access": "For enrolled learners"
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "rmit-moet-ai-handbook",
@@ -527,7 +645,11 @@
           "type": "Handbook · PDF",
           "publisher": "Đại học RMIT Việt Nam và Cục Nhà giáo và Cán bộ quản lý giáo dục, Bộ GD&ĐT · 2026",
           "description": "Vietnamese handbook with classroom examples of AI use, plus notes on ethics and data.",
-          "access": "For enrolled learners"
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "wipo-genai-ip",
@@ -535,7 +657,11 @@
           "type": "Practical guide · PDF",
           "publisher": "World Intellectual Property Organization (WIPO) · 2024",
           "description": "Intellectual property risks of generative AI and how to reduce them, closely linked to the course session on checking and safe use.",
-          "access": "For enrolled learners"
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "unesco-ai-culture",
@@ -543,7 +669,11 @@
           "type": "Expert report · PDF",
           "publisher": "UNESCO · 2025",
           "description": "A report on how AI affects culture, the arts and creators, useful for students in the arts.",
-          "access": "For enrolled learners"
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "tsao-2026-genai-creative",
@@ -551,37 +681,65 @@
           "type": "Open access article · PDF",
           "publisher": "Tsao, Liang, Nogues và Wong · AI & Society · 2026",
           "description": "A scoping review of how creative practitioners perceive and adopt generative AI.",
-          "access": "For enrolled learners"
-        },
-        {
-          "id": "tool-guides",
-          "title": "Official guides for AI tools",
-          "language": "Vietnamese and English",
-          "type": "Tool guides · Web",
-          "publisher": "OpenAI, Adobe, Google, Canva, CapCut",
-          "description": "Official user guides for the platforms used in the module, in their current versions.",
-          "access": "For enrolled learners",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         }
       ],
       "support": [
         {
-          "category": "Toolkit",
-          "title": "AI practice workflow",
-          "description": "Five steps for working with AI on images, video and writing, with a brief template and a process log.",
-          "id": "skills"
+          "id": "tc-skills",
+          "title": "Vocal skill kit",
+          "category": "Hands on",
+          "description": "Six skills you install once and call with one command in Gemini, Claude or ChatGPT: brief, key choice, draft review, portfolio, rights check, post writing.",
+          "status": "enrolled",
+          "url": "#tc-skills",
+          "action": "Open the skills",
+          "icon": "support",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
-          "category": "Toolkit",
-          "title": "Practice prompt library",
-          "description": "Sample prompts for arts and culture fields and how to refine them after the first try.",
-          "id": "prompts"
+          "id": "tc-tools",
+          "title": "AI tool map",
+          "category": "Hands on",
+          "description": "Which free tool fits each job, the limits to know and when paying is worth it. Updated monthly.",
+          "status": "enrolled",
+          "url": "#tc-tools",
+          "action": "See the map",
+          "icon": "image",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
-          "category": "Guide",
-          "title": "In depth guide",
-          "description": "Fact checking, copyright, usage rights and how to present your final project.",
-          "id": "tutorials"
+          "id": "tc-flow",
+          "title": "Hands on workflow",
+          "category": "Hands on",
+          "description": "Eight steps from brief to final take, matched to the three sessions and two submissions, each with a checklist.",
+          "status": "enrolled",
+          "url": "#tc-flow",
+          "action": "See the workflow",
+          "icon": "book",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tc-career",
+          "title": "Real work after the course",
+          "category": "Hands on",
+          "description": "Five situations once you start performing: artist profile, event quotes, posting covers, auditions, a busy week's practice plan.",
+          "status": "enrolled",
+          "url": "#tc-career",
+          "action": "See the cases",
+          "icon": "support",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
           "category": "Contact",
@@ -604,7 +762,23 @@
           "Copyright and privacy"
         ]
       },
-      "sessionPlanNote": "The course runs over three sessions, the same for all three discipline groups. Session 1 covers topics 1 - 3, session 2 covers topics 4 - 5 and session 3 covers topics 6 - 8."
+      "sessionPlanNote": "The course runs over three sessions, the same for all three discipline groups. Session 1 covers topics 1 - 3, session 2 covers topics 4 - 5 and session 3 covers topics 6 - 8.",
+      "groups": [
+        {
+          "id": "thanh-nhac",
+          "ten": "Vocal Performance"
+        },
+        {
+          "id": "dien-vien",
+          "ten": "Stage and Screen Acting, Stage Directing",
+          "khoa": true
+        },
+        {
+          "id": "tao-hinh-thiet-ke",
+          "ten": "Photography, Painting, Fashion Design, Industrial Design",
+          "khoa": true
+        }
+      ]
     },
     "advanced-communication": {
       "title": "Advanced Communication Skills",

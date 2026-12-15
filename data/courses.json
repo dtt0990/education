@@ -487,15 +487,123 @@
       "slides": [],
       "references": [
         {
+          "id": "tn-cisac-ai",
+          "title": "Study on the economic impact of Generative AI in Music and Audiovisual industries",
+          "language": "English",
+          "type": "Báo cáo nghiên cứu · Web",
+          "publisher": "CISAC và PMP Strategy · 2024",
+          "description": "Nghiên cứu toàn cầu đầu tiên ước tính tác động kinh tế của AI tạo sinh lên người sáng tác âm nhạc và điện ảnh: thị trường nội dung AI, phần doanh thu có nguy cơ mất của tác giả đến năm 2028. Đọc để hiểu vì sao giọng hát và dấu ấn riêng của em càng có giá trị.",
+          "url": "https://www.cisac.org/cisacpmp-strategy-ai-study",
+          "access": "Đọc bản tóm tắt",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-vcpmc",
+          "title": "Hiểu đúng về bản quyền tác giả âm nhạc",
+          "language": "Tiếng Việt",
+          "type": "Bài viết chuyên đề · Web",
+          "publisher": "Trung tâm Bảo vệ quyền tác giả âm nhạc Việt Nam (VCPMC)",
+          "description": "Cách VCPMC đại diện tác giả, cấp phép và thu tiền bản quyền khi tác phẩm được dùng trên website, ứng dụng và nền tảng số. Nền tảng để hiểu khi nào hát một bài của người khác cần xin phép.",
+          "url": "https://vcpmc.org/hieu-dung-ve-ban-quyen-tac-gia-am-nhac-n2791.html",
+          "access": "Đọc bài viết",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-cover-law",
+          "title": "Hát cover, biểu diễn đường phố có phải đóng tiền tác quyền",
+          "language": "Tiếng Việt",
+          "type": "Phân tích pháp lý · Web",
+          "publisher": "Công ty Luật Minh Khuê",
+          "description": "Phân tích theo Luật Sở hữu trí tuệ: hát cover thực chất là biểu diễn lại tác phẩm đã công bố; khi dùng thêm bản ghi âm, bản phối hay nhạc karaoke thương mại thì còn liên quan đến quyền của người biểu diễn và nhà sản xuất bản ghi.",
+          "url": "https://luatminhkhue.vn/hat-cover-nhac-bieu-dien-duong-pho-co-bat-buoc-phai-dong-tien-tac-quyen.aspx",
+          "access": "Đọc bài viết",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-youtube-music",
+          "title": "Restrictions on claimed music",
+          "language": "English",
+          "type": "Hướng dẫn nền tảng · Web",
+          "publisher": "YouTube Help",
+          "description": "Chủ sở hữu bản quyền quyết định bài hát được dùng thế nào trên YouTube: kiếm tiền từ video của em, chặn toàn cầu hoặc chặn ở một số nước. Đọc trước khi đăng bản cover lên YouTube.",
+          "url": "https://support.google.com/youtube/answer/6364458",
+          "access": "Mở hướng dẫn",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-bandlab-master",
+          "title": "Using BandLab Mastering on your songs",
+          "language": "English",
+          "type": "Hướng dẫn công cụ · Web",
+          "publisher": "BandLab Help Center",
+          "description": "Hướng dẫn chính thức về master trên BandLab: các kiểu master miễn phí, phần nào cần gói Pro hoặc Max, cách master ngay trong Studio hay từ thư viện.",
+          "url": "https://help.bandlab.com/hc/en-us/articles/360001374513-How-do-I-master-my-music-on-BandLab",
+          "access": "Mở hướng dẫn",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-bandlab-guide",
+          "title": "How to use BandLab: The Ultimate Creator Guide",
+          "language": "English",
+          "type": "Hướng dẫn công cụ · Web",
+          "publisher": "BandLab",
+          "description": "Bộ hướng dẫn từng bước cho người hát: thu giọng, xử lý giọng cho rõ, dựng bài và master. Dùng song song với bước thu nháp và thu bản cuối của môn học.",
+          "url": "https://promo.bandlab.com/how-to-use-bandlab",
+          "access": "Mở hướng dẫn",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-moises",
+          "title": "Moises Help Center",
+          "language": "English",
+          "type": "Hướng dẫn công cụ · Web",
+          "publisher": "Moises",
+          "description": "Hướng dẫn chính thức của Moises: tách giọng khỏi nhạc nền, đổi tông, đổi nhịp, nhận diện hợp âm. Dùng ở bước phân tích bài và dựng nhạc đệm.",
+          "url": "https://help.moises.ai/hc/en-us",
+          "access": "Mở hướng dẫn",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tn-flow-music",
+          "title": "Tạo và quản lý video nhạc trong Google Flow Music",
+          "language": "Tiếng Việt",
+          "type": "Hướng dẫn công cụ · Web",
+          "publisher": "Google Flow Help",
+          "description": "Hướng dẫn tiếng Việt của Google về Flow Music: tạo, chia sẻ, tải và xóa video nhạc. Flow Music dùng để nghe thử ý tưởng giai điệu, không dùng bản AI hát để nộp thay giọng em.",
+          "url": "https://support.google.com/flow/answer/17084421?hl=vi",
+          "access": "Mở hướng dẫn",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
           "id": "mon01-tai-lieu-tac-gia",
           "title": "Làm việc cùng AI trong học tập và sáng tạo nghệ thuật",
           "language": "Tiếng Việt",
-          "type": "Tài liệu biên soạn · PDF",
+          "type": "Tài liệu biên soạn · PDF trên Drive",
           "publisher": "Đoàn Tuấn Thanh · 2026",
           "description": "Tài liệu 11 trang đi theo tám nội dung của chuyên đề: giới hạn của AI, cách viết brief, kiểm chứng và dùng an toàn, sáng tạo theo nhóm ngành, quy trình, hai lần nộp bài và Mini Project. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
-          "url": "assets/resources/MON01_TAI_LIEU_THAM_KHAO.pdf",
+          "url": "https://drive.google.com/file/d/16WXhbIAb8vAwvP30w7via21jg8pVDWaG/view",
           "access": "Đọc trực tuyến",
-          "preview": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "unesco-ai-vn",
@@ -504,8 +612,11 @@
           "type": "Khung năng lực · PDF",
           "publisher": "UNESCO · 2024",
           "description": "Bản tiếng Việt chính thức. Bốn nhóm năng lực: tư duy lấy con người làm trung tâm, đạo đức AI, kỹ thuật và ứng dụng AI, thiết kế hệ thống AI.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "unesco-genai-vn",
@@ -514,8 +625,11 @@
           "type": "Hướng dẫn quốc tế · PDF",
           "publisher": "UNESCO · Fengchun Miao và Wayne Holmes · 2023",
           "description": "Bản tiếng Việt của hướng dẫn UNESCO về cách dùng AI tạo sinh an toàn, có trách nhiệm trong học tập và nghiên cứu.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "rmit-moet-ai-handbook",
@@ -524,8 +638,11 @@
           "type": "Sổ tay hướng dẫn · PDF",
           "publisher": "Đại học RMIT Việt Nam và Cục Nhà giáo và Cán bộ quản lý giáo dục, Bộ GD&ĐT · 2026",
           "description": "Sổ tay tiếng Việt với nhiều ví dụ ứng dụng AI trong lớp học, kèm lưu ý về đạo đức và dữ liệu.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "wipo-genai-ip",
@@ -534,8 +651,11 @@
           "type": "Hướng dẫn chuyên đề · PDF",
           "publisher": "World Intellectual Property Organization (WIPO) · 2024",
           "description": "Các rủi ro về sở hữu trí tuệ khi dùng AI tạo sinh và cách giảm thiểu, rất sát với phần kiểm chứng và sử dụng an toàn của môn học.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "unesco-ai-culture",
@@ -544,8 +664,11 @@
           "type": "Báo cáo chuyên đề · PDF",
           "publisher": "UNESCO · 2025",
           "description": "Báo cáo về tác động của AI đối với văn hóa, nghệ thuật và người sáng tạo, hữu ích cho sinh viên khối Văn hóa Nghệ thuật.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         },
         {
           "id": "tsao-2026-genai-creative",
@@ -554,47 +677,65 @@
           "type": "Bài báo khoa học truy cập mở · PDF",
           "publisher": "Tsao, Liang, Nogues và Wong · AI & Society · 2026",
           "description": "Tổng quan nghiên cứu về cách người làm sáng tạo nhìn nhận và đưa AI tạo sinh vào công việc.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
-        },
-        {
-          "id": "tool-guides",
-          "title": "Hướng dẫn chính thức của các công cụ AI",
-          "language": "Tiếng Việt và English",
-          "type": "Tài liệu công cụ · Web",
-          "publisher": "OpenAI, Adobe, Google, Canva, CapCut",
-          "description": "Hướng dẫn sử dụng chính thức của các nền tảng dùng trong chuyên đề, theo phiên bản hiện hành.",
-          "access": "Dành cho học viên tham gia khóa học",
-          "locked": true
+          "nhom": [
+            "thanh-nhac",
+            "dien-vien",
+            "tao-hinh-thiet-ke"
+          ]
         }
       ],
       "support": [
         {
-          "id": "skills",
-          "title": "Bộ quy trình thực hành AI",
-          "category": "Bộ công cụ",
-          "description": "Năm bước làm việc cùng AI khi tạo hình ảnh, video và nội dung, kèm khuôn viết brief và bảng ghi chép quy trình.",
+          "id": "tc-skills",
+          "title": "Bộ skill Thanh nhạc",
+          "category": "Thực chiến",
+          "description": "Sáu skill cài một lần, gọi lại bằng một lệnh trên Gemini, Claude hoặc ChatGPT: viết brief, chọn tông, nghe bản nháp, soạn hồ sơ, kiểm tra bản quyền, viết bài đăng.",
           "status": "enrolled",
-          "label": "Đang cập nhật",
-          "icon": "sparkles"
+          "url": "#tc-skills",
+          "action": "Mở bộ skill",
+          "icon": "support",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
-          "id": "prompts",
-          "title": "Thư viện prompt thực hành",
-          "category": "Bộ công cụ",
-          "description": "Câu lệnh mẫu theo nhóm ngành văn hóa nghệ thuật và cách điều chỉnh sau lượt đầu.",
+          "id": "tc-tools",
+          "title": "Bản đồ công cụ AI",
+          "category": "Thực chiến",
+          "description": "Việc nào dùng công cụ miễn phí nào, giới hạn cần biết và lúc nào trả phí mới đáng tiền. Cập nhật theo tháng.",
           "status": "enrolled",
-          "label": "Đang cập nhật",
-          "icon": "images"
+          "url": "#tc-tools",
+          "action": "Xem bản đồ",
+          "icon": "image",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
-          "id": "tutorials",
-          "title": "Hướng dẫn chuyên sâu",
-          "category": "Hướng dẫn",
-          "description": "Kiểm chứng thông tin, bản quyền, quyền sử dụng và cách trình bày sản phẩm cuối khóa.",
+          "id": "tc-flow",
+          "title": "Quy trình thực chiến",
+          "category": "Thực chiến",
+          "description": "Tám bước từ brief tới bản thu cuối, khớp với ba buổi học và hai lần nộp bài, mỗi bước có bảng kiểm tra.",
           "status": "enrolled",
-          "label": "Đang biên soạn",
-          "icon": "book-open"
+          "url": "#tc-flow",
+          "action": "Xem quy trình",
+          "icon": "book",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
+          "id": "tc-career",
+          "title": "Nghề thật sau khóa học",
+          "category": "Thực chiến",
+          "description": "Năm tình huống khi đi hát: hồ sơ nghệ sĩ, báo giá sự kiện, đăng bản cover, thử giọng, lịch tập tuần diễn dày.",
+          "status": "enrolled",
+          "url": "#tc-career",
+          "action": "Xem tình huống",
+          "icon": "support",
+          "nhom": [
+            "thanh-nhac"
+          ]
         },
         {
           "id": "consult",
@@ -660,7 +801,23 @@
           "Bản quyền và quyền riêng tư"
         ]
       },
-      "sessionPlanNote": "Môn học gồm 3 buổi, áp dụng chung cho cả 3 nhóm ngành. Buổi 1 gồm nội dung 1 - 3, buổi 2 gồm nội dung 4 - 5, buổi 3 gồm nội dung 6 - 8."
+      "sessionPlanNote": "Môn học gồm 3 buổi, áp dụng chung cho cả 3 nhóm ngành. Buổi 1 gồm nội dung 1 - 3, buổi 2 gồm nội dung 4 - 5, buổi 3 gồm nội dung 6 - 8.",
+      "groups": [
+        {
+          "id": "thanh-nhac",
+          "ten": "Thanh nhạc"
+        },
+        {
+          "id": "dien-vien",
+          "ten": "Diễn viên kịch, điện ảnh và Đạo diễn sân khấu",
+          "khoa": true
+        },
+        {
+          "id": "tao-hinh-thiet-ke",
+          "ten": "Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp",
+          "khoa": true
+        }
+      ]
     },
     {
       "id": "advanced-communication",
