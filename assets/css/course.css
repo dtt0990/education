@@ -283,3 +283,10 @@
  .lp-ck{width:32px;height:32px}
  .lp-ck input:checked+span::after{left:11px;top:5px}
 }
+
+/* Đăng nhập mở học liệu theo lớp */
+.mat .acc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:8px;color:var(--muted,#a9a9b3)}
+.mat .acc-out{background:none;border:1px solid currentColor;border-radius:999px;padding:3px 12px;min-height:0;font:inherit;font-size:13px;color:inherit;cursor:pointer}
+.mat .acc-out:hover{color:#fff;border-color:#D51F25}
+.gsi-btn{min-height:44px;min-width:240px;display:flex;align-items:center}
+.gv-note{margin:0 0 12px;padding:10px 14px;border-radius:12px;border:1px dashed #C88A24;color:#C88A24;font-size:14px}
