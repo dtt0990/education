@@ -1037,6 +1037,44 @@
         ],
         "a": "You may use AI, but state which steps it helped with and which parts you decided yourself. Work that just copies AI output with no personal touch will score low, since the criteria value how you brief, check and refine."
       }
+    },
+    {
+      "id": "nganh-tam-khoa",
+      "topic": "lop",
+      "q": [
+        "lớp diễn viên",
+        "ngành diễn viên kịch điện ảnh",
+        "lớp đạo diễn sân khấu",
+        "ngành đạo diễn sân khấu",
+        "lớp nhiếp ảnh",
+        "ngành hội họa",
+        "lớp thiết kế thời trang",
+        "thiết kế công nghiệp học lớp nào",
+        "sao ngành của em bị khóa",
+        "ngành tạm khóa",
+        "em học ngành khác có lớp không",
+        "có những ngành nào",
+        "các nhóm ngành",
+        "ngành nhiếp ảnh có lớp không",
+        "ngành diễn viên có lớp không",
+        "ngành thiết kế có lớp không",
+        "ngành hội họa có lớp không",
+        "lớp ngành khác"
+      ],
+      "a": "Trang Lớp học có 3 nhóm ngành: Thanh nhạc; Diễn viên kịch, điện ảnh và Đạo diễn sân khấu; Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp. Hiện chỉ nhóm Thanh nhạc mở lớp trên web. Hai nhóm còn lại đang tạm khóa và sẽ mở khi có lớp do thầy phụ trách. Nếu bạn học các ngành này, hãy theo hướng dẫn của giảng viên lớp bạn.",
+      "en": {
+        "q": [
+          "acting class",
+          "directing class",
+          "photography class",
+          "painting class",
+          "fashion design class",
+          "industrial design class",
+          "why is my major locked",
+          "which majors"
+        ],
+        "a": "The Classroom page has 3 discipline groups: Vocal Performance; Stage and Screen Acting, Stage Directing; Photography, Painting, Fashion Design, Industrial Design. Only Vocal Performance has classes on the site for now. The other two groups are locked until there are classes taught by this lecturer. If you are in one of them, follow your own lecturer's instructions."
+      }
     }
   ]
 }

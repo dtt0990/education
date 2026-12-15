@@ -1,5 +1,5 @@
 {
-  "ghiChu": "Lịch lớp học. Thêm ngành hoặc lớp mới bằng cách chép một khối tương tự. Giờ theo giờ Việt Nam.",
+  "ghiChu": "Lịch lớp học. Thêm ngành hoặc lớp mới bằng cách chép một khối tương tự. Ngành có \"khoa\": true hiện thẻ Tạm khóa, chưa chọn được. Giờ theo giờ Việt Nam.",
   "nganh": [
     {
       "id": "thanh-nhac",
@@ -81,6 +81,26 @@
         }
       ],
       "hocLieu": "https://drive.google.com/drive/folders/1PXQNUvYqDIf-S6LL1nuDVtNv5BL5PJtI"
+    },
+    {
+      "id": "dien-vien",
+      "ten": "Diễn viên kịch, điện ảnh và Đạo diễn sân khấu",
+      "tenEn": "Stage and Screen Acting, Stage Directing",
+      "truong": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
+      "truongEn": "Ho Chi Minh City College of Culture and Arts",
+      "mon": "ai-tech",
+      "khoa": true,
+      "lop": []
+    },
+    {
+      "id": "tao-hinh-thiet-ke",
+      "ten": "Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp",
+      "tenEn": "Photography, Painting, Fashion Design, Industrial Design",
+      "truong": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
+      "truongEn": "Ho Chi Minh City College of Culture and Arts",
+      "mon": "ai-tech",
+      "khoa": true,
+      "lop": []
     }
   ]
 }

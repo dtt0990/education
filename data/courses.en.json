@@ -466,54 +466,34 @@
       "lockedMessage": "Contact the administrator to request access.",
       "tracks": [
         {
-          "short": "FILM",
-          "title": "Film",
-          "subtitle": "Visual storytelling, from script to frame.",
-          "task": "Develop a short scene from idea to storyboard or video.",
-          "workflow": "Write a brief → sketch the script → build the storyboard → reorder scenes → finish.",
-          "product": "A storyboard of at least 6 frames, or a 30 to 60 second video.",
-          "tools": "Conversational assistant, image tools, CapCut.",
+          "short": "VOCAL",
+          "title": "Vocal Performance",
+          "subtitle": "Record a 30 - 60 second vocal in your own voice, with AI help on the backing track.",
+          "task": "Pick a song, write a brief, find a key that suits your voice and record a finished take on your phone.",
+          "workflow": "Write the brief → study the song, pick the key → build the backing track → record 3 takes → fix errors, keep your character, master → credit the AI.",
+          "product": "A 30 - 60 second recording (mp3) and a 1 - 2 page practice portfolio.",
+          "tools": "Gemini, ChatGPT or Claude for the brief; Gemini or Flow Music to try out a melody; Moises to split vocals and change key; BandLab to record and master. All on free plans.",
+          "image": "assets/images/ai-track-vocal.webp"
+        },
+        {
+          "short": "ACTING, DIRECTING",
+          "title": "Stage and Screen Acting, Stage Directing",
+          "subtitle": "Read the character, stage the scene and tell the story in pictures, from script to stage or frame.",
+          "task": "Develop a short scene: analyse the character, rework the lines and plan the staging or the shoot.",
+          "workflow": "Write a brief → analyse character and situation → try different readings → build a storyboard or staging plan → rehearse, shoot or perform → finish.",
+          "product": "A storyboard or staging plan of at least 6 frames, or a 30 - 60 second filmed performance.",
+          "tools": "Conversational assistant for character and script work, image tools to sketch scenes, CapCut to edit.",
           "image": "assets/images/ai-track-actor.webp"
         },
         {
-          "short": "PHOTOGRAPHY",
-          "title": "Photography",
-          "subtitle": "Build a theme and keep the images consistent.",
-          "task": "Produce a themed photo set for a specific audience.",
-          "workflow": "Choose a theme → moodboard → shoot or generate → select → edit.",
-          "product": "A set of 3 photos on one theme.",
-          "tools": "Conversational assistant, Adobe Lightroom or Photoshop, image tools.",
-          "image": "assets/images/ai-track-photo.webp"
-        },
-        {
-          "short": "PAINTING",
-          "title": "Painting",
-          "subtitle": "Test composition and colour before finishing the piece.",
-          "task": "Develop a work from idea to finished piece.",
-          "workflow": "Gather references → test composition and colour → choose a direction → paint and revise.",
-          "product": "One finished work.",
-          "tools": "Conversational assistant, image tools for testing options, Photoshop or hand painting.",
-          "image": "assets/images/ai-track-painting.webp"
-        },
-        {
-          "short": "DESIGN",
-          "title": "Design",
-          "subtitle": "Deliver a clear message to the right audience.",
-          "task": "Design a poster for a specific event or message.",
-          "workflow": "Analyse the brief → suggest layouts → draft → check the facts → finish.",
-          "product": "One poster.",
-          "tools": "Canva, Adobe Express or Illustrator, image tools.",
+          "short": "PHOTO, PAINTING, DESIGN",
+          "title": "Photography, Painting, Fashion Design, Industrial Design",
+          "subtitle": "Test many options for composition, colour and material quickly, then finish with your own craft.",
+          "task": "Develop a themed visual piece from idea to finished work.",
+          "workflow": "Write a brief → references and moodboard → test layouts, colours and options → choose a direction → shoot, paint or build a mock up → edit and finish.",
+          "product": "By discipline: a set of 3 photos on one theme, one painting, a set of 3 outfit sketches, or one product concept with a rendered view.",
+          "tools": "Conversational assistant, image tools for testing options, Canva, Photoshop or Lightroom.",
           "image": "assets/images/ai-track-design.webp"
-        },
-        {
-          "short": "MUSIC",
-          "title": "Music",
-          "subtitle": "Record a 30 - 60 second vocal in your own voice, with AI help on the backing track.",
-          "task": "Pick a song, write a brief, find a key that suits your voice and record a finished take on your phone.",
-          "workflow": "Write the brief → study the song, pick the key → build the backing track → record 3 takes → fix errors, keep your character, master → credit the AI.",
-          "product": "A 30 - 60 second recording (mp3) and a 1 - 2 page practice portfolio.",
-          "tools": "Gemini, ChatGPT or Claude for the brief; Moises to split vocals and change key; BandLab to record and master. All on free plans.",
-          "image": "assets/images/ai-track-vocal.webp"
         }
       ],
       "references": [
@@ -522,7 +502,7 @@
           "title": "Working with AI in study and artistic creation",
           "type": "Author’s study guide · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "An 11 page companion that follows the eight topics of the module: the limits of AI, writing a brief, verification and safe use, creating in five disciplines, building a workflow, the two submission rounds and the Mini Project. Written with the support of AI, then checked and fully edited by the author. The document is in Vietnamese.",
+          "description": "An 11 page companion that follows the eight topics of the module: the limits of AI, writing a brief, verification and safe use, creating by discipline group, building a workflow, the two submission rounds and the Mini Project. Written with the support of AI, then checked and fully edited by the author. The document is in Vietnamese.",
           "access": "Read online"
         },
         {
@@ -611,7 +591,7 @@
         }
       ],
       "tracksTitle": "Work by discipline",
-      "tracksIntro": "Each student picks a discipline and submits one AI assisted piece of work with a practice portfolio.",
+      "tracksIntro": "Each student works in their discipline group and submits one AI assisted piece of work with a practice portfolio.",
       "portfolio": {
         "title": "Practice portfolio",
         "meta": "1 to 2 pages, not counting attached evidence",
@@ -624,7 +604,7 @@
           "Copyright and privacy"
         ]
       },
-      "sessionPlanNote": "The course runs over three sessions, the same for all five disciplines. Session 1 covers topics 1 - 3, session 2 covers topics 4 - 5 and session 3 covers topics 6 - 8."
+      "sessionPlanNote": "The course runs over three sessions, the same for all three discipline groups. Session 1 covers topics 1 - 3, session 2 covers topics 4 - 5 and session 3 covers topics 6 - 8."
     },
     "advanced-communication": {
       "title": "Advanced Communication Skills",
