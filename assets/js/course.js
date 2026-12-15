@@ -25,7 +25,7 @@ const S = {
   prev:'Trước',next:'Tiếp theo',help:'Cần hỗ trợ? Kết nối giảng viên',back:'Quay lại chương trình học',
   shLbl:'Sản phẩm AI minh họa',shTxt:'Xem các sản phẩm minh họa được làm cùng AI',shGo:'Xem sản phẩm',
   classLbl:'Lớp học',classTxt:'Xem lịch lớp, phòng học và nộp bài theo từng buổi',classBtn:'Vào lớp học',
-  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',lectOf:'Bài giảng',forClass:'Dành cho học viên của lớp',openFolder:'Mở trong thư mục học liệu',accOut:'Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để mở học liệu của lớp mình.',accNone:e=>`Tài khoản ${e} chưa có trong danh sách lớp học môn này. Nếu bạn đã đăng ký, hãy đăng nhập đúng tài khoản hoặc liên hệ giảng viên.`,accWho:e=>`Đang đăng nhập: ${e}`,accGv:'Quyền giảng viên: xem được toàn bộ học liệu.',signOut:'Đăng xuất',accErr:'Chưa mở được đăng nhập Google, bạn thử tải lại trang hoặc liên hệ giảng viên.',accSv:l=>`Lớp ${l}`,gvView:'Bạn đang xem môn này với quyền giảng viên. Học viên vẫn thấy trang tạm khóa.',
+  locked:'Tạm khóa',evidence:'Minh chứng',free:'Miễn phí',open:'Mở',contactL:'Liên hệ giảng viên',signIn:'Đăng nhập để mở học liệu',lectOf:'Bài giảng',forClass:'Dành cho học viên của lớp',openFolder:'Mở trong thư mục học liệu',accOut:'Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên để mở học liệu của lớp mình.',accNone:e=>`Tài khoản ${e} chưa có trong danh sách lớp học môn này. Nếu bạn đã đăng ký, hãy đăng nhập đúng tài khoản hoặc liên hệ giảng viên.`,accWho:e=>`Đang đăng nhập: ${e}`,accGv:'Quyền giảng viên: xem được toàn bộ học liệu.',signOut:'Đăng xuất',accErr:'Chưa mở được đăng nhập Google, bạn thử tải lại trang hoặc liên hệ giảng viên.',accSv:l=>`Lớp ${l}`,gvView:'Bạn đang xem môn này với quyền giảng viên. Học viên vẫn thấy trang tạm khóa.',grpPick:'Chọn nhóm ngành',grpLock:'Tạm khóa',grpLockH:'Nhóm ngành này đang tạm khóa',grpLockP:'Học liệu của nhóm ngành này sẽ mở khi có lớp. Nếu bạn học ngành này, hãy theo hướng dẫn của giảng viên lớp bạn.',grpCount:(n,g)=>`Có ${n} mục dành riêng cho sinh viên ngành ${g}. Đăng nhập đúng tài khoản đã đăng ký để mở.`,grpNot:(e,g)=>`Tài khoản ${e} không thuộc nhóm ngành ${g}. Bạn chọn đúng nhóm ngành của mình ở trên.`,
   matNote:'Dùng tài khoản Google đã đăng ký với giảng viên. Nếu cần nhập mật khẩu, hãy kiểm tra trang đăng nhập là accounts.google.com.',
   matH:'Tài liệu dành cho học viên tham gia khóa học',matNone:'Liên hệ giảng viên để nhận đường dẫn học liệu của lớp.',
   count:n=>n?`${n} tài liệu`:'Không có tài liệu phù hợp với bộ lọc.',fLang:'Lọc theo ngôn ngữ tài liệu',fType:'Lọc theo loại tài liệu',
@@ -43,7 +43,7 @@ const S = {
   prev:'Previous',next:'Next',help:'Need help? Contact the lecturer',back:'Back to courses',
   shLbl:'AI showcase',shTxt:'See sample work made with AI',shGo:'View showcase',
   classLbl:'Classroom',classTxt:'See your class schedule and room, and hand in work for each session',classBtn:'Open classroom',
-  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',lectOf:'Lectures:',forClass:'For learners in the class',openFolder:'Open in the class folder',accOut:'Sign in with the Google Account you registered with the lecturer to open your class materials.',accNone:e=>`${e} is not on the class list for this course. If you registered, sign in with that account or contact the lecturer.`,accWho:e=>`Signed in: ${e}`,accGv:'Lecturer access: all materials are open.',signOut:'Sign out',accErr:'Google sign-in could not start. Reload the page or contact the lecturer.',accSv:l=>`Class ${l}`,gvView:'You are viewing this course as the lecturer. Learners still see the locked page.',
+  locked:'Locked',evidence:'Evidence',free:'Free',open:'Open',contactL:'Contact the lecturer',signIn:'Sign in to open materials',lectOf:'Lectures:',forClass:'For learners in the class',openFolder:'Open in the class folder',accOut:'Sign in with the Google Account you registered with the lecturer to open your class materials.',accNone:e=>`${e} is not on the class list for this course. If you registered, sign in with that account or contact the lecturer.`,accWho:e=>`Signed in: ${e}`,accGv:'Lecturer access: all materials are open.',signOut:'Sign out',accErr:'Google sign-in could not start. Reload the page or contact the lecturer.',accSv:l=>`Class ${l}`,gvView:'You are viewing this course as the lecturer. Learners still see the locked page.',grpPick:'Choose your discipline group',grpLock:'Locked',grpLockH:'This discipline group is locked',grpLockP:'Materials for this group open once classes are scheduled. If you study in this group, follow your own lecturer\'s instructions.',grpCount:(n,g)=>`${n} items are reserved for ${g} students. Sign in with your registered account to open them.`,grpNot:(e,g)=>`${e} is not in the ${g} group. Pick your own group above.`,
   matNote:'Use the Google Account you registered with the lecturer. If Google asks for your password, check that the sign-in page is accounts.google.com.',
   matH:'Learning materials for enrolled learners',matNone:'Contact the lecturer for your class link.',
   count:n=>n?`${n} ${n===1?'resource':'resources'}`:'No resources match these filters.',fLang:'Filter by resource language',fType:'Filter by resource type',
@@ -87,10 +87,10 @@ async function hashEmail(e) {
 }
 function access(c) {
   if (!ACC) return {st: 'out'};
-  if (ROSTER.gv.includes(ACC.h)) return {st: 'ok', gv: true};
+  if (ROSTER.gv.includes(ACC.h)) return {st: 'ok', gv: true, grp: new Set((c.groups || []).map(g => g.id))};
   const lops = (ROSTER.sv[ACC.h] || []).filter(l => ROSTER.lop[l] && (ROSTER.lop[l].mon || []).includes(c.id));
   if (!lops.length) return {st: 'none'};
-  return {st: 'ok', lops, nganh: new Set(lops.map(l => NGANH_FOLDER[ROSTER.lop[l].nganh] || ROSTER.lop[l].nganh))};
+  return {st: 'ok', lops, grp: new Set(lops.map(l => ROSTER.lop[l].nganh)), nganh: new Set(lops.map(l => NGANH_FOLDER[ROSTER.lop[l].nganh] || ROSTER.lop[l].nganh))};
 }
 const supportFolder = c => (FOLDERS[c.id] || []).find(g => g.support)?.support || '';
 function accBar(A) {
@@ -264,6 +264,7 @@ function material(c, section) {
 /* Nút mở một mục đang khóa: chỉ hiện khi đã đăng nhập đúng lớp của môn */
 function lockedAct(c, url, label) {
   const A = access(c), f = supportFolder(c);
+  if (url && url[0] === '#') return A.st === 'ok' ? `<a class="rs-go" href="${esc(url)}" data-tc="${esc(url.slice(1))}">${esc(label || t('open'))} ${icon('arrow')}</a>` : `<span class="rs-lock">${icon('lock')} ${esc(t('forClass'))}</span>`;
   const href = url ? asset(url) : f ? `https://drive.google.com/drive/folders/${f}` : '';
   if (A.st === 'ok' && href) return `<a class="rs-go" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label || t('openFolder'))} ${icon('arrow')}</a>`;
   return `<span class="rs-lock">${icon('lock')} ${esc(t('forClass'))}</span>`;
@@ -335,20 +336,45 @@ function slides(c) {
   if (!L.length) return `<div class="grid cgrid">${head}<section class="glass w span12 empty">${icon('slides')}<h3>${esc(C('course','emptySlidesTitle','Bài giảng sẽ được cập nhật'))}</h3><p>${esc(C('course','emptySlidesText',''))}</p></section></div>`;
   return `<div class="grid cgrid">${head}<div class="span12 rs-grid">${L.map(x => `<article class="glass rs"><div class="rs-meta"><span class="chip-s">${esc(x.type || C('course','defaultSlideType','Bài giảng'))}</span><small>${esc(x.session || '')}</small></div><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p><a class="rs-go" href="${esc(asset(x.url))}" target="_blank" rel="noopener">${esc(x.access || C('course','downloadResource','Xem / tải tài liệu'))} ${icon('arrow')}</a></article>`).join('')}</div></div>`;
 }
+/* ---------- Chia học liệu theo nhóm ngành ---------- */
+function grpState(c) {
+  const G = c.groups || [], A = access(c), open = G.filter(g => !g.khoa);
+  let sel = store.get('td_grp_' + c.id) || '';
+  if (!G.find(g => g.id === sel)) sel = (A.grp && open.find(g => A.grp.has(g.id)) || open[0] || G[0] || {}).id || '';
+  const g = G.find(x => x.id === sel) || {};
+  return {G, A, sel, g, ok: !g.khoa && A.st === 'ok' && A.grp && A.grp.has(sel)};
+}
+function grpBar(S) {
+  return `<section class="glass w span12 grp-bar"><small class="lbl">${esc(t('grpPick'))}</small><div class="grp-row">${S.G.map(g => g.khoa
+    ? `<div class="grp-c is-lock" aria-disabled="true"><b>${esc(vnb(g.ten))}</b><em>${icon('lock')} ${esc(t('grpLock'))}</em></div>`
+    : `<button type="button" class="grp-c" data-grp="${esc(g.id)}" aria-pressed="${g.id === S.sel}"><b>${esc(vnb(g.ten))}</b>${S.A.grp && S.A.grp.has(g.id) ? `<em class="ok">${icon('check')}</em>` : ''}</button>`).join('')}</div></section>`;
+}
+function grpGate(c, S, n) {
+  if (S.g.khoa) return `<section class="glass w span12 empty">${icon('lock')}<h3>${esc(t('grpLockH'))}</h3><p>${esc(t('grpLockP'))}</p></section>`;
+  if (S.A.st !== 'ok') return `${material(c, 'support')}<p class="span12 small muted grp-n">${esc(t('grpCount')(n, S.g.ten))}</p>`;
+  return `<section class="glass w span12 empty">${icon('lock')}<h3>${esc(t('grpLockH'))}</h3><p>${esc(t('grpNot')(ACC.email, S.g.ten))}</p>${accBar(S.A)}</section>`;
+}
+const inGrp = (x, sel) => !x.nhom || x.nhom.includes(sel);
 function references(c) {
-  const items = c.references || [];
+  let items = c.references || [];
+  const S = c.groups ? grpState(c) : null;
+  if (S) items = items.filter(x => inGrp(x, S.sel));
   const head = `<section class="glass w span12">${intro(C('labels','referenceLibraryEyebrow','Thư viện tham khảo'), C('course','references','Tài liệu tham khảo'), C('course','referencesIntro','Nguồn tài liệu công khai để học viên đọc, tra cứu và tải về.'), c.referenceDisclosure ? `<p class="small muted">${esc(c.referenceDisclosure)}</p>` : '')}</section>`;
-  if (!items.length) return `<div class="grid cgrid">${head}<section class="glass w span12 empty">${icon('reference')}<h3>${esc(C('course','emptyReferencesTitle','Tài liệu tham khảo đang được cập nhật'))}</h3></section></div>`;
+  if (S && !S.ok) return `<div class="grid cgrid">${head}${grpBar(S)}${grpGate(c, S, items.length)}</div>`;
+  if (!items.length) return `<div class="grid cgrid">${head}${S ? grpBar(S) : ''}<section class="glass w span12 empty">${icon('reference')}<h3>${esc(C('course','emptyReferencesTitle','Tài liệu tham khảo đang được cập nhật'))}</h3></section></div>`;
   const types = [...new Set(items.map(x => x.type).filter(Boolean))];
-  return `<div class="grid cgrid">${head}
+  return `<div class="grid cgrid">${head}${S ? grpBar(S) : ''}
   <div class="span12 rs-bar"><div class="seg" role="group" aria-label="${esc(t('fLang'))}" data-seg="lang"><button type="button" data-v="all" aria-pressed="true">${esc(C('course','allLanguages','Tất cả ngôn ngữ'))}</button><button type="button" data-v="Tiếng Việt" aria-pressed="false">${esc(C('course','vietnamese','Tiếng Việt'))}</button><button type="button" data-v="English" aria-pressed="false">${esc(C('course','english','English'))}</button></div>
    <label class="sel"><span class="sr">${esc(t('fType'))}</span><select id="typeFilter" aria-label="${esc(t('fType'))}"><option value="all">${esc(C('course','filterType','Tất cả loại tài liệu'))}</option>${types.map(x => `<option value="${esc(x)}">${esc(x)}</option>`).join('')}</select></label>
    <span class="rs-count small muted" role="status"></span></div>
   <div class="span12 rs-grid" id="resourceGrid">${items.map(resourceCard).join('')}</div>
-  ${items.some(x => x.locked) ? material(c, 'support') : ''}</div>`;
+  ${S ? `<div class="span12">${accBar(S.A)}</div>` : items.some(x => x.locked) ? material(c, 'support') : ''}</div>`;
 }
 function support(c) {
-  const items = c.support || [], contact = DB.portal.contact || {};
+  let items = c.support || []; const contact = DB.portal.contact || {};
+  const S = c.groups ? grpState(c) : null;
+  const nG = S ? items.filter(x => x.nhom && x.nhom.includes(S.sel)).length : 0;
+  if (S) items = items.filter(x => !x.nhom || (S.ok && x.nhom.includes(S.sel)));
   const head = `<section class="glass w span12">${intro(C('labels','learnerSupportEyebrow','Hỗ trợ học viên'), C('course','support','Hỗ trợ học viên'), C('course','supportIntro','Công cụ, hướng dẫn thực hành và kênh trao đổi với giảng viên.'))}</section>`;
   const cards = items.map(x => {
     const link = x.id === 'consult' ? contact.zaloUrl : '';
@@ -356,9 +382,45 @@ function support(c) {
       : link ? `<a class="rs-go" href="${esc(asset(link))}" target="_blank" rel="noopener">${esc(C('course','consult','Kết nối Zalo với giảng viên'))} ${icon('arrow')}</a>`
       : x.id === 'consult' ? `<span class="small muted">${esc(t('contactL'))}</span>`
       : lockedAct(c, x.url, x.action);
-    return `<article class="glass sp-c"><span class="bento-ic">${icon(x.id === 'consult' ? 'contact' : x.id === 'prompts' ? 'image' : x.id === 'tutorials' ? 'book' : 'support')}</span><div><small class="lbl">${esc(x.category || '')}</small><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${act}</div></article>`;
+    return `<article class="glass sp-c"><span class="bento-ic">${icon(x.id === 'consult' ? 'contact' : x.icon === 'image' || x.id === 'prompts' ? 'image' : x.icon === 'book' || x.id === 'tutorials' ? 'book' : 'support')}</span><div><small class="lbl">${esc(x.category || '')}</small><h3>${esc(x.title)}</h3><p>${esc(x.description || '')}</p>${act}</div></article>`;
   }).join('');
+  const tkSrc = S ? (TOOLKIT[c.id] || {})[S.sel] : null;
+  const tk = tkSrc && S.ok ? `<div id="tcBox" class="span12" data-src="${esc(tkSrc)}"></div>` : '';
+  if (S) return `<div class="grid cgrid">${head}${grpBar(S)}${S.ok ? material(c, 'support') : grpGate(c, S, nG)}${items.length ? `<div class="span12 sp-grid">${cards}</div>` : ''}${tk}</div>`;
   return `<div class="grid cgrid">${head}${material(c, 'support')}${items.length ? `<div class="span12 sp-grid">${cards}</div>` : ''}</div>`;
+}
+/* ---------- Bộ thực chiến: chỉ tải khi học viên đã đăng nhập đúng lớp ---------- */
+const TOOLKIT = {'ai-tech': {'thanh-nhac': 'data/thuc-chien/ai-tech.json'}};
+const TCL = {vi: {upd: 'Cập nhật', out: 'Đầu ra', chk: 'Kiểm tra', err: 'Lỗi hay gặp', use: 'Dùng khi', call: 'Cách gọi', desc: 'Mô tả skill', body: 'Nội dung skill', copy: 'Chép', copied: 'Đã chép', how: 'Làm cùng AI', tpl: 'Câu lệnh mẫu', note: 'Nhớ', sit: 'Tình huống', pdf: 'Tải bản PDF', load: 'Đang tải bộ thực chiến…', fail: 'Chưa tải được bộ thực chiến, bạn tải lại trang nhé.'},
+  en: {upd: 'Updated', out: 'Output', chk: 'Check', err: 'Common mistake', use: 'Use when', call: 'How to call it', desc: 'Skill description', body: 'Skill content', copy: 'Copy', copied: 'Copied', how: 'With AI', tpl: 'Prompt template', note: 'Remember', sit: 'Situation', pdf: 'Download PDF', load: 'Loading the toolkit…', fail: 'The toolkit could not load. Please reload the page.'}};
+let TC_N = 0;
+const tcCopy = (txt, label) => { const id = 'tcc' + (++TC_N); return `<div class="tc-copy"><div class="tc-cbar"><span>${esc(label || '')}</span><button type="button" class="tc-cbtn" data-copy="${id}">${esc(TCL[locale === 'en' ? 'en' : 'vi'].copy)}</button></div><pre id="${id}">${esc(txt).replace(/(\d) - (\d)/g, '$1&nbsp;-&nbsp;$2')}</pre></div>`; };
+const rng = x => esc(x).replace(/(\d) - (\d)/g, '$1&nbsp;-&nbsp;$2');
+function tcBlock(b, L) {
+  switch (b.loai) {
+    case 'doan': return `<p class="tc-txt">${rng(b.x)}</p>`;
+    case 'the': return `<div class="tc-cards">${b.muc.map(m => `<div class="tc-card"><b>${rng(m.t)}</b><p>${rng(m.x)}</p></div>`).join('')}</div>`;
+    case 'bang': return `${b.tieuDe ? `<h4>${rng(b.tieuDe)}</h4>` : ''}<div class="tc-tbl"><table><thead><tr>${b.cot.map(h => `<th>${rng(h)}</th>`).join('')}</tr></thead><tbody>${b.dong.map(r => `<tr>${r.map((v, i) => `<td data-h="${rng(b.cot[i])}">${rng(v)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    case 'check': return `${b.tieuDe ? `<h4>${rng(b.tieuDe)}</h4>` : ''}<ul class="tc-check">${b.muc.map(m => `<li>${icon('check')}<span>${rng(m)}</span></li>`).join('')}</ul>`;
+    case 'copy': return `<h4>${rng(b.tieuDe)}</h4>${b.ghiChu ? `<p class="tc-txt">${rng(b.ghiChu)}</p>` : ''}${tcCopy(b.x, b.tieuDe)}`;
+    case 'skills': return `<div class="tc-skills">${b.muc.map(k => `<details class="tc-sk"><summary><b>${rng(k.ten)}</b><code>/${rng(k.id)}</code></summary><dl><dt>${rng(L.use)}</dt><dd>${rng(k.dung)}</dd><dt>${rng(L.call)}</dt><dd>${rng(k.goi)}</dd></dl>${tcCopy(k.moTa, L.desc)}${tcCopy(k.noiDung, L.body)}</details>`).join('')}</div>`;
+    case 'buoc': return `<ol class="tc-steps">${b.muc.map((m, i) => `<li class="tc-step"><span class="tc-moc">${rng(m.moc)}</span><h4><i>${i + 1}</i>${rng(m.t)}</h4><p>${rng(m.x)}</p><p class="tc-out"><b>${rng(L.out)}:</b> ${rng(m.ra)}</p><ul class="tc-check">${m.kt.map(k => `<li>${icon('check')}<span>${rng(k)}</span></li>`).join('')}</ul><p class="tc-err"><b>${rng(L.err)}:</b> ${rng(m.loi)}</p></li>`).join('')}</ol>`;
+    case 'case': return `<div class="tc-cases">${b.muc.map(m => `<article class="tc-case"><h4>${rng(m.t)}</h4><p class="tc-sit"><b>${rng(L.sit)}:</b> ${rng(m.tinhHuong)}</p><p class="tc-lbl">${rng(L.how)}</p><ol>${m.lam.map(x => `<li>${rng(x)}</li>`).join('')}</ol>${tcCopy(m.mau, L.tpl)}<p class="tc-err"><b>${rng(L.note)}:</b> ${rng(m.luuY)}</p></article>`).join('')}</div>`;
+  }
+  return '';
+}
+async function mountTc() {
+  const box = $('#tcBox'); if (!box) return;
+  const L = TCL[locale === 'en' ? 'en' : 'vi'];
+  box.innerHTML = `<p class="small muted">${esc(L.load)}</p>`;
+  try {
+    const r = await fetch(new URL(box.dataset.src, document.baseURI), {cache: 'no-cache'}); if (!r.ok) throw 0;
+    const d = await r.json();
+    box.innerHTML = `<section class="glass w tc"><div class="tc-top"><small class="lbl">${esc(d.nhom)} · ${esc(L.upd)} ${esc(d.capNhat)}</small><h2>${esc(d.tieuDe)}</h2><p>${esc(d.gioiThieu)}</p><p class="tc-warn">${esc(d.luuY)}</p>
+      <nav class="tc-nav">${d.phan.map(p => `<a href="#${esc(p.id)}"><i>${esc(p.so)}</i>${esc(p.ten)}</a>`).join('')}${d.pdf ? `<a class="tc-pdf" href="${esc(d.pdf)}" target="_blank" rel="noopener">${esc(L.pdf)} ↗</a>` : ''}</nav></div>
+      ${d.phan.map(p => `<section class="tc-p" id="${esc(p.id)}"><div class="tc-h"><span class="tc-n">${esc(p.so)}</span><div><h3>${esc(vnb(p.ten))}</h3><p class="muted">${esc(p.ngan)}</p></div></div><p class="tc-lead">${rng(p.dan)}</p>${p.khoi.map(b => tcBlock(b, L)).join('')}</section>`).join('')}${d.ghiChuAI ? `<p class="tc-ai small muted">${esc(d.ghiChuAI)}</p>` : ''}</section>`;
+    if (location.hash) { const el = document.getElementById(location.hash.slice(1)); if (el) setTimeout(() => el.scrollIntoView({block: 'start'}), 60); }
+  } catch (_) { box.innerHTML = `<p class="small muted">${esc(L.fail)}</p>`; }
 }
 function lockedPage(c) {
   const fm = (c.formats || []).map(f => `<li><b>${esc(f.name)}: ${esc(f.duration)}</b><span>${esc(f.audience)}</span></li>`).join('');
@@ -425,7 +487,7 @@ function render() {
   if (c) document.title = locale === 'vi' ? viTitle : `${c.title} | Doan Tuan Thanh`;
   document.body.innerHTML = frame(inner);
   keepPhrases($('#view'));
-  setupFilters(); motion(); mountGsi();
+  setupFilters(); motion(); mountGsi(); mountTc();
   const tab = $('.ctabs [aria-current]'), row = $('.ctabs-in'); if (tab && row) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.offsetWidth) / 2;
   if (location.hash) { const tg = document.getElementById(location.hash.slice(1)); if (tg) setTimeout(() => tg.scrollIntoView(), 60); }
 }
@@ -439,6 +501,15 @@ function setupFilters() {
 }
 
 document.addEventListener('click', async e => {
+  const cb = e.target.closest('[data-copy]');
+  if (cb) { const pre = document.getElementById(cb.dataset.copy), txt = pre ? pre.textContent : '', L = TCL[locale === 'en' ? 'en' : 'vi'];
+    const done = () => { cb.textContent = L.copied; cb.classList.add('ok'); setTimeout(() => { cb.textContent = L.copy; cb.classList.remove('ok'); }, 1600); };
+    try { await navigator.clipboard.writeText(txt); done(); } catch (_) { const r = document.createRange(); r.selectNodeContents(pre); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); try { document.execCommand('copy'); done(); } catch (__) {} }
+    return; }
+  const gb = e.target.closest('[data-grp]');
+  if (gb && CUR) { store.set('td_grp_' + CUR.id, gb.dataset.grp); const y = scrollY; render(); scrollTo(0, y); return; }
+  const tl = e.target.closest('a[data-tc]');
+  if (tl) { const el = document.getElementById(tl.dataset.tc); if (el) { e.preventDefault(); el.scrollIntoView({behavior: 'smooth', block: 'start'}); history.replaceState(null, '', '#' + tl.dataset.tc); } return; }
   if (e.target.closest('[data-signout]')) { ACC = null; store.del ? store.del(ACC_KEY) : localStorage.removeItem(ACC_KEY); try { google.accounts.id.disableAutoSelect(); } catch (_) {} const y = scrollY; render(); scrollTo(0, y); return; }
   if (e.target.closest('[data-print]')) { window.print(); return; }
   if (e.target.closest('#themet')) { const L = !isLight(); if (L) document.documentElement.dataset.theme = 'light'; else delete document.documentElement.dataset.theme; store.set('thanh-theme', L ? 'light' : 'dark'); const b = $('#themet'); if (b) b.outerHTML = themeBtn(); return; }
