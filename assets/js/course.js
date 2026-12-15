@@ -62,9 +62,9 @@ const FOLDERS = {
   'marketing-ban-than':[{code:'MKT-01',slides:'1XuYguQEihQ-JgDk9bnwS1LExYEFYmiV2',support:'1ASccLWvLj_oDRl7fGKwurRfqyhcQq60h'}],
   /* Môn 01: mỗi ngành một thư mục bài giảng riêng, chia sẻ cho đúng lớp của ngành đó */
   'ai-tech':[{code:'AI-01',support:'1cW2qxyItzv5aq1PY5BidUvC_3pr_eGeo'},
-    {code:'Âm nhạc',slides:'1PXQNUvYqDIf-S6LL1nuDVtNv5BL5PJtI'},{code:'Điện ảnh',slides:'1gSJH37SC8bI7Xbpq_ZYE5-9XaVMa7MKy'},
-    {code:'Nhiếp ảnh',slides:'17kupRLPTYijAJrWl8Y_S3HJyt6hGBv_V'},{code:'Hội họa',slides:'1SrAwtIPgmZM3WwRvk0m4L8VOatE14nkM'},
-    {code:'Thiết kế',slides:'1YOO2Yhd8uQ3LV_CxieEsYj26lvztexRF'}],
+    {code:'Thanh nhạc',en:'Vocal Performance',slides:'1PXQNUvYqDIf-S6LL1nuDVtNv5BL5PJtI'},
+    {code:'Diễn viên kịch, điện ảnh và Đạo diễn sân khấu',en:'Stage and Screen Acting, Stage Directing',slides:'1gSJH37SC8bI7Xbpq_ZYE5-9XaVMa7MKy'},
+    {code:'Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp',en:'Photography, Painting, Fashion Design, Industrial Design',slides:'17kupRLPTYijAJrWl8Y_S3HJyt6hGBv_V'}],
   'advanced-communication':[{code:'COMM-01',slides:'1_oUSX9WRXSsJt3WTrHyZF0hbtV_wdBlI',support:'1fuwMBgnERwPqLr9UVHPr6pbqSJZVTLvi'}],
   'presentation-negotiation':[{code:'PRES-01',slides:'1adtI4dxkJV2EuI1a_3ncWMZBlXln5tRS',support:'18UiWZvfnmcI2ZTpkporlbTKQTGQY-4aU'}],
   'critical-thinking':[{code:'CRIT-01',slides:'17nJcB6lv1O_AHRao6JTFT-KHv5zI_DQY',support:'1VCKKke518tNV7hPRp9MhNQ6Hp0YbEGnU'}],
@@ -75,7 +75,7 @@ const FOLDERS = {
    Danh sách lớp nằm ở data/quyen-hoc.json dưới dạng mã băm email, không lộ email.
    Khóa thật vẫn là quyền chia sẻ thư mục Drive cho đúng email học viên. */
 const ACC_KEY = 'td_acc', ACC_API = 'https://script.google.com/macros/s/AKfycbwEhLP9_tz-QulcEzy7q68RAhMGl62lfUnj_LFegStlFpyTDvdo3o1vphrey_v1KdhOjw/exec';
-const NGANH_FOLDER = {'thanh-nhac':'Âm nhạc','am-nhac':'Âm nhạc','dien-anh':'Điện ảnh','nhiep-anh':'Nhiếp ảnh','hoi-hoa':'Hội họa','thiet-ke':'Thiết kế'};
+const NGANH_FOLDER = {'thanh-nhac':'Thanh nhạc','dien-vien':'Diễn viên kịch, điện ảnh và Đạo diễn sân khấu','tao-hinh-thiet-ke':'Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp'};
 let ROSTER = {gv: [], lop: {}, sv: {}}, ACC = null, CUR = null;
 try { ACC = JSON.parse(localStorage.getItem(ACC_KEY)); if (!ACC || !ACC.h || ACC.exp < Date.now()) ACC = null; } catch (_) { ACC = null; }
 async function loadRoster() {
@@ -133,6 +133,8 @@ async function mountGsi() {
   } catch (_) { box.innerHTML = `<span class="small muted">${esc(t('accErr'))}</span>`; }
 }
 
+const VNB = ['Diễn viên','điện ảnh','Đạo diễn','sân khấu','Nhiếp ảnh','Hội họa','Thiết kế','thời trang','công nghiệp','Thanh nhạc','Vocal Performance','Stage Directing','Fashion Design','Industrial Design'];
+const vnb = x => VNB.reduce((a, w) => a.split(w).join(w.replace(' ', '\u00a0')), String(x || ''));
 /* Môn có phần nộp bài trực tuyến */
 const CLASSROOM = ['ai-tech'];
 
@@ -255,7 +257,7 @@ function material(c, section) {
   const links = pending || A.st !== 'ok' ? [] : A.gv || all.length < 2 || section !== 'slides' ? all : all.filter(g => A.nganh.has(g.code));
   const text = pending ? c.lectureAccess.pendingMessage : A.st === 'out' ? t('accOut') : A.st === 'none' ? t('accNone')(ACC.email) : t('matNote');
   const acts = pending ? '' : A.st === 'out' ? '<div id="gsiBtn" class="gsi-btn"></div>'
-    : A.st === 'none' ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${all.length > 1 && section === 'slides' ? esc(t('lectOf')) + ' ' + esc(g.code) : esc(t('openFolder')) + ' · ' + esc(g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`;
+    : A.st === 'none' ? '' : links.length ? links.map(g => `<a class="btn pri" href="https://drive.google.com/drive/folders/${g[section]}" target="_blank" rel="noopener noreferrer">${all.length > 1 && section === 'slides' ? esc(t('lectOf')) + ' ' + esc(vnb(locale === 'en' && g.en || g.code)) : esc(t('openFolder')) + ' · ' + esc(locale === 'en' && g.en || g.code)} ↗</a>`).join('') : `<span class="small muted">${esc(t('matNone'))}</span>`;
   return `<section class="glass w span12 mat"><span class="mat-ic">${icon('lock')}</span><div class="mat-txt"><h3>${esc(t('matH'))}</h3><p>${esc(text)}</p>${accBar(A)}</div>
   <div class="row mat-act">${acts}<a class="btn" href="${PAGES.contact}">${esc(t('contactL'))}</a></div></section>`;
 }
@@ -311,7 +313,7 @@ function syllabus(c) {
   ${sessions.length ? `<section class="span12 tl-wrap">${intro(t('plan'), C('labels','sessionPlanTitle','Kế hoạch nội dung'), c.sessionPlanNote || t('planP'))}
    <ol class="tl" id="tl"><span class="tl-line" aria-hidden="true"><i></i></span>${sessions.map(x => `<li class="tl-it"><span class="tl-node">${String(x.number).padStart(2,'0')}</span><article class="glass tl-card"><div class="tl-top">${x.method ? `<span class="chip-s">${esc(x.method)}</span>` : ''}${x.duration ? `<span class="tl-dur">${icon('clock')} ${esc(x.duration)}</span>` : ''}</div><h3>${esc(x.title)}</h3><p>${esc(x.focus)}</p>${x.output ? `<div class="tl-out"><small>${esc(C('labels','outputLabel',t('output')))}</small><span>${esc(x.output)}</span></div>` : ''}</article></li>`).join('')}</ol></section>` : ''}
   ${tracks.length ? `<section class="glass w span12" id="course-practice">${intro(C('labels','tracksTitle','Thực hành'), c.tracksTitle || C('labels','tracksTitle','Thực hành theo chuyên ngành'), c.tracksIntro || C('course','trackIntro',''))}
-   <div class="trk">${tracks.map(x => `<article class="trk-c">${x.image ? `<div class="trk-img"><img src="${esc(asset(x.image))}" alt="${esc(x.title)}" loading="lazy" decoding="async" width="900" height="600"><span>${esc(x.short || '')}</span></div>` : ''}<div class="trk-copy"><h3>${esc(x.title)}</h3><p>${esc(x.subtitle || '')}</p><details><summary>${esc(C('course','trackDetails',C('labels','trackDetailsLabel','Xem nhiệm vụ và sản phẩm')))}</summary><dl><dt>${esc(C('labels','taskLabel','Nhiệm vụ'))}</dt><dd>${esc(x.task)}</dd><dt>${esc(C('labels','workflowLabel','Các bước'))}</dt><dd>${esc(x.workflow)}</dd><dt>${esc(C('labels','productLabel','Sản phẩm'))}</dt><dd>${esc(x.product)}</dd><dt>${esc(C('labels','toolsLabel','Công cụ'))}</dt><dd>${esc(x.tools)}</dd></dl></details></div></article>`).join('')}</div>
+   <div class="trk">${tracks.map(x => `<article class="trk-c">${x.image ? `<div class="trk-img"><img src="${esc(asset(x.image))}" alt="${esc(x.title)}" loading="lazy" decoding="async" width="900" height="600"><span>${esc(x.short || '')}</span></div>` : ''}<div class="trk-copy"><h3>${esc(vnb(x.title))}</h3><p>${esc(x.subtitle || '')}</p><details><summary>${esc(C('course','trackDetails',C('labels','trackDetailsLabel','Xem nhiệm vụ và sản phẩm')))}</summary><dl><dt>${esc(C('labels','taskLabel','Nhiệm vụ'))}</dt><dd>${esc(x.task)}</dd><dt>${esc(C('labels','workflowLabel','Các bước'))}</dt><dd>${esc(x.workflow)}</dd><dt>${esc(C('labels','productLabel','Sản phẩm'))}</dt><dd>${esc(x.product)}</dd><dt>${esc(C('labels','toolsLabel','Công cụ'))}</dt><dd>${esc(x.tools)}</dd></dl></details></div></article>`).join('')}</div>
    ${c.portfolio ? `<div class="pf"><div><small>${esc(c.portfolio.meta || '')}</small><h3>${esc(c.portfolio.title)}</h3></div><ul>${(c.portfolio.items || []).map(i => `<li>${icon('check')}<span>${esc(i)}</span></li>`).join('')}</ul></div>` : ''}</section>` : ''}
   <section class="glass w span6">${intro('', C('labels','teachingApproachTitle','Phương pháp học tập'), '')}${bullets(s.teachingApproach)}</section>
   <section class="glass w span6">${intro('', C('labels','assessmentTitle','Đánh giá kết quả'), '')}<div class="asm">${(s.assessment || []).map(x => `<div class="asm-r"><strong>${esc(x.weight)}</strong><div><b>${esc(x.name)}</b><p>${esc(x.description)}</p></div></div>`).join('')}</div>${s.assessmentNote ? `<p class="note">${esc(s.assessmentNote)}</p>` : ''}</section>

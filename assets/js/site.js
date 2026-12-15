@@ -72,7 +72,7 @@ vi:{
  clLbl:'Không gian lớp học',clP:'Chọn ngành, chọn lớp để xem lịch học từng buổi, phòng học và vào nộp bài đúng lớp của bạn.',
  clS:['Dành cho học viên','Nộp bài','Đăng nhập bằng tài khoản Google đã đăng ký với giảng viên, chọn buổi rồi tải bài lên. Bạn xem lại được bài đã nộp và điểm khi giảng viên công bố.',['Nộp file Word, PDF, PowerPoint, ảnh chụp hoặc video','Nộp lại trong thời gian mở sẽ thay bài cũ','Thông tin bài nộp chỉ giảng viên xem được'],'Vào nộp bài'],
  clT:['Dành cho giảng viên','Chấm điểm','Khu vực dành riêng cho giảng viên.','Vào trang chấm'],
- clMat:'Mở bài giảng của ngành',clMatNote:'Bài giảng mở bằng tài khoản Google đã đăng ký với giảng viên, mỗi ngành chỉ xem được bài giảng của ngành mình.',clStep1:'Chọn ngành',clStep2:'Chọn lớp',clPick:'Chọn một lớp để xem lịch học.',clLoading:'Đang tải lịch lớp',clErr:'Chưa tải được lịch lớp. Vui lòng tải lại trang.',
+ clMat:'Mở bài giảng của ngành',clMatNote:'Bài giảng mở bằng tài khoản Google đã đăng ký với giảng viên, mỗi ngành chỉ xem được bài giảng của ngành mình.',clStep1:'Chọn ngành',clStep2:'Chọn lớp',clLock:'Tạm khóa',clPick:'Chọn một lớp để xem lịch học.',clLoading:'Đang tải lịch lớp',clErr:'Chưa tải được lịch lớp. Vui lòng tải lại trang.',
  clCur:'Lớp đang chọn',clRoom:'Phòng',clSize:'Sĩ số',clSess:'buổi',clB:'Buổi',clNext:n=>`Buổi ${n} bắt đầu sau`,clLive:n=>`Đang diễn ra buổi ${n}, còn`,clDone:'Lớp đã hoàn thành cả ba buổi',
  clU:['ngày','giờ','phút','giây'],clSt:{soon:'Sắp diễn ra',live:'Đang diễn ra',done:'Đã xong'},clGo:m=>`Nộp bài lớp ${m}`,clFirst:'Buổi đầu',clStudents:'học viên',
  clWd:['Chủ Nhật','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'],clNote:'Mỗi lớp có mã riêng do giảng viên cấp. Học viên chưa có tên trong danh sách lớp sẽ không vào được phần nộp bài.',
@@ -137,7 +137,7 @@ en:{
  clLbl:'Class space',clP:'Pick your major and class to see the schedule for each session, the room, and hand in work to the right class.',
  clS:['For learners','Hand in work','Sign in with the Google account you registered with the lecturer, pick the session and upload your work. You can review what you sent and see your score once it is published.',['Word, PDF, PowerPoint, photos or video','A new upload while the session is open replaces the old one','Only the lecturer can see your submission'],'Hand in work'],
  clT:['For the lecturer','Grading','This area is for the lecturer only.','Open grading'],
- clMat:'Open your major\'s lectures',clMatNote:'Lectures open with the Google account you registered with the lecturer. Each major can only see its own lectures.',clStep1:'Pick a major',clStep2:'Pick a class',clPick:'Pick a class to see its schedule.',clLoading:'Loading class schedule',clErr:'Could not load the class schedule. Please reload the page.',
+ clMat:'Open your major\'s lectures',clMatNote:'Lectures open with the Google account you registered with the lecturer. Each major can only see its own lectures.',clStep1:'Pick a major',clStep2:'Pick a class',clLock:'Locked',clPick:'Pick a class to see its schedule.',clLoading:'Loading class schedule',clErr:'Could not load the class schedule. Please reload the page.',
  clCur:'Selected class',clRoom:'Room',clSize:'Class size',clSess:'sessions',clB:'Session',clNext:n=>`Session ${n} starts in`,clLive:n=>`Session ${n} is on now, ends in`,clDone:'All three sessions are complete',
  clU:['days','hrs','min','sec'],clSt:{soon:'Upcoming',live:'On now',done:'Done'},clGo:m=>`Hand in work for ${m}`,clFirst:'First session',clStudents:'learners',
  clWd:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],clNote:'Each class has its own code from the lecturer. Learners who are not on the class list cannot open the submission page.',
@@ -617,6 +617,8 @@ let CL=null,clTimers=[],clRaf=0,clIO=null;
 const clKey='thanh-lop';
 const clStart=(b,end)=>{const g=String(b.gio).split(/\s*-\s*/);return new Date(`${b.ngay}T${(end?g[1]:g[0])||'00:00'}:00+07:00`)};
 const clDate=d=>{const x=new Date(d+'T12:00:00+07:00'),w=t('clWd')[x.getUTCDay()],[y,m,dd]=d.split('-');return `${w}, ${dd}/${m}/${y}`};
+const VNB=['Diễn viên','điện ảnh','Đạo diễn','sân khấu','Nhiếp ảnh','Hội họa','Thiết kế','thời trang','công nghiệp','Thanh nhạc','Vocal Performance','Stage Directing','Fashion Design','Industrial Design'];
+const vnb=x=>VNB.reduce((a,w)=>a.split(w).join(w.replace(' ','\u00a0')),String(x||''));
 async function clPaint(){
  clTimers.forEach(clearInterval);clTimers=[];cancelAnimationFrame(clRaf);clIO?.disconnect();
  if(page!=='classroom')return;
@@ -625,13 +627,13 @@ async function clPaint(){
  ck();clTimers.push(setInterval(ck,1000));
  try{if(!CL)CL=await fetch('data/lop-hoc.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()})}catch(_){const m=document.getElementById('clMaj');if(m)m.innerHTML=`<span class="small muted">${esc(t('clErr'))}</span>`;return}
  const N=CL.nganh||[];let sel={};try{sel=JSON.parse(localStorage.getItem(clKey))||{}}catch(_){}
- const qp=new URLSearchParams(location.search).get('lop');if(qp){for(const n of N){const l=(n.lop||[]).find(x=>x.ma.toUpperCase()===qp.toUpperCase());if(l){sel={n:n.id,l:l.ma}}}}
- if(!N.find(n=>n.id===sel.n))sel={n:N.length===1?N[0].id:'',l:''};
+ const qp=new URLSearchParams(location.search).get('lop');if(qp){for(const n of N.filter(x=>!x.khoa)){const l=(n.lop||[]).find(x=>x.ma.toUpperCase()===qp.toUpperCase());if(l){sel={n:n.id,l:l.ma}}}}
+ const NO=N.filter(n=>!n.khoa);if(!NO.find(n=>n.id===sel.n))sel={n:NO.length===1?NO[0].id:'',l:''};
  const en=lang==='en';
  const save=()=>{try{localStorage.setItem(clKey,JSON.stringify(sel))}catch(_){}};
  const paint=()=>{
   const maj=document.getElementById('clMaj'),cls=document.getElementById('clCls'),det=document.getElementById('clDet');if(!maj)return;
-  maj.innerHTML=N.map(n=>`<button type="button" class="cl-maj" data-n="${esc(n.id)}" aria-pressed="${n.id===sel.n}"><b>${esc(en&&n.tenEn||n.ten)}</b><small>${esc(en&&n.truongEn||n.truong||'')}</small><em>${(n.lop||[]).length}</em></button>`).join('');
+  maj.innerHTML=N.map(n=>n.khoa?`<div class="cl-maj is-lock" aria-disabled="true"><b>${esc(vnb(en&&n.tenEn||n.ten))}</b><small>${esc(en&&n.truongEn||n.truong||'')}</small><em class="cl-lk">${esc(t('clLock'))}</em></div>`:`<button type="button" class="cl-maj" data-n="${esc(n.id)}" aria-pressed="${n.id===sel.n}"><b>${esc(vnb(en&&n.tenEn||n.ten))}</b><small>${esc(en&&n.truongEn||n.truong||'')}</small><em>${(n.lop||[]).length}</em></button>`).join('');
   const n=N.find(x=>x.id===sel.n);
   cls.innerHTML=n?(n.lop||[]).map(l=>`<button type="button" class="cl-cls" data-l="${esc(l.ma)}" aria-pressed="${l.ma===sel.l}"><span class="cl-code">${esc(l.ma)}</span><b>${esc(l.ten)}</b><small>${esc(t('clFirst'))}: ${esc(clDate(l.buoi[0].ngay))}</small><span class="cl-tags"><span>${esc(t('clRoom'))} ${esc(l.phong)}</span><span>${esc(l.siSo)} ${esc(t('clStudents'))}</span></span></button>`).join(''):'';
   const l=n&&(n.lop||[]).find(x=>x.ma===sel.l);
@@ -656,7 +658,7 @@ async function clPaint(){
  };
  paint();
  const box=document.querySelector('.cl-pick');
- box?.addEventListener('click',e=>{const m=e.target.closest('.cl-maj'),c=e.target.closest('.cl-cls');
+ box?.addEventListener('click',e=>{const m=e.target.closest('.cl-maj:not(.is-lock)'),c=e.target.closest('.cl-cls');
   if(m){sel={n:m.dataset.n,l:sel.n===m.dataset.n?sel.l:''};save();paint()}
   if(c){sel.l=c.dataset.l;save();paint();if(innerWidth<900)document.getElementById('clDet')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'})}});
 }
