@@ -1,5 +1,29 @@
 [
  {
+  "slug": "bao-cao-ben-vung-can-so-lieu",
+  "title": "Báo cáo bền vững cần số liệu thật: bài học từ mùa báo cáo 2026",
+  "date": "2026-12-20",
+  "cat": "Kiến thức",
+  "min": 4,
+  "img": "assets/images/blog/bao-cao-ben-vung-can-so-lieu.jpg"
+ },
+ {
+  "slug": "ai-chon-thuong-hieu-thay-khach-hang",
+  "title": "Khi AI chọn thương hiệu thay khách hàng: marketing 2027 đổi gì",
+  "date": "2026-12-20",
+  "cat": "Xu hướng",
+  "min": 3,
+  "img": "assets/images/blog/ai-chon-thuong-hieu-thay-khach-hang.jpg"
+ },
+ {
+  "slug": "dung-ai-nhieu-chua-tao-gia-tri",
+  "title": "Dùng AI nhiều chưa chắc đã tạo ra giá trị: đọc khảo sát PwC 2026",
+  "date": "2026-12-20",
+  "cat": "Xu hướng",
+  "min": 4,
+  "img": "assets/images/blog/dung-ai-nhieu-chua-tao-gia-tri.jpg"
+ },
+ {
   "slug": "tu-hoi-ai-den-giao-viec-cho-ai",
   "title": "Từ hỏi AI đến giao việc cho AI: người đi làm cần chuẩn bị gì",
   "date": "2026-12-05",
