@@ -28,12 +28,41 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&family=Dancing+Script:wght@600;700&display=swap">
-<link rel="stylesheet" href="assets/css/site.css?v=20261204c">
+<link rel="stylesheet" href="assets/css/site.css?v=20261213">
 <script>try{if(localStorage.getItem('thanh-portal-language')==='en')document.documentElement.lang='en'}catch(e){}</script>
-<script src="assets/js/site.js?v=20261204c" defer></script>
-</head>
+<script src="assets/js/site.js?v=20261213" defer></script>
+<style id="post-style">
+.post-hero{position:relative;box-shadow:0 24px 60px -28px rgba(139,22,142,.7);outline:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.post-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,7,16,.45));pointer-events:none}
+.post-hero img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.post-hero:hover img{transform:scale(1.03)}
+.post-cat{background:linear-gradient(135deg,#D51F25,#8B168E);color:#fff;letter-spacing:.02em}
+.post h1{background:linear-gradient(120deg,var(--ink) 55%,#e9b85a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.post-stats .stat{position:relative;overflow:hidden;backdrop-filter:blur(10px)}
+.post-stats .stat::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,#D51F25,#8B168E,#C88A24)}
+.post .ig{position:relative;overflow:hidden}
+.post .ig::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,#8B168E 35%,transparent),transparent 70%);pointer-events:none}
+.post-box{border:1px solid transparent;border-left:0;background:linear-gradient(var(--glass2),var(--glass2)) padding-box,linear-gradient(135deg,#D51F25,#8B168E 55%,#C88A24) border-box}
+.post-box h3{display:flex;align-items:center;gap:8px}.post-box h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+.post-body{counter-reset:h}
+.post-body h2{counter-increment:h;display:flex;gap:12px;align-items:baseline;padding-top:.4em;border-top:1px solid var(--line)}
+.post-body h2::before{content:counter(h,decimal-leading-zero);font-size:.72em;font-weight:900;color:var(--acc);min-width:1.8em}
+.post-body ul{list-style:none;padding-left:0}
+.post-body ul li{position:relative;padding-left:1.4em}
+.post-body ul li::before{content:"";position:absolute;left:.2em;top:.72em;width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,#D51F25,#C88A24)}
+.post-body b{color:var(--ink);background:linear-gradient(transparent 62%,color-mix(in srgb,#C88A24 30%,transparent) 0)}
+.post-fig{margin:1.6em -8px;border-radius:18px;overflow:hidden;background:var(--glass2);border:1px solid var(--line)}
+.post-fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.post-fig figcaption{padding:10px 16px;font-size:13.5px;color:var(--mute);border-top:1px solid var(--line)}
+.post-more{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+.post-more summary{font-size:17px}
+.post-course{background:linear-gradient(120deg,color-mix(in srgb,#8B168E 28%,transparent),color-mix(in srgb,#D51F25 18%,transparent));border:1px solid var(--line)}
+.post-course a{color:var(--ink)}
+@supports (animation-timeline:scroll()){.post-progress{position:fixed;left:0;top:0;width:100%;height:3px;z-index:9999;transform-origin:0 50%;background:linear-gradient(90deg,#D51F25,#8B168E,#C88A24);animation:postProg linear both;animation-timeline:scroll(root)}@keyframes postProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+@media (max-width:640px){.post-fig{margin:1.4em 0}.post-body h2{gap:8px}}
+@media (prefers-reduced-motion:reduce){.post-hero img{transition:none}.post-progress{display:none}}
+</style></head>
 <body data-page="post">
-<article class="post"><figure class="post-hero"><img src="assets/images/blog/vi-sao-nha-tuyen-dung-van-dat-giao-tiep-len-hang-dau.jpg" alt="Có AI rồi, vì sao nhà tuyển dụng vẫn đặt giao tiếp lên hàng đầu"></figure><header class="post-head"><span class="post-meta"><span class="post-cat">Xu hướng</span><span>05/12/2026 · 3 phút đọc</span></span><h1>Có AI rồi, vì sao nhà tuyển dụng vẫn đặt giao tiếp lên hàng đầu</h1><p class="post-lead">Kỹ năng AI xuất hiện ngày càng nhiều trong tin tuyển dụng, nhưng các khảo sát năm 2026 cho thấy giao tiếp, giải quyết vấn đề và thích ứng vẫn là điều doanh nghiệp tìm kiếm nhiều nhất.</p><p class="post-by">Tác giả: <a href="gioi-thieu.html">Đoàn Tuấn Thanh</a></p></header><div class="post-stats"><div class="stat fx"><div class="stat-v"><b data-count="600">0</b><sup>+</sup></div><span>Nhà tuyển dụng trong khảo sát GMAC xếp giao tiếp vào nhóm kỹ năng hàng đầu</span></div><div class="stat fx"><div class="stat-v"><b data-count="12">0</b></div><span>Điểm phần trăm giao tiếp của sinh viên mới ra trường thấp hơn kỳ vọng</span></div><div class="stat fx"><div class="stat-v"><b data-count="74">0</b><sup>%</sup></div><span>Lượt nhắc kỹ năng AI trong CV gắn với dự án thật</span></div></div><div class="ig ig-gap fx"><h3 class="ig-title">Sinh viên mới tốt nghiệp so với kỳ vọng doanh nghiệp</h3><p class="ig-sub">Chênh lệch theo điểm phần trăm, khảo sát BUV 2026</p><div class="gap-row"><span>Giao tiếp</span><div class="gap-bar"><i class="neg" style="--v:12"></i></div><b>12 ↓</b></div><div class="gap-row"><span>Thích ứng</span><div class="gap-bar"><i class="neg" style="--v:11"></i></div><b>11 ↓</b></div><div class="gap-row"><span>Năng lực số</span><div class="gap-bar"><i class="pos" style="--v:3"></i></div><b>3 ↑</b></div><p class="ig-foot">Công cụ không phải điểm yếu. Khoảng trống nằm ở cách làm việc với con người.</p></div><div class="post-box fx"><h3>Ba việc sinh viên có thể làm ngay</h3>
+<article class="post"><div class="post-progress" aria-hidden="true"></div><figure class="post-hero"><img src="assets/images/blog/vi-sao-nha-tuyen-dung-van-dat-giao-tiep-len-hang-dau.jpg" alt="Có AI rồi, vì sao nhà tuyển dụng vẫn đặt giao tiếp lên hàng đầu" width="1600" height="900" fetchpriority="high"></figure><header class="post-head"><span class="post-meta"><span class="post-cat">Xu hướng</span><span>05/12/2026 · 3 phút đọc</span></span><h1>Có AI rồi, vì sao nhà tuyển dụng vẫn đặt giao tiếp lên hàng đầu</h1><p class="post-lead">Kỹ năng AI xuất hiện ngày càng nhiều trong tin tuyển dụng, nhưng các khảo sát năm 2026 cho thấy giao tiếp, giải quyết vấn đề và thích ứng vẫn là điều doanh nghiệp tìm kiếm nhiều nhất.</p><p class="post-by">Tác giả: <a href="gioi-thieu.html">Đoàn Tuấn Thanh</a></p></header><div class="post-stats"><div class="stat fx"><div class="stat-v"><b data-count="600">0</b><sup>+</sup></div><span>Nhà tuyển dụng trong khảo sát GMAC xếp giao tiếp vào nhóm kỹ năng hàng đầu</span></div><div class="stat fx"><div class="stat-v"><b data-count="12">0</b></div><span>Điểm phần trăm giao tiếp của sinh viên mới ra trường thấp hơn kỳ vọng</span></div><div class="stat fx"><div class="stat-v"><b data-count="74">0</b><sup>%</sup></div><span>Lượt nhắc kỹ năng AI trong CV gắn với dự án thật</span></div></div><div class="ig ig-gap fx"><h3 class="ig-title">Sinh viên mới tốt nghiệp so với kỳ vọng doanh nghiệp</h3><p class="ig-sub">Chênh lệch theo điểm phần trăm, khảo sát BUV 2026</p><div class="gap-row"><span>Giao tiếp</span><div class="gap-bar"><i class="neg" style="--v:12"></i></div><b>12 ↓</b></div><div class="gap-row"><span>Thích ứng</span><div class="gap-bar"><i class="neg" style="--v:11"></i></div><b>11 ↓</b></div><div class="gap-row"><span>Năng lực số</span><div class="gap-bar"><i class="pos" style="--v:3"></i></div><b>3 ↑</b></div><p class="ig-foot">Công cụ không phải điểm yếu. Khoảng trống nằm ở cách làm việc với con người.</p></div><div class="post-box fx"><h3>Ba việc sinh viên có thể làm ngay</h3>
 <ul>
 <li><b>Tóm tắt yêu cầu trước khi bắt tay vào làm.</b> Sau mỗi lần nhận bài tập nhóm, viết lại trong ba câu mục tiêu, sản phẩm cần nộp và tiêu chí đánh giá, rồi gửi cả nhóm xác nhận.</li>
 <li><b>Thuyết trình ít nhất một lần mỗi tháng,</b> dù chỉ năm phút trước lớp hay câu lạc bộ, và xin một nhận xét cụ thể sau mỗi lần nói.</li>

@@ -28,12 +28,41 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;0,900;1,300&family=Dancing+Script:wght@600;700&display=swap">
-<link rel="stylesheet" href="assets/css/site.css?v=20261204c">
+<link rel="stylesheet" href="assets/css/site.css?v=20261213">
 <script>try{if(localStorage.getItem('thanh-portal-language')==='en')document.documentElement.lang='en'}catch(e){}</script>
-<script src="assets/js/site.js?v=20261204c" defer></script>
-</head>
+<script src="assets/js/site.js?v=20261213" defer></script>
+<style id="post-style">
+.post-hero{position:relative;box-shadow:0 24px 60px -28px rgba(139,22,142,.7);outline:1px solid color-mix(in srgb,var(--ink) 12%,transparent)}
+.post-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(12,7,16,.45));pointer-events:none}
+.post-hero img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.post-hero:hover img{transform:scale(1.03)}
+.post-cat{background:linear-gradient(135deg,#D51F25,#8B168E);color:#fff;letter-spacing:.02em}
+.post h1{background:linear-gradient(120deg,var(--ink) 55%,#e9b85a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.post-stats .stat{position:relative;overflow:hidden;backdrop-filter:blur(10px)}
+.post-stats .stat::before{content:"";position:absolute;left:0;top:0;right:0;height:3px;background:linear-gradient(90deg,#D51F25,#8B168E,#C88A24)}
+.post .ig{position:relative;overflow:hidden}
+.post .ig::before{content:"";position:absolute;width:260px;height:260px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,#8B168E 35%,transparent),transparent 70%);pointer-events:none}
+.post-box{border:1px solid transparent;border-left:0;background:linear-gradient(var(--glass2),var(--glass2)) padding-box,linear-gradient(135deg,#D51F25,#8B168E 55%,#C88A24) border-box}
+.post-box h3{display:flex;align-items:center;gap:8px}.post-box h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--acc);box-shadow:0 0 12px var(--acc)}
+.post-body{counter-reset:h}
+.post-body h2{counter-increment:h;display:flex;gap:12px;align-items:baseline;padding-top:.4em;border-top:1px solid var(--line)}
+.post-body h2::before{content:counter(h,decimal-leading-zero);font-size:.72em;font-weight:900;color:var(--acc);min-width:1.8em}
+.post-body ul{list-style:none;padding-left:0}
+.post-body ul li{position:relative;padding-left:1.4em}
+.post-body ul li::before{content:"";position:absolute;left:.2em;top:.72em;width:7px;height:7px;border-radius:50%;background:linear-gradient(135deg,#D51F25,#C88A24)}
+.post-body b{color:var(--ink);background:linear-gradient(transparent 62%,color-mix(in srgb,#C88A24 30%,transparent) 0)}
+.post-fig{margin:1.6em -8px;border-radius:18px;overflow:hidden;background:var(--glass2);border:1px solid var(--line)}
+.post-fig img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.post-fig figcaption{padding:10px 16px;font-size:13.5px;color:var(--mute);border-top:1px solid var(--line)}
+.post-more{border-color:color-mix(in srgb,var(--acc) 40%,var(--line))}
+.post-more summary{font-size:17px}
+.post-course{background:linear-gradient(120deg,color-mix(in srgb,#8B168E 28%,transparent),color-mix(in srgb,#D51F25 18%,transparent));border:1px solid var(--line)}
+.post-course a{color:var(--ink)}
+@supports (animation-timeline:scroll()){.post-progress{position:fixed;left:0;top:0;width:100%;height:3px;z-index:9999;transform-origin:0 50%;background:linear-gradient(90deg,#D51F25,#8B168E,#C88A24);animation:postProg linear both;animation-timeline:scroll(root)}@keyframes postProg{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+@media (max-width:640px){.post-fig{margin:1.4em 0}.post-body h2{gap:8px}}
+@media (prefers-reduced-motion:reduce){.post-hero img{transition:none}.post-progress{display:none}}
+</style></head>
 <body data-page="post">
-<article class="post"><figure class="post-hero"><img src="assets/images/blog/tu-hoi-ai-den-giao-viec-cho-ai.jpg" alt="Từ hỏi AI đến giao việc cho AI: người đi làm cần chuẩn bị gì"></figure><header class="post-head"><span class="post-meta"><span class="post-cat">Kiến thức</span><span>05/12/2026 · 3 phút đọc</span></span><h1>Từ hỏi AI đến giao việc cho AI: người đi làm cần chuẩn bị gì</h1><p class="post-lead">AI đang chuyển từ công cụ trả lời câu hỏi sang trợ lý nhận việc. Bài viết gợi ý bốn kỹ năng giúp người đi làm giao việc cho AI hiệu quả mà vẫn giữ trách nhiệm với kết quả.</p><p class="post-by">Tác giả: <a href="gioi-thieu.html">Đoàn Tuấn Thanh</a></p></header><div class="post-stats"><div class="stat fx"><div class="stat-v"><b data-count="40">0</b><sup>%</sup></div><span>Vị trí trong 2.000 doanh nghiệp lớn nhất làm việc trực tiếp với AI agent năm 2026</span></div><div class="stat fx"><div class="stat-v"><b data-count="49">0</b><sup>%</sup></div><span>Cuộc trò chuyện với Copilot phục vụ phân tích, giải quyết vấn đề, hoạch định</span></div><div class="stat fx"><div class="stat-v"><b data-count="62">0</b><sup>%</sup></div><span>Mức chênh lệch lương dành cho người có kỹ năng AI</span></div></div><div class="ig ig-steps fx"><h3 class="ig-title">Bốn bước giao việc cho AI</h3><ol><li><span class="n">1</span><b>Viết bản giao việc</b><small>Mục tiêu, bối cảnh, tiêu chuẩn, điều không được làm</small></li><li><span class="n">2</span><b>Chia thành bước nhỏ</b><small>Mỗi bước có đầu ra kiểm tra được</small></li><li><span class="n">3</span><b>Kiểm chứng</b><small>Đối chiếu số liệu, đọc bằng mắt người nhận</small></li><li><span class="n">4</span><b>Giữ trách nhiệm</b><small>Kết quả mang tên bạn, dữ liệu đúng ranh giới</small></li></ol></div><div class="post-box fx"><h3>Gợi ý thực hành trong tuần này</h3>
+<article class="post"><div class="post-progress" aria-hidden="true"></div><figure class="post-hero"><img src="assets/images/blog/tu-hoi-ai-den-giao-viec-cho-ai.jpg" alt="Từ hỏi AI đến giao việc cho AI: người đi làm cần chuẩn bị gì" width="1600" height="900" fetchpriority="high"></figure><header class="post-head"><span class="post-meta"><span class="post-cat">Kiến thức</span><span>05/12/2026 · 3 phút đọc</span></span><h1>Từ hỏi AI đến giao việc cho AI: người đi làm cần chuẩn bị gì</h1><p class="post-lead">AI đang chuyển từ công cụ trả lời câu hỏi sang trợ lý nhận việc. Bài viết gợi ý bốn kỹ năng giúp người đi làm giao việc cho AI hiệu quả mà vẫn giữ trách nhiệm với kết quả.</p><p class="post-by">Tác giả: <a href="gioi-thieu.html">Đoàn Tuấn Thanh</a></p></header><div class="post-stats"><div class="stat fx"><div class="stat-v"><b data-count="40">0</b><sup>%</sup></div><span>Vị trí trong 2.000 doanh nghiệp lớn nhất làm việc trực tiếp với AI agent năm 2026</span></div><div class="stat fx"><div class="stat-v"><b data-count="49">0</b><sup>%</sup></div><span>Cuộc trò chuyện với Copilot phục vụ phân tích, giải quyết vấn đề, hoạch định</span></div><div class="stat fx"><div class="stat-v"><b data-count="62">0</b><sup>%</sup></div><span>Mức chênh lệch lương dành cho người có kỹ năng AI</span></div></div><div class="ig ig-steps fx"><h3 class="ig-title">Bốn bước giao việc cho AI</h3><ol><li><span class="n">1</span><b>Viết bản giao việc</b><small>Mục tiêu, bối cảnh, tiêu chuẩn, điều không được làm</small></li><li><span class="n">2</span><b>Chia thành bước nhỏ</b><small>Mỗi bước có đầu ra kiểm tra được</small></li><li><span class="n">3</span><b>Kiểm chứng</b><small>Đối chiếu số liệu, đọc bằng mắt người nhận</small></li><li><span class="n">4</span><b>Giữ trách nhiệm</b><small>Kết quả mang tên bạn, dữ liệu đúng ranh giới</small></li></ol></div><div class="post-box fx"><h3>Gợi ý thực hành trong tuần này</h3>
 <ul>
 <li>Chọn một việc lặp lại hằng tuần, chẳng hạn tổng hợp báo cáo hay soạn biên bản họp.</li>
 <li>Viết bản giao việc cho AI theo đủ bốn phần ở trên.</li>
