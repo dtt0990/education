@@ -21,7 +21,7 @@
         "có ai không",
         "chào ad"
       ],
-      "a": "Chào bạn, mình là trợ lý tự động của cổng học tập THANH ĐOÀN. Mình trả lời nhanh về các môn học, lịch lớp, cách nộp bài và cách học riêng cùng giảng viên. Bạn muốn hỏi gì?",
+      "a": "Chào bạn, mình là trợ lý tự động của cổng học tập THANH ĐOÀN. Mình trả lời nhanh về các môn học, cách nộp bài và cách học riêng cùng giảng viên. Bạn muốn hỏi gì?",
       "en": {
         "q": [
           "hello",
@@ -29,7 +29,7 @@
           "good morning",
           "hey"
         ],
-        "a": "Hi, I am the automatic assistant of the THANH ĐOÀN learning portal. I can help with courses, class schedules, submissions and private lessons. What would you like to know?"
+        "a": "Hi, I am the automatic assistant of the THANH ĐOÀN learning portal. I can help with courses, submissions and private lessons. What would you like to know?"
       }
     },
     {
@@ -547,7 +547,7 @@
         "lớp em học phòng nào",
         "lịch lớp"
       ],
-      "a": "Trang Lớp học cho bạn chọn ngành rồi chọn lớp để xem lịch từng buổi, phòng học, việc cần làm và nút nộp bài đúng lớp. Bạn có thể hỏi mình luôn, ví dụ \"lịch lớp K31C\".",
+      "a": "Lịch dạy các lớp đang tạm khóa để điều chỉnh. Giảng viên sẽ cập nhật lại trên trang Lớp học khi có lịch mới. Cần gấp, bạn liên hệ trực tiếp giảng viên.",
       "act": [
         [
           "Mở trang Lớp học",
@@ -560,7 +560,7 @@
           "class schedule",
           "which room"
         ],
-        "a": "The Classroom page lets you pick your major and class to see each session, the room, what to do and the right submission button. You can also ask me, for example \"K31C schedule\".",
+        "a": "Class schedules are on hold while they are being adjusted. The lecturer will post them again on the Classroom page once they are confirmed. If it is urgent, contact the lecturer directly.",
         "act": [
           [
             "Open Classroom",
