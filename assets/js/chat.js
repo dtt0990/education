@@ -16,7 +16,7 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt
 const T = {
  vi: {name: 'Trợ lý THANH ĐOÀN', sub: 'Trả lời tự động, mọi lúc', open: 'Mở trợ lý hỏi đáp', close: 'Đóng', ph: 'Nhập câu hỏi của bạn', send: 'Gửi',
   hi: 'Chào bạn, mình là trợ lý tự động của cổng học tập. Mình trả lời về môn học, lịch lớp, cách nộp bài, học riêng cùng giảng viên, và cả kiến thức về AI, kỹ năng mềm, marketing, bền vững. Bạn chọn một chủ đề hoặc gõ câu hỏi nhé.',
-  chips: ['Các môn học', 'Lịch lớp K31', 'Cách nộp bài', 'Cách viết prompt', 'Greenwashing là gì', 'Liên hệ thầy'],
+  chips: ['Các môn học', 'Lịch học', 'Cách nộp bài', 'Cách viết prompt', 'Greenwashing là gì', 'Liên hệ thầy'],
   teaser: 'Cần hỏi gì? Mình trả lời ngay', reset: 'Bắt đầu lại',
   maybe: 'Mình chưa chắc bạn hỏi ý nào. Có phải một trong các câu này không?',
   none: 'Câu này mình chưa trả lời chắc chắn được. Bạn liên hệ trực tiếp thầy Thanh để được giải đáp nhé.',
@@ -26,7 +26,7 @@ const T = {
   courses: 'Hiện có các môn sau, bạn bấm vào môn để xem nhanh:', lockedTag: 'tạm khóa',
   wd: ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'], buoi: 'Buổi', room: 'phòng', size: 'sĩ số',
   today: 'Hôm nay', tomorrow: 'Ngày mai', noClassDay: d => `${d} lớp không có buổi học.`, nextS: 'Buổi gần nhất:', allDone: 'Lớp đã học xong cả ba buổi.',
-  pickClass: 'Ngành Thanh nhạc có các lớp sau, bạn chọn lớp của mình:', classActs: ['Xem lịch trên trang Lớp học', 'Mở bài giảng của ngành', 'Nộp bài'],
+  pickClass: 'Ngành Thanh nhạc có các lớp sau, bạn chọn lớp của mình:', schedLock: 'Lịch dạy các lớp đang tạm khóa để điều chỉnh. Giảng viên sẽ cập nhật lại khi có lịch mới. Cần gấp, bạn liên hệ trực tiếp giảng viên.', classActs: ['Xem lịch trên trang Lớp học', 'Mở bài giảng của ngành', 'Nộp bài'],
   cActs: ['Tổng quan môn', 'Xem đề cương', 'Bài giảng', 'Tài liệu tham khảo'],
   locked: t => `Môn ${t} đang tạm khóa: đã có ý tưởng và đề cương sơ bộ, đang được hoàn thiện.`,
   dur: (t, d) => `Môn ${t} có thời lượng ${d}.`, aud: t => `Môn ${t} dành cho:`, con: t => `Môn ${t} giúp bạn:`,
@@ -37,7 +37,7 @@ const T = {
   sug: 'Bạn có thể hỏi tiếp:', sugQ: ['Học mấy buổi?', 'Dành cho ai?', 'Học những gì?', 'Đăng ký thế nào?']},
  en: {name: 'THANH ĐOÀN Assistant', sub: 'Automatic answers, any time', open: 'Open the help assistant', close: 'Close', ph: 'Type your question', send: 'Send',
   hi: 'Hi, I am the automatic assistant of this learning portal. I can quickly help with courses, class schedules, submissions and private lessons. Pick a topic or type a question.',
-  chips: ['All courses', 'K31 schedule', 'How to submit', 'Private lessons', 'Fees', 'Contact the lecturer'],
+  chips: ['All courses', 'Class schedule', 'How to submit', 'Private lessons', 'Fees', 'Contact the lecturer'],
   teaser: 'Any questions? Ask me', reset: 'Start over',
   maybe: 'I am not sure which one you mean. Is it one of these?',
   none: 'I cannot answer this one reliably. Please contact Mr Thanh directly.',
@@ -47,7 +47,7 @@ const T = {
   courses: 'These are the courses. Tap one for a quick overview:', lockedTag: 'locked',
   wd: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], buoi: 'Session', room: 'room', size: 'class size',
   today: 'Today', tomorrow: 'Tomorrow', noClassDay: d => `${d} the class has no session.`, nextS: 'Next session:', allDone: 'The class has finished all three sessions.',
-  pickClass: 'The Vocal Performance major has these classes. Pick yours:', classActs: ['See it on the Classroom page', 'Open your major\'s lectures', 'Submit work'],
+  pickClass: 'The Vocal Performance major has these classes. Pick yours:', schedLock: 'Class schedules are on hold while they are being adjusted. The lecturer will post them again once they are confirmed. If it is urgent, contact the lecturer directly.', classActs: ['See it on the Classroom page', 'Open your major\'s lectures', 'Submit work'],
   cActs: ['Course overview', 'Syllabus', 'Lectures', 'References'],
   locked: t => `${t} is locked for now: it has a draft outline and is still being prepared.`,
   dur: (t, d) => `${t} runs for ${d}.`, aud: t => `${t} is for:`, con: t => `${t} helps you:`,
@@ -357,8 +357,10 @@ function answer(text) {
   /* Lớp K31... */
   const cl = findClass(n);
   if (cl && !strongFaq) { ctx.cls = cl; return classAnswer(cl, n); }
+  if (!cl && /\bk\s?\d{2}\s?[a-z]\b/.test(n) && !strongFaq) return contactBlock(t('schedLock'));
   if (/\b(thanh nhac|vocal)\b/.test(n) && /\b(lop|lich|class|schedule)\b/.test(n) && !strongFaq) {
     const g = (KB.lop.nganh || []).find(x => x.id === 'thanh-nhac');
+    if (g && (g.khoa || !(g.lop || []).length)) return contactBlock(t('schedLock'));
     if (g) return {text: t('pickClass'), chips: g.lop.map(l => (lang() === 'en' ? 'Schedule ' : 'Lịch lớp ') + l.ma)};
   }
   if (ctx.cls && /\b(hoc|lich|phong|buoi|lop|class|room|schedule)\b/.test(n) && /\b(hom nay|ngay mai|mai|today|tomorrow|phong|room|lich|buoi nao)\b/.test(n) && n.split(' ').length <= 8 && !findCourse(n)) return classAnswer(ctx.cls, n);
