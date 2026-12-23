@@ -2869,9 +2869,10 @@
           "language": "Tiếng Việt",
           "type": "Tài liệu biên soạn · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "Tài liệu ngắn về nhật ký thời gian, ma trận Eisenhower, cây việc, lịch ngược, chặn khung giờ, bảng việc và các cách giữ tập trung. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
-          "access": "Sắp cập nhật",
-          "preview": true
+          "description": "Tài liệu 10 trang: vì sao ta thiếu thời gian, nhật ký 24 giờ, mục tiêu SMART, ma trận Eisenhower, cây việc, lịch ngược, nhờ AI dựng lịch nháp, chặn khung giờ, bảng việc, bốn cách bắt đầu việc và kế hoạch 4 tuần. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "access": "Đọc trực tuyến",
+          "preview": true,
+          "url": "assets/resources/MON10_TAI_LIEU_THAM_KHAO.pdf"
         },
         {
           "id": "tdmu-muc-tieu-ke-hoach",
@@ -2937,8 +2938,11 @@
           "id": "m10-video",
           "title": "Video hướng dẫn thao tác",
           "category": "Thực chiến",
-          "description": "Từng bước dùng Google Calendar, Google Tasks hoặc Trello, trợ lý AI và đồng hồ Pomodoro.",
-          "status": "enrolled"
+          "description": "Bốn video ngắn có phụ đề và lời đọc: chặn khung giờ trên Google Calendar, bảng việc trên Google Tasks, nhờ trợ lý AI dựng lịch nháp và một lượt Pomodoro.",
+          "status": "enrolled",
+          "url": "https://drive.google.com/drive/folders/1gcmBXa08xGDZp5rAIH8JIf5sdbeO8u9r",
+          "action": "Mở video",
+          "icon": "image"
         },
         {
           "id": "m10-rubric",

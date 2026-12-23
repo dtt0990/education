@@ -2477,8 +2477,8 @@
           "language": "Tiếng Việt",
           "type": "Author's handout · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "A short Vietnamese handout on time logs, the Eisenhower matrix, task trees, backward planning, time blocking, task boards and focus techniques. Written with AI support, then checked and fully edited by the author.",
-          "access": "Coming soon",
+          "description": "A 10 page Vietnamese handout: why time runs short, the 24 hour time log, SMART goals, the Eisenhower matrix, task trees, backward planning, drafting a schedule with an AI assistant, time blocking, task boards, four ways to get started and the 4 week plan. Written with AI support, then checked and fully edited by the author.",
+          "access": "Read online",
           "preview": true
         },
         {
@@ -2545,8 +2545,11 @@
           "id": "m10-video",
           "title": "Step by step video guides",
           "category": "Hands on",
-          "description": "Using Google Calendar, Google Tasks or Trello, an AI assistant and a Pomodoro timer, one step at a time.",
-          "status": "enrolled"
+          "description": "Four short narrated videos with subtitles: time blocking in Google Calendar, a task board in Google Tasks, drafting a schedule with an AI assistant and one Pomodoro round.",
+          "status": "enrolled",
+          "url": "https://drive.google.com/drive/folders/1gcmBXa08xGDZp5rAIH8JIf5sdbeO8u9r",
+          "action": "Open the videos",
+          "icon": "image"
         },
         {
           "id": "m10-rubric",
