@@ -686,6 +686,19 @@
       ],
       "support": [
         {
+          "id": "tc-video",
+          "title": "Video hướng dẫn thao tác",
+          "category": "Thực chiến",
+          "description": "Mười hai video ngắn có phụ đề và lời đọc, mỗi video một quy trình: đăng ký lớp, nộp bài, Gemini, Moises, SongStarter, Flow Music, thu âm và master trên BandLab, Phòng nghe AI.",
+          "status": "enrolled",
+          "url": "https://drive.google.com/drive/folders/1Wr7rL2VlMEXjq-7ccvhEUzr_OQagRjib",
+          "action": "Mở video",
+          "icon": "image",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
           "id": "tc-skills",
           "title": "Bộ skill Thanh nhạc",
           "category": "Thực chiến",
@@ -2722,6 +2735,257 @@
       "references": [],
       "support": [],
       "tracks": []
+    },
+    {
+      "id": "quan-ly-thoi-gian",
+      "number": "10",
+      "status": "open",
+      "title": "Kỹ năng tổ chức công việc và quản lý thời gian",
+      "shortTitle": "Tổ chức công việc và quản lý thời gian",
+      "subtitle": "Lịch tập dồn, việc nhận thêm, hạn nộp chồng lên nhau. Bạn sẽ nhìn rõ thời gian của mình đang đi đâu, chọn đúng việc cần làm trước và biến một dự án thật thành lịch làm được.",
+      "description": "Môn học xoay quanh một dự án có thật của bạn: chuẩn bị một vai, dàn dựng một tiết mục, hoàn thành một đồ án hay một đợt việc ở cơ quan. Trong hai buổi, bạn ghi lại cách mình dùng thời gian, sắp thứ tự ưu tiên, chia dự án thành việc nhỏ, lập lịch ngược từ ngày phải xong và thử các cách giữ tập trung.",
+      "category": "Học tập và phát triển nghề nghiệp",
+      "duration": "2 · 4 · 6 buổi",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
+      "method": "Thực hành trên dự án của chính bạn",
+      "audienceLabel": "Dành cho sinh viên, người đi làm và doanh nghiệp",
+      "coverImage": "assets/images/course10-cover.webp",
+      "accent": "orange",
+      "tracksTitle": "Chọn dự án thực hành phù hợp với bạn",
+      "tracksIntro": "Mỗi nhóm có một kiểu lịch khác nhau. Chọn dự án gần với việc bạn đang làm trong vài tuần tới.",
+      "syllabus": {
+        "overview": "Bạn mang đến lớp một việc phải xong trong khoảng bốn tuần tới. Đó có thể là một vai cho buổi casting, một tiểu phẩm cho buổi báo cáo, một đồ án môn học hay một đợt việc ở cơ quan. Nếu chưa có, bạn chọn một tình huống mô phỏng phù hợp với ngành đang học.\n\nBuổi đầu giúp bạn nhìn rõ thời gian đang đi đâu và chọn đúng việc cần làm trước. Buổi hai biến lựa chọn đó thành lịch tuần, bảng việc và một kế hoạch 4 tuần mà bạn mang về dùng ngay. Ở mức ngắn, môn học gồm 2 buổi trong một ngày.",
+        "objectives": [
+          "Hiểu vì sao mình hay thiếu thời gian và nhận ra chỗ thời gian bị rò rỉ.",
+          "Biết chọn việc quan trọng trước việc gấp và nói không khi lịch bị trùng.",
+          "Biết chia một dự án thành việc nhỏ, lập lịch và giữ nhịp làm theo lịch đó."
+        ],
+        "outcomes": [
+          "Ghi nhật ký thời gian và chỉ ra ít nhất hai chỗ thời gian bị rò rỉ.",
+          "Sắp xếp việc của tuần tới bằng ma trận Eisenhower và quy tắc 80/20.",
+          "Chia dự án thành cây việc và lập lịch ngược từ ngày phải hoàn thành, có thời gian dự phòng.",
+          "Dùng lịch số, bảng việc và trợ lý AI miễn phí để lập và theo dõi kế hoạch.",
+          "Áp dụng ít nhất hai cách giữ tập trung và chống trì hoãn."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "Nhìn rõ thời gian, chọn đúng việc",
+            "focus": "Điền nhanh lịch tuần trước của mình và so với lịch của một người đang làm nghề. Ghi nhật ký thời gian 24 giờ gần nhất, tìm chỗ bị rò rỉ: ước lượng quá lạc quan, làm nhiều việc cùng lúc, mạng xã hội. Đặt mục tiêu SMART cho dự án, sắp việc tuần tới bằng ma trận Eisenhower và quy tắc 80/20. Chia dự án thành cây việc và lập lịch ngược từ ngày phải xong.",
+            "output": "Nhật ký thời gian, ma trận việc tuần tới, cây việc và các mốc lịch ngược.",
+            "duration": "Buổi 1"
+          },
+          {
+            "number": 2,
+            "title": "Tổ chức lịch và giữ nhịp",
+            "focus": "Chặn khung giờ trên Google Calendar, dựng bảng việc trên Google Tasks hoặc Trello, nhờ trợ lý AI miễn phí dựng lịch nháp và soát lịch trùng. Thử Pomodoro, làm việc khó nhất trước, quy tắc 2 phút và câu nếu... thì... ngay trên lớp. Hoàn thiện kế hoạch 4 tuần cho phần việc của mình, có phương án dự phòng, rồi trình bày với nhóm.",
+            "output": "Lịch tuần, bảng việc và kế hoạch 4 tuần cá nhân.",
+            "duration": "Buổi 2"
+          }
+        ],
+        "teachingApproach": [
+          "Mỗi người dùng cùng một dự án thật cho cả hai buổi, nên bài tập nào cũng mang về dùng được.",
+          "Học theo nhóm, nhưng mỗi người lập kế hoạch cho phần việc của mình và nhận điểm riêng.",
+          "Chỉ dùng công cụ miễn phí chạy trên điện thoại để bạn dùng tiếp sau khóa học."
+        ],
+        "assessment": [
+          {
+            "name": "Bài thực hành buổi 1",
+            "weight": "20 điểm",
+            "description": "Nhật ký thời gian và ma trận việc tuần tới."
+          },
+          {
+            "name": "Bài thực hành dự án",
+            "weight": "30 điểm",
+            "description": "Cây việc, lịch ngược, lịch tuần và bảng việc."
+          },
+          {
+            "name": "Kế hoạch 4 tuần",
+            "weight": "40 điểm",
+            "description": "Kế hoạch cá nhân hoàn chỉnh và phần trình bày."
+          },
+          {
+            "name": "Tham gia",
+            "weight": "10 điểm",
+            "description": "Đúng giờ, thảo luận và hỗ trợ nhóm."
+          }
+        ],
+        "projectRubric": [
+          {
+            "name": "Mục tiêu rõ và đo được",
+            "weight": "15%"
+          },
+          {
+            "name": "Cây việc đầy đủ, đủ nhỏ để làm",
+            "weight": "20%"
+          },
+          {
+            "name": "Lịch ngược và ước lượng có dự phòng",
+            "weight": "25%"
+          },
+          {
+            "name": "Lịch tuần và bảng việc dùng được ngay",
+            "weight": "25%"
+          },
+          {
+            "name": "Phương án khi lịch bị trùng hoặc trễ",
+            "weight": "15%"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "short": "NGHỆ THUẬT BIỂU DIỄN",
+          "title": "Chuẩn bị một vai hoặc dàn dựng một tiết mục",
+          "subtitle": "Dành cho diễn viên, đạo diễn và người làm sân khấu, điện ảnh đang có lịch tập hoặc casting sắp tới.",
+          "task": "Chọn một vai, một tiết mục hoặc một bản self-tape phải xong trong bốn tuần.",
+          "workflow": "Đếm ngược từ ngày công diễn hay ngày nộp, tách việc học thoại, tập, phục trang, quay thử. Đối chiếu với lịch tập của đoàn.",
+          "product": "Cây việc, lịch ngược đến ngày công diễn và lịch tập cá nhân 4 tuần.",
+          "tools": "Dùng mẫu lịch tập và bảng gọi diễn viên trong mục Hỗ trợ học viên."
+        },
+        {
+          "short": "SINH VIÊN, TRƯỜNG NGHỀ",
+          "title": "Hoàn thành một đồ án đúng hạn",
+          "subtitle": "Dành cho bạn đang có đồ án, bài thực hành lớn hoặc kỳ thi sắp tới, xen với việc làm thêm.",
+          "task": "Chọn một đồ án hoặc kỳ thi có hạn chót trong vòng bốn tuần.",
+          "workflow": "Ghi nhật ký thời gian ba ngày, tìm khung giờ trống thật sự, rồi đặt việc vào lịch thay vì chỉ ghi danh sách.",
+          "product": "Lịch tuần, bảng việc và kế hoạch 4 tuần cho đồ án.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        },
+        {
+          "short": "NGƯỜI ĐI LÀM, DOANH NGHIỆP",
+          "title": "Giữ nhịp một đợt việc nhiều đầu mối",
+          "subtitle": "Dành cho người đi làm hoặc nhóm nội bộ đang chạy một đợt việc có nhiều người tham gia.",
+          "task": "Chọn một đợt việc của bộ phận, ví dụ một sự kiện, một báo cáo quý hay một lần ra mắt.",
+          "workflow": "Chia việc theo người phụ trách, đặt mốc kiểm tra giữa chừng và thống nhất cách báo khi trễ.",
+          "product": "Bảng việc chung của nhóm và kế hoạch 4 tuần có mốc kiểm tra.",
+          "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
+        }
+      ],
+      "references": [
+        {
+          "id": "mon10-tai-lieu-tac-gia",
+          "title": "Tổ chức công việc và quản lý thời gian cho người làm nghề",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu ngắn về nhật ký thời gian, ma trận Eisenhower, cây việc, lịch ngược, chặn khung giờ, bảng việc và các cách giữ tập trung. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "access": "Sắp cập nhật",
+          "preview": true
+        },
+        {
+          "id": "tdmu-muc-tieu-ke-hoach",
+          "title": "Tài liệu kỹ năng đặt mục tiêu, lập kế hoạch",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu kỹ năng · PDF",
+          "publisher": "Trường Đại học Thủ Dầu Một",
+          "description": "Khái niệm mục tiêu, lập kế hoạch và quản lý thời gian, có bài tập cho sinh viên.",
+          "url": "https://ctss.tdmu.edu.vn/img/ckeditor/files/T%C3%A0i%20li%E1%BB%87u%20k%E1%BB%B9%20n%C4%83ng%20%C4%90%E1%BA%B7t%20m%E1%BB%A5c%20ti%C3%AAu%2C%20l%E1%BA%ADp%20k%E1%BA%BF%20ho%E1%BA%A1ch.pdf",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "hcmue-qltg-sinh-vien",
+          "title": "Thực trạng kỹ năng quản lí thời gian của sinh viên một số trường đại học",
+          "language": "Tiếng Việt",
+          "type": "Bài báo khoa học · PDF",
+          "publisher": "Tạp chí Khoa học Trường Đại học Sư phạm TP.HCM · số 28, 2011",
+          "description": "Khảo sát thói quen dùng thời gian của sinh viên tại TP.HCM, giúp bạn so cách dùng thời gian của mình với số đông.",
+          "url": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/1704/1693",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "openstax-managing-time",
+          "title": "Managing Time and Priorities",
+          "language": "English",
+          "type": "Hướng dẫn · PDF",
+          "publisher": "OpenStax, phỏng theo College Success · giấy phép CC BY",
+          "description": "Ước lượng thời gian cho từng loại việc, lịch, danh sách việc và cách sắp ưu tiên.",
+          "url": "https://assets.openstax.org/oscms-prodcms/media/documents/OpenStax.Managing.Time.and.Priorities.Guide.pdf",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "opentextbc-time-management",
+          "title": "Student Success, Chapter 7: Time Management",
+          "language": "English",
+          "type": "Giáo trình mở · PDF",
+          "publisher": "Mary Shier, BCcampus Open Education",
+          "description": "Chương về đặt mục tiêu ngắn hạn và dài hạn, so sánh các công cụ lập lịch và cách áp dụng.",
+          "url": "https://opentextbc.ca/studentsuccess/wp-content/uploads/sites/317/2025/07/Chapter-7-Time-Management.pdf",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        }
+      ],
+      "support": [
+        {
+          "id": "outline-3",
+          "title": "Đề cương ba mức thời lượng",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "category": "Thông tin môn học",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-worksheets",
+          "title": "Phiếu thực hành và mẫu kế hoạch",
+          "category": "Học liệu của lớp",
+          "description": "Nhật ký thời gian, ma trận việc, cây việc, lịch ngược và mẫu kế hoạch 4 tuần.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-video",
+          "title": "Video hướng dẫn thao tác",
+          "category": "Thực chiến",
+          "description": "Từng bước dùng Google Calendar, Google Tasks hoặc Trello, trợ lý AI và đồng hồ Pomodoro.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-rubric",
+          "title": "Tiêu chí chấm kế hoạch 4 tuần",
+          "description": "Bảng tiêu chí để tự kiểm tra kế hoạch trước khi nộp.",
+          "category": "Đánh giá",
+          "status": "enrolled"
+        },
+        {
+          "id": "consult",
+          "title": "Trao đổi với giảng viên",
+          "category": "Học liệu của lớp",
+          "description": "Khi xin góp ý, gửi kèm dự án bạn đã chọn và lịch hiện tại của bạn."
+        }
+      ],
+      "slides": [],
+      "lectureAccess": {
+        "mode": "enrolled_only",
+        "title": "Bài giảng dành cho học viên của lớp",
+        "message": "Dùng tài khoản Google đã đăng ký với giảng viên để mở tài liệu.",
+        "pending": true,
+        "pendingMessage": "Giảng viên sẽ cập nhật bài giảng tại đây sau khi tải học liệu lên cho lớp."
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Sinh viên cao đẳng, đại học, học viên trường nghề hoặc người đi làm",
+          "duration": "2 buổi, tương đương 1 ngày",
+          "focus": "Nhìn rõ thời gian và chọn đúng việc, rồi lập lịch tuần, bảng việc và kế hoạch 4 tuần cho một dự án thật."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Sinh viên, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "4 buổi, tương đương 2 ngày",
+          "focus": "Thêm phần làm việc nhóm với lịch chung, giao việc, họp ngắn, quản lý năng lượng và xem lại kế hoạch sau một tuần áp dụng."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "6 buổi, tương đương 3 ngày",
+          "focus": "Tổ chức công việc cho cả bộ phận: quy trình nhận việc, ưu tiên khi nhiều cấp giao, ngày thứ ba lập kế hoạch cho một đợt việc thật của doanh nghiệp."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
     }
   ]
 }

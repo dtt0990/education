@@ -690,6 +690,19 @@
       ],
       "support": [
         {
+          "id": "tc-video",
+          "title": "Step by step video guides",
+          "category": "Hands on",
+          "description": "Twelve short narrated videos with subtitles, one workflow each: class sign up, submitting work, Gemini, Moises, SongStarter, Flow Music, recording and mastering in BandLab, the AI listening room.",
+          "status": "enrolled",
+          "url": "https://drive.google.com/drive/folders/1Wr7rL2VlMEXjq-7ccvhEUzr_OQagRjib",
+          "action": "Open the videos",
+          "icon": "image",
+          "nhom": [
+            "thanh-nhac"
+          ]
+        },
+        {
           "id": "tc-skills",
           "title": "Vocal skill kit",
           "category": "Hands on",
@@ -2330,6 +2343,257 @@
           "duration": "6 sessions, about 3 days"
         }
       ]
+    },
+    "quan-ly-thoi-gian": {
+      "id": "quan-ly-thoi-gian",
+      "number": "10",
+      "status": "open",
+      "title": "Organising Work and Managing Time",
+      "shortTitle": "Work and Time Management",
+      "subtitle": "Rehearsals pile up, side jobs keep coming and deadlines overlap. You will see where your time actually goes, choose what to do first and turn a real project into a schedule you can keep.",
+      "description": "The course is built around a real project of yours: preparing a role, staging a piece, finishing a class project or getting through a busy stretch at work. Over two sessions, you will log how you spend your time, set priorities, break the project into small tasks, plan backwards from the deadline and try out ways to stay focused.",
+      "category": "Learning and career development",
+      "duration": "2, 4 or 6 sessions",
+      "format": "1 to 3 days in person",
+      "method": "Practice on a project of your own",
+      "audienceLabel": "For students, working professionals and companies",
+      "coverImage": "assets/images/course10-cover.webp",
+      "accent": "orange",
+      "tracksTitle": "Choose a practice project",
+      "tracksIntro": "Every group works to a different kind of schedule. Pick a project close to what you have on in the next few weeks.",
+      "syllabus": {
+        "overview": "Bring something you need to finish in the next four weeks or so. It could be a role for an audition, a short piece for a showcase, a class project or a busy stretch at work. If nothing comes to mind, choose a practice scenario that fits your field.\n\nThe first session helps you see where your time goes and choose what to do first. The second turns those choices into a weekly calendar, a task board and a four week plan you can start using straight away. In the short format, the course runs as 2 sessions in one day.",
+        "objectives": [
+          "Understand why you often run short of time and spot where it leaks away.",
+          "Put important work ahead of urgent noise and say no when commitments clash.",
+          "Break a project into small tasks, schedule them and keep to the schedule."
+        ],
+        "outcomes": [
+          "Keep a time log and point to at least two places where time leaks away.",
+          "Sort next week's tasks with the Eisenhower matrix and the 80/20 rule.",
+          "Break a project into a task tree and plan backwards from the deadline, with buffer time.",
+          "Use a digital calendar, a task board and a free AI assistant to build and track a plan.",
+          "Apply at least two techniques for staying focused and beating procrastination."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "See your time clearly, choose the right work",
+            "focus": "Sketch last week's calendar and compare it with that of someone working in your field. Log the past 24 hours and find the leaks: optimistic estimates, multitasking, social media. Set a SMART goal for your project, sort next week's tasks with the Eisenhower matrix and the 80/20 rule. Break the project into a task tree and plan backwards from the deadline.",
+            "output": "A time log, next week's priority matrix, a task tree and backward planning milestones.",
+            "duration": "Session 1"
+          },
+          {
+            "number": 2,
+            "title": "Organise your calendar and keep the pace",
+            "focus": "Block time in Google Calendar, set up a task board in Google Tasks or Trello and ask a free AI assistant to draft a schedule and check for clashes. Try Pomodoro, doing the hardest task first, the two minute rule and if... then... plans in class. Finish a four week plan for your part of the project, including a fallback, and present it to your group.",
+            "output": "A weekly calendar, a task board and a personal four week plan.",
+            "duration": "Session 2"
+          }
+        ],
+        "teachingApproach": [
+          "Everyone works on the same real project in both sessions, so every exercise is something you can take home and use.",
+          "You learn in groups, but each person plans their own part and is graded individually.",
+          "Only free tools that run on a phone, so you can keep using them after the course."
+        ],
+        "assessment": [
+          {
+            "name": "Session 1 exercises",
+            "weight": "20 points",
+            "description": "Time log and next week's priority matrix."
+          },
+          {
+            "name": "Project exercises",
+            "weight": "30 points",
+            "description": "Task tree, backward plan, weekly calendar and task board."
+          },
+          {
+            "name": "Four week plan",
+            "weight": "40 points",
+            "description": "A complete personal plan and its presentation."
+          },
+          {
+            "name": "Participation",
+            "weight": "10 points",
+            "description": "Punctuality, discussion and support for the group."
+          }
+        ],
+        "projectRubric": [
+          {
+            "name": "Clear, measurable goal",
+            "weight": "15%"
+          },
+          {
+            "name": "Complete task tree with small enough steps",
+            "weight": "20%"
+          },
+          {
+            "name": "Backward plan and estimates with buffer",
+            "weight": "25%"
+          },
+          {
+            "name": "Weekly calendar and task board ready to use",
+            "weight": "25%"
+          },
+          {
+            "name": "Plan for clashes and delays",
+            "weight": "15%"
+          }
+        ]
+      },
+      "tracks": [
+        {
+          "short": "PERFORMING ARTS",
+          "title": "Prepare a role or stage a piece",
+          "subtitle": "For actors, directors and people in theatre and film with rehearsals or auditions coming up.",
+          "task": "Choose a role, a piece or a self-tape that must be ready within four weeks.",
+          "workflow": "Count back from opening night or the submission date. Separate learning lines, rehearsals, costume and test shoots, then check them against the company's rehearsal schedule.",
+          "product": "A task tree, a backward plan to opening night and a four week personal rehearsal schedule.",
+          "tools": "Use the rehearsal schedule and call sheet templates in Learner support."
+        },
+        {
+          "short": "STUDENTS, VOCATIONAL",
+          "title": "Finish a project on time",
+          "subtitle": "For anyone with a big assignment or exam coming up alongside a part time job.",
+          "task": "Choose a project or exam with a deadline within four weeks.",
+          "workflow": "Log your time for three days, find the slots that are really free, then put tasks into the calendar instead of just listing them.",
+          "product": "A weekly calendar, a task board and a four week plan for the project.",
+          "tools": "Use the worksheets in Learner support."
+        },
+        {
+          "short": "PROFESSIONALS, COMPANIES",
+          "title": "Keep a multi person workload on track",
+          "subtitle": "For working professionals or in-house teams running a stretch of work that involves several people.",
+          "task": "Choose a piece of team work, such as an event, a quarterly report or a launch.",
+          "workflow": "Split tasks by owner, set check points along the way and agree how to flag delays.",
+          "product": "A shared team task board and a four week plan with check points.",
+          "tools": "Use the worksheets in Learner support."
+        }
+      ],
+      "references": [
+        {
+          "id": "mon10-tai-lieu-tac-gia",
+          "title": "Organising Work and Time for Working Creatives",
+          "language": "Tiếng Việt",
+          "type": "Author's handout · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "A short Vietnamese handout on time logs, the Eisenhower matrix, task trees, backward planning, time blocking, task boards and focus techniques. Written with AI support, then checked and fully edited by the author.",
+          "access": "Coming soon",
+          "preview": true
+        },
+        {
+          "id": "tdmu-muc-tieu-ke-hoach",
+          "title": "Goal setting and planning skills (Vietnamese)",
+          "language": "Tiếng Việt",
+          "type": "Skills handout · PDF",
+          "publisher": "Thu Dau Mot University",
+          "description": "Goals, planning and time management for students, with exercises.",
+          "url": "https://ctss.tdmu.edu.vn/img/ckeditor/files/T%C3%A0i%20li%E1%BB%87u%20k%E1%BB%B9%20n%C4%83ng%20%C4%90%E1%BA%B7t%20m%E1%BB%A5c%20ti%C3%AAu%2C%20l%E1%BA%ADp%20k%E1%BA%BF%20ho%E1%BA%A1ch.pdf",
+          "access": "For enrolled learners",
+          "locked": true
+        },
+        {
+          "id": "hcmue-qltg-sinh-vien",
+          "title": "Time management skills of students at several universities (Vietnamese)",
+          "language": "Tiếng Việt",
+          "type": "Journal article · PDF",
+          "publisher": "HCMC University of Education Journal of Science · issue 28, 2011",
+          "description": "A survey of how students in Ho Chi Minh City use their time, useful for comparing your own habits.",
+          "url": "https://journal.hcmue.edu.vn/index.php/hcmuejos/article/viewFile/1704/1693",
+          "access": "For enrolled learners",
+          "locked": true
+        },
+        {
+          "id": "openstax-managing-time",
+          "title": "Managing Time and Priorities",
+          "language": "English",
+          "type": "Guide · PDF",
+          "publisher": "OpenStax, adapted from College Success · CC BY",
+          "description": "Estimating time on task, calendars, to-do lists and setting priorities.",
+          "url": "https://assets.openstax.org/oscms-prodcms/media/documents/OpenStax.Managing.Time.and.Priorities.Guide.pdf",
+          "access": "For enrolled learners",
+          "locked": true
+        },
+        {
+          "id": "opentextbc-time-management",
+          "title": "Student Success, Chapter 7: Time Management",
+          "language": "English",
+          "type": "Open textbook · PDF",
+          "publisher": "Mary Shier, BCcampus Open Education",
+          "description": "Short and long term goals, comparing scheduling tools and putting them to use.",
+          "url": "https://opentextbc.ca/studentsuccess/wp-content/uploads/sites/317/2025/07/Chapter-7-Time-Management.pdf",
+          "access": "For enrolled learners",
+          "locked": true
+        }
+      ],
+      "support": [
+        {
+          "id": "outline-3",
+          "title": "Syllabus for all three formats",
+          "description": "Plans for the 2, 4 and 6 session formats, assessment and the full reference list.",
+          "category": "Course information",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-worksheets",
+          "title": "Worksheets and plan template",
+          "category": "Class materials",
+          "description": "Time log, priority matrix, task tree, backward plan and the four week plan template.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-video",
+          "title": "Step by step video guides",
+          "category": "Hands on",
+          "description": "Using Google Calendar, Google Tasks or Trello, an AI assistant and a Pomodoro timer, one step at a time.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m10-rubric",
+          "title": "Four week plan rubric",
+          "description": "Criteria to check your plan before you hand it in.",
+          "category": "Assessment",
+          "status": "enrolled"
+        },
+        {
+          "id": "consult",
+          "title": "Talk to the lecturer",
+          "category": "Class materials",
+          "description": "When asking for feedback, include the project you chose and your current schedule."
+        }
+      ],
+      "slides": [],
+      "lectureAccess": {
+        "mode": "enrolled_only",
+        "title": "Lectures for enrolled learners",
+        "message": "Use the Google account you registered with the lecturer to open the materials.",
+        "pending": true,
+        "pendingMessage": "The lecturer will post the lectures here after uploading the class materials."
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short",
+          "audience": "College and university students, vocational learners or working professionals",
+          "duration": "2 sessions, one day",
+          "focus": "See your time clearly and choose the right work, then build a weekly calendar, a task board and a four week plan for a real project."
+        },
+        {
+          "id": "B",
+          "name": "Standard",
+          "audience": "Students, working professionals or in-house corporate training",
+          "duration": "4 sessions, two days",
+          "focus": "Adds teamwork with shared calendars, delegation, short meetings, managing energy and reviewing the plan after a week of use."
+        },
+        {
+          "id": "C",
+          "name": "Extended",
+          "audience": "In-house corporate training",
+          "duration": "6 sessions, three days",
+          "focus": "Organising work for a whole department: taking on requests, setting priorities when several managers assign work, and a third day planning a real piece of company work."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short two session format. Detailed plans for all three formats are in the syllabus for enrolled learners."
     }
   }
 }

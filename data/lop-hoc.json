@@ -28,9 +28,34 @@
       "tenEn": "Stage and Screen Acting, Stage Directing",
       "truong": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
       "truongEn": "Ho Chi Minh City College of Culture and Arts",
-      "mon": "ai-tech",
-      "khoa": true,
-      "lop": []
+      "mon": "quan-ly-thoi-gian",
+      "monTen": "Kỹ năng tổ chức công việc và quản lý thời gian",
+      "nhiemVu": [
+        "Học, nộp nhật ký thời gian, ma trận việc, cây việc và lịch ngược",
+        "Học, nộp lịch tuần, bảng việc và kế hoạch 4 tuần"
+      ],
+      "nhiemVuEn": [
+        "Learn, hand in the time log, priority matrix, task tree and backward plan",
+        "Learn, hand in the weekly calendar, task board and four week plan"
+      ],
+      "lop": [
+        {
+          "ma": "K31B-DV",
+          "ten": "Diễn viên kịch, điện ảnh K31B và Đạo diễn sân khấu K31",
+          "phong": "0.4",
+          "siSo": 27,
+          "buoi": [
+            {
+              "ngay": "2027-01-14",
+              "gio": "08:00 - 12:00"
+            },
+            {
+              "ngay": "2027-01-14",
+              "gio": "13:00 - 17:00"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "tao-hinh-thiet-ke",

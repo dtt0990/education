@@ -547,7 +547,7 @@
         "lớp em học phòng nào",
         "lịch lớp"
       ],
-      "a": "Lịch dạy các lớp đang tạm khóa để điều chỉnh. Giảng viên sẽ cập nhật lại trên trang Lớp học khi có lịch mới. Cần gấp, bạn liên hệ trực tiếp giảng viên.",
+      "a": "Trang Lớp học cho bạn chọn ngành rồi chọn lớp để xem lịch từng buổi, phòng học, việc cần làm và nút nộp bài đúng lớp. Ngành nào đang tạm khóa thì lịch sẽ được cập nhật sau.",
       "act": [
         [
           "Mở trang Lớp học",
@@ -560,7 +560,7 @@
           "class schedule",
           "which room"
         ],
-        "a": "Class schedules are on hold while they are being adjusted. The lecturer will post them again on the Classroom page once they are confirmed. If it is urgent, contact the lecturer directly.",
+        "a": "The Classroom page lets you pick your major and class to see each session, the room, what to do and the right submission button. Majors marked as locked will get their schedules later.",
         "act": [
           [
             "Open Classroom",
