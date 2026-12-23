@@ -25,7 +25,7 @@ const T = {
   contact: 'Bạn liên hệ thầy Thanh qua:', mail: 'Email',
   courses: 'Hiện có các môn sau, bạn bấm vào môn để xem nhanh:', lockedTag: 'tạm khóa',
   wd: ['Chủ Nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'], buoi: 'Buổi', room: 'phòng', size: 'sĩ số',
-  today: 'Hôm nay', tomorrow: 'Ngày mai', noClassDay: d => `${d} lớp không có buổi học.`, nextS: 'Buổi gần nhất:', allDone: 'Lớp đã học xong cả ba buổi.',
+  today: 'Hôm nay', tomorrow: 'Ngày mai', noClassDay: d => `${d} lớp không có buổi học.`, nextS: 'Buổi gần nhất:', allDone: 'Lớp đã học xong tất cả các buổi.',
   pickClass: 'Ngành Thanh nhạc có các lớp sau, bạn chọn lớp của mình:', schedLock: 'Lịch dạy các lớp đang tạm khóa để điều chỉnh. Giảng viên sẽ cập nhật lại khi có lịch mới. Cần gấp, bạn liên hệ trực tiếp giảng viên.', classActs: ['Xem lịch trên trang Lớp học', 'Mở bài giảng của ngành', 'Nộp bài'],
   cActs: ['Tổng quan môn', 'Xem đề cương', 'Bài giảng', 'Tài liệu tham khảo'],
   locked: t => `Môn ${t} đang tạm khóa: đã có ý tưởng và đề cương sơ bộ, đang được hoàn thiện.`,
@@ -46,7 +46,7 @@ const T = {
   contact: 'You can reach Mr Thanh by:', mail: 'Email',
   courses: 'These are the courses. Tap one for a quick overview:', lockedTag: 'locked',
   wd: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], buoi: 'Session', room: 'room', size: 'class size',
-  today: 'Today', tomorrow: 'Tomorrow', noClassDay: d => `${d} the class has no session.`, nextS: 'Next session:', allDone: 'The class has finished all three sessions.',
+  today: 'Today', tomorrow: 'Tomorrow', noClassDay: d => `${d} the class has no session.`, nextS: 'Next session:', allDone: 'The class has finished all its sessions.',
   pickClass: 'The Vocal Performance major has these classes. Pick yours:', schedLock: 'Class schedules are on hold while they are being adjusted. The lecturer will post them again once they are confirmed. If it is urgent, contact the lecturer directly.', classActs: ['See it on the Classroom page', 'Open your major\'s lectures', 'Submit work'],
   cActs: ['Course overview', 'Syllabus', 'Lectures', 'References'],
   locked: t => `${t} is locked for now: it has a draft outline and is still being prepared.`,
@@ -217,7 +217,8 @@ const ALIAS = {
   'effective-learning-entrepreneurship': ['hoc tap hieu qua', 'khoi nghiep', 'doi moi sang tao', 'entrepreneurship', 'effective learning'],
   'marketing-ban-than': ['marketing ban than', 'dinh huong nghe nghiep', 'personal branding', 'personal marketing'],
   'marketing-sang-tao': ['marketing sang tao', 'nguoi lam sang tao', 'creative marketing', 'marketing cho nguoi lam sang tao'],
-  'marketing-xanh': ['marketing xanh', 'truyen thong ben vung', 'green marketing']
+  'marketing-xanh': ['marketing xanh', 'truyen thong ben vung', 'green marketing'],
+  'quan-ly-thoi-gian': ['quan ly thoi gian', 'to chuc cong viec', 'sap xep thoi gian', 'lap ke hoach', 'tri hoan', 'time management', 'organising work', 'organizing work']
 };
 const INTENT = [
   ['dur', /\b(may buoi|bao lau|bao nhieu buoi|thoi luong|keo dai|may ngay|bao nhieu ngay|how long|how many sessions|duration|sessions)\b/],
@@ -241,7 +242,7 @@ function courses() {
   });
 }
 function findCourse(n) {
-  const m = n.match(/\b(?:mon|course|khoa)\s*(?:so\s*)?0?([1-9])\b/);
+  const m = n.match(/\b(?:mon|course|khoa)\s*(?:so\s*)?0?([1-9]|1[0-9])\b/);
   const C = courses();
   if (m) { const c = C.find(x => +x.number === +m[1]); if (c) return c; }
   let hit = null, len = 0;
@@ -289,7 +290,7 @@ function findClass(n) {
   const m = n.match(/\bk\s?(\d{2})\s?([a-z])\b/);
   if (!m) return null;
   const code = ('K' + m[1] + m[2]).toUpperCase();
-  for (const g of KB.lop.nganh || []) { const l = (g.lop || []).find(x => x.ma.toUpperCase() === code); if (l) return {g, l}; }
+  for (const g of KB.lop.nganh || []) { if (g.khoa) continue; const l = (g.lop || []).find(x => x.ma.toUpperCase() === code || x.ma.toUpperCase().startsWith(code + '-')); if (l) return {g, l}; }
   return null;
 }
 function classAnswer({g, l}, n) {
