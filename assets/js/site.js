@@ -511,8 +511,8 @@ ${quizCard()}</div>
 <div class="grid blog-tz" id="blogtz"></div>
 <div class="sechead"><div><div class="lbl">${esc(t('connLbl'))}</div><h2>${esc(t('connH'))}</h2></div></div>
 <div class="grid soc-grid">
-${socCard('li',LI,'LinkedIn',lang==='vi'?'15,2k':'15.2k',t('liSub'),t('liTag'),t('socLi'),true)}
-${socCard('fb',FB,'Facebook','6k',t('fbSub'),t('fbTag'),t('socFb'),false)}
+${socCard('li',LI,'LinkedIn',lang==='vi'?'15,4k':'15.4k',t('liSub'),t('liTag'),t('socLi'),true)}
+${socCard('fb',FB,'Facebook',lang==='vi'?'6,1k':'6.1k',t('fbSub'),t('fbTag'),t('socFb'),false)}
 ${socCard('yt',YT,'YouTube','Thanh Doan Learning',t('ytSub'),t('ytTag'),t('socYt'),false,true)}
 </div>${footer()}`},
 
