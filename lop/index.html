@@ -79,7 +79,24 @@ async function showLogin() {
   } catch (e) { msg($('#mLogin'), 'Không tải được nút đăng nhập Google. ' + esc(e.message), 'err'); }
 }
 
+// Câu hỏi riêng ngành Thanh nhạc (khớp slide 51, 65). Giữ nguyên mã trường để máy chủ nhận bài.
+const Q_TN = {
+  2: {ten: 'Nộp lần 1: brief và bản thu nháp', files: 'Brief (ảnh chụp, Word hoặc PDF) và bản thu nháp mp3',
+      fields: ['Em chọn bài nào? Bài hát và nhạc đệm được phép dùng theo căn cứ nào?', 'AI hỗ trợ em ở bước nào? Phần nào em tự quyết định?', 'Một thông tin AI đưa ra mà em đã kiểm chứng, và em kiểm chứng bằng cách nào?']},
+  3: {ten: 'Nộp lần 2: bản cuối và hồ sơ', files: 'Bản thu cuối mp3 và hồ sơ thực hành (Word hoặc PDF)',
+      fields: ['So với bản nháp, em đã sửa những gì? Vì sao?', 'Dấu ấn riêng của em nằm ở đâu trong bản thu?', 'Viết một dòng ghi nhận phần AI hỗ trợ khi em công bố sản phẩm.']}
+};
+function applyNganhQ() {
+  if (!S || !S.moc || !(S.lop.nganh === 'thanh-nhac' || /^K31[ABC]$/i.test(S.lop.maLop || ''))) return;
+  Object.keys(Q_TN).forEach(m => {
+    const M = S.moc[m], q = Q_TN[m]; if (!M) return;
+    M.ten = q.ten; if (M.files) M.files.ten = q.files;
+    (M.fields || []).forEach((f, i) => { if (q.fields[i]) f[1] = q.fields[i]; });
+  });
+}
+
 function render() {
+  applyNganhQ();
   $('#vLogin').classList.add('hide'); $('#vMain').classList.remove('hide'); $('#btnOut').classList.remove('hide');
   $('#hdSub').textContent = S.lop.tenLop + (S.lop.ngay ? ' | ' + S.lop.ngay : '');
   $('#who').textContent = S.hoTen;
