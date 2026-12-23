@@ -1,5 +1,29 @@
 [
  {
+  "slug": "hoa-chat-phan-chim-det-may-xanh",
+  "title": "Hóa chất: phần chìm của câu chuyện dệt may xanh",
+  "date": "2026-12-27",
+  "cat": "Kiến thức",
+  "min": 4,
+  "img": "assets/images/blog/hoa-chat-phan-chim-det-may-xanh.jpg"
+ },
+ {
+  "slug": "tet-2027-nguoi-mua-chon-loc-hon",
+  "title": "Tết 2027: người mua chọn lọc hơn, thương hiệu nên nói gì",
+  "date": "2026-12-27",
+  "cat": "Kiến thức",
+  "min": 4,
+  "img": "assets/images/blog/tet-2027-nguoi-mua-chon-loc-hon.jpg"
+ },
+ {
+  "slug": "viec-lam-tuong-lai-2027-hoc-gi",
+  "title": "Báo cáo Việc làm Tương lai 2027: người trẻ nên học gì từ bây giờ",
+  "date": "2026-12-27",
+  "cat": "Xu hướng",
+  "min": 4,
+  "img": "assets/images/blog/viec-lam-tuong-lai-2027-hoc-gi.jpg"
+ },
+ {
   "slug": "bao-cao-ben-vung-can-so-lieu",
   "title": "Báo cáo bền vững cần số liệu thật: bài học từ mùa báo cáo 2026",
   "date": "2026-12-20",
