@@ -39,7 +39,7 @@ vi:{
   dh:['Sinh viên cao đẳng, đại học','Cao đẳng, đại học','Học qua chương trình của trường, có đánh giá theo thang điểm. Mức chuẩn 4 buổi cho bạn thêm thời gian luyện tập.','Xem các môn'],
   work:['Người đi làm','Người đi làm','Muốn học riêng, bạn nhắn trực tiếp giảng viên. Mỗi nhóm tối đa 3 người, online hoặc trực tiếp, hiệu quả nhất khi kèm 1:1.','Nhắn Zalo'],
   org:['Nhà trường, doanh nghiệp','Nhà trường, doanh nghiệp','Chọn môn và mức 1, 2 hoặc 3 ngày. Mức mở rộng có một ngày làm trọn một dự án thật của đơn vị.','Liên hệ trao đổi']},
- lvl:{A:'2 buổi · 1 ngày',B:'4 buổi · 2 ngày',C:'6 buổi · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân','08':'Marketing sáng tạo','09':'Marketing xanh','10':'Quản lý thời gian'},
+ lvl:{A:'2 buổi · 1 ngày',B:'4 buổi · 2 ngày',C:'6 buổi · 3 ngày'},short:{'01':'AI','02':'Giao tiếp','03':'Làm việc nhóm','04':'Thuyết trình, đàm phán','05':'Phản biện','06':'Học tập, khởi nghiệp','07':'Marketing bản thân','08':'Marketing sáng tạo','09':'Marketing xanh','10':'Quản lý thời gian','11':'Lắng nghe'},
  qzLbl:'Thử nhanh 60 giây',qzH:'Mini test IQ và EQ',qzP:'Năm câu hỏi vui về tư duy logic và cách ứng xử, chỉ để giải trí chứ không phải bài đo chính thức.',qzStart:'Bắt đầu',qzAgain:'Chơi lại',qzOf:'Câu',qzLogic:'Tư duy logic',qzEmo:'Ứng xử',qzGo:'Xem môn gợi ý',
  qzRes:[[5,'Sắc bén cả lý lẫn tình','Bạn vừa suy luận nhanh vừa ứng xử khéo. Thử sức với một tình huống thật trong môn học xem sao.'],[4,'Rất ổn','Bạn chỉ hụt một chút, một môn học ngắn sẽ giúp bạn hoàn thiện nốt phần còn lại.'],[2,'Khá thú vị','Bạn có nền tảng tốt, luyện thêm một chút sẽ thấy khác ngay.'],[0,'Khởi động thôi','Câu hỏi nhanh rất dễ khiến mình vội, bạn thử lại lần nữa và chậm hơn một nhịp nhé.']],
  rqLbl:'Giáo trình theo yêu cầu',rqH:'Chưa có môn bạn cần?',rqP:'Giảng viên nhận xây dựng giáo trình riêng cho cá nhân, nhà trường và doanh nghiệp. Bạn chỉ cần mô tả ngắn nhu cầu, giảng viên sẽ liên hệ lại để trao đổi chi tiết.',rqOpen:'Gửi nhu cầu',
@@ -104,7 +104,7 @@ en:{
   dh:['College and university students','College, university','Taught through your school with graded work. The 16 period format gives you more time to practise.','See courses'],
   work:['Working professionals','Professionals','To learn privately, message the lecturer. Groups of up to 3, online or in person, best one to one.','Message on Zalo'],
   org:['Schools and companies','Schools, companies','Pick a course and a 1, 2 or 3 day format. The extended format includes a full day on a real project.','Start a conversation']},
- lvl:{A:'2 sessions · 1 day',B:'4 sessions · 2 days',C:'6 sessions · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing','08':'Creative marketing','09':'Green marketing','10':'Time management'},
+ lvl:{A:'2 sessions · 1 day',B:'4 sessions · 2 days',C:'6 sessions · 3 days'},short:{'01':'AI','02':'Communication','03':'Teamwork','04':'Presenting, negotiating','05':'Critical thinking','06':'Learning, startups','07':'Self marketing','08':'Creative marketing','09':'Green marketing','10':'Time management','11':'Listening'},
  qzLbl:'60 second challenge',qzH:'Mini IQ and EQ test',qzP:'Five light questions on logic and people skills. It is just for fun, not a formal test.',qzStart:'Start',qzAgain:'Play again',qzOf:'Question',qzLogic:'Logic',qzEmo:'People skills',qzGo:'See suggested course',
  qzRes:[[5,'Sharp on both fronts','You reason quickly and handle people well. Try a real case in one of the courses.'],[4,'Very good','You slipped on just one. A short course will round off the rest.'],[2,'Nice start','You have a good base, and a little practice will show quickly.'],[0,'Warming up','Quick questions make anyone rush, so try again and take it a little slower.']],
  rqLbl:'Custom courses',rqH:'Looking for a course that is not listed?',rqP:'The lecturer designs custom courses for individuals, schools and companies. Describe what you need in a few lines and the lecturer will get back to you to talk it through.',rqOpen:'Send your request',
@@ -176,7 +176,10 @@ const COURSES=[
   en:['Cross-disciplinary Marketing','Green Marketing and Sustainability Communication','Say what you did, prove what you said']},
  {s:'quan-ly-thoi-gian',n:'10',img:'course10-cover.webp',c:'#ffb35c',i:'<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2"/><path d="M9 2h6"/>',
   vi:['Học tập và phát triển nghề nghiệp','Kỹ năng tổ chức công việc và quản lý thời gian','Nhìn rõ thời gian, chọn đúng việc, giữ được nhịp'],
-  en:['Learning and Career Growth','Organising Work and Managing Time','See where your time goes, choose the right work, keep the pace']}
+  en:['Learning and Career Growth','Organising Work and Managing Time','See where your time goes, choose the right work, keep the pace']},
+ {s:'lang-nghe-thau-hieu',n:'11',img:'course11-cover.webp',c:'#7fb6ff',i:'<path d="M6 8.5a6 6 0 0 1 12 0c0 3.5-3 4.5-3 7.5a3 3 0 0 1-6 0"/><path d="M9.5 9a2.5 2.5 0 0 1 5 0"/>',
+  vi:['Kỹ năng cá nhân','Kỹ năng lắng nghe và thấu hiểu','Hỏi rõ trước khi làm, hiểu đúng điều người khác cần'],
+  en:['Personal Skills','Listening and Understanding','Ask before you act, understand what people actually need']}
 ].map(c=>({open:true,...c,href:`mon-hoc/${c.s}/index.html`}));
 const SCHOOL_LOGOS=['logo-cd-van-hoa-nghe-thuat-tphcm.png','logo-cd-kinh-te-ky-thuat-tphcm.webp','logo-dh-mo-tphcm.png','logo-dh-van-lang.webp'];
 
@@ -431,7 +434,7 @@ const orgCard=sp=>`<section class="glass w cont ${sp}"><div class="lbl">${esc(t(
 const shTiles=n=>`<div class="sh-tiles">${t('shTypes').slice(0,n).map((x,i)=>`<div class="sh-tile" style="--d:${i*0.4}s"><span>${esc(x)}</span><i aria-hidden="true">🔒</i></div>`).join('')}</div>`;
 const shTeaser=sp=>`<a class="glass w cont ${sp} sh-teaser" href="${PAGES.showcase}" style="text-decoration:none"><div class="row" style="justify-content:space-between"><div class="lbl">${esc(t('shLbl'))}</div><span class="status locked-pill">🔒 ${esc(t('shLocked'))}</span></div><h2 style="font-size:23px">${esc(t('shH'))}</h2><div id="shtz">${shTiles(3)}<span class="small muted">${esc(t('shSoon'))} →</span></div></a>`;
 const AUD_KEY='thanh-audience';
-const AUDS={thpt:{c:['01','07'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07','08','10'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07','08','09','10'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07','08','09','10'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07','08','09','10'],l:['B','C'],cta:'contact'}};
+const AUDS={thpt:{c:['01','07','11'],l:['A','B'],cta:'courses'},nghe:{c:['01','02','03','04','05','06','07','08','10','11'],l:['A','B'],cta:'courses'},dh:{c:['01','02','03','04','05','06','07','08','09','10','11'],l:['A','B'],cta:'courses'},work:{c:['01','02','03','04','05','06','07','08','09','10','11'],l:['A','B'],cta:'zalo'},org:{c:['01','02','03','04','05','06','07','08','09','10','11'],l:['B','C'],cta:'contact'}};
 let aud=AUDS[store.get(AUD_KEY)]?store.get(AUD_KEY):'';
 const setAud=k=>{aud=AUDS[k]?k:'';store.set(AUD_KEY,aud);render()};
 const audSelect=()=>`<label class="aud-pick">${svg('<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>')}<select id="aud" aria-label="${esc(t('audLbl'))}"><option value="">${esc(t('audPick'))}</option>${Object.keys(AUDS).map(k=>`<option value="${k}"${k===aud?' selected':''}>${esc(t('aud')[k][0])}</option>`).join('')}</select></label>`;

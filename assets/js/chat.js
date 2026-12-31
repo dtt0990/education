@@ -218,7 +218,8 @@ const ALIAS = {
   'marketing-ban-than': ['marketing ban than', 'dinh huong nghe nghiep', 'personal branding', 'personal marketing'],
   'marketing-sang-tao': ['marketing sang tao', 'nguoi lam sang tao', 'creative marketing', 'marketing cho nguoi lam sang tao'],
   'marketing-xanh': ['marketing xanh', 'truyen thong ben vung', 'green marketing'],
-  'quan-ly-thoi-gian': ['quan ly thoi gian', 'to chuc cong viec', 'sap xep thoi gian', 'lap ke hoach', 'tri hoan', 'time management', 'organising work', 'organizing work']
+  'quan-ly-thoi-gian': ['quan ly thoi gian', 'to chuc cong viec', 'sap xep thoi gian', 'lap ke hoach', 'tri hoan', 'time management', 'organising work', 'organizing work'],
+  'lang-nghe-thau-hieu': ['lang nghe', 'thau hieu', 'nghe hieu', 'lang nghe tich cuc', 'tiep nhan gop y', 'listening', 'active listening']
 };
 const INTENT = [
   ['dur', /\b(may buoi|bao lau|bao nhieu buoi|thoi luong|keo dai|may ngay|bao nhieu ngay|how long|how many sessions|duration|sessions)\b/],
