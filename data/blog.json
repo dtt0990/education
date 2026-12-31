@@ -1,5 +1,29 @@
 [
  {
+  "slug": "cuoc-chien-tri-nho-thuong-hieu-2027",
+  "title": "Cuộc chiến trí nhớ: quảng cáo chỉ có 2,5 giây để được nhớ",
+  "date": "2027-01-03",
+  "cat": "Xu hướng",
+  "min": 3,
+  "img": "assets/images/blog/cuoc-chien-tri-nho-thuong-hieu-2027.jpg"
+ },
+ {
+  "slug": "dam-phan-luong-2027-vuot-ngan-sach",
+  "title": "Đàm phán lương 2027: khi kỳ vọng vượt ngân sách doanh nghiệp",
+  "date": "2027-01-03",
+  "cat": "Xu hướng",
+  "min": 4,
+  "img": "assets/images/blog/dam-phan-luong-2027-vuot-ngan-sach.jpg"
+ },
+ {
+  "slug": "doanh-nghiep-nho-bat-dau-ai",
+  "title": "Doanh nghiệp nhỏ dùng AI: bắt đầu từ một quy trình, đo bằng tiền",
+  "date": "2027-01-03",
+  "cat": "Kiến thức",
+  "min": 5,
+  "img": "assets/images/blog/doanh-nghiep-nho-bat-dau-ai.jpg"
+ },
+ {
   "slug": "hoa-chat-phan-chim-det-may-xanh",
   "title": "Hóa chất: phần chìm của câu chuyện dệt may xanh",
   "date": "2026-12-27",
