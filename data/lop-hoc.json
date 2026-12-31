@@ -31,12 +31,12 @@
       "mon": "quan-ly-thoi-gian",
       "monTen": "Kỹ năng tổ chức công việc và quản lý thời gian",
       "nhiemVu": [
-        "Học, nộp nhật ký thời gian, ma trận việc, cây việc và lịch ngược",
-        "Học, nộp lịch tuần, bảng việc và kế hoạch 4 tuần"
+        "Học, nộp phiếu 24 giờ, danh sách việc có ưu tiên và lịch 07 ngày lần đầu",
+        "Học, nộp kế hoạch 07 ngày gồm lịch ban đầu và lịch đã sửa"
       ],
       "nhiemVuEn": [
-        "Learn, hand in the time log, priority matrix, task tree and backward plan",
-        "Learn, hand in the weekly calendar, task board and four week plan"
+        "Learn, hand in the 24 hour log, the prioritised task list and the first 7 day schedule",
+        "Learn, hand in the 7 day plan with the first and revised schedules"
       ],
       "lop": [
         {

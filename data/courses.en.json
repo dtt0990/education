@@ -2350,8 +2350,8 @@
       "status": "open",
       "title": "Organising Work and Managing Time",
       "shortTitle": "Work and Time Management",
-      "subtitle": "Rehearsals pile up, side jobs keep coming and deadlines overlap. You will see where your time actually goes, choose what to do first and turn a real project into a schedule you can keep.",
-      "description": "The course is built around a real project of yours: preparing a role, staging a piece, finishing a class project or getting through a busy stretch at work. Over two sessions, you will log how you spend your time, set priorities, break the project into small tasks, plan backwards from the deadline and try out ways to stay focused.",
+      "subtitle": "Crowded rehearsals, extra jobs, overlapping deadlines. See your real time budget, break a real task into small steps, build a 7 day schedule and know how to revise it when progress changes.",
+      "description": "The course is built around a real study task or project of yours. Over two sessions you log a 24 hour day, break the task into steps, set priorities, plan backwards over 7 days, then try part of the work, compare it with your estimate and revise the schedule when things change.",
       "category": "Learning and career development",
       "duration": "2, 4 or 6 sessions",
       "format": "1 to 3 days in person",
@@ -2360,84 +2360,71 @@
       "coverImage": "assets/images/course10-cover.webp",
       "accent": "orange",
       "tracksTitle": "Choose a practice project",
-      "tracksIntro": "Every group works to a different kind of schedule. Pick a project close to what you have on in the next few weeks.",
+      "tracksIntro": "Each group has a different kind of schedule. Pick a task close to what you are doing in the coming week.",
       "syllabus": {
-        "overview": "Bring something you need to finish in the next four weeks or so. It could be a role for an audition, a short piece for a showcase, a class project or a busy stretch at work. If nothing comes to mind, choose a practice scenario that fits your field.\n\nThe first session helps you see where your time goes and choose what to do first. The second turns those choices into a weekly calendar, a task board and a four week plan you can start using straight away. In the short format, the course runs as 2 sessions in one day.",
+        "overview": "Bring a study task or project due within about a week. It could be a role to prepare, a short piece for a showcase, a class project or part of your job.\n\nSession one analyses your time budget, breaks the task into steps and builds a 7 day schedule. In session two you try part of the work, compare actual and estimated time, revise the schedule after a setback and tell the people affected. Each session lasts 240 minutes, including a 10-minute break. Each learner submits a personal 7 day plan with the first schedule, the trial result, the revised schedule and the reasons for the change.",
         "objectives": [
-          "Understand why you often run short of time and spot where it leaks away.",
-          "Put important work ahead of urgent noise and say no when commitments clash.",
-          "Break a project into small tasks, schedule them and keep to the schedule."
+          "Knowledge: tell duration from deadline and importance from urgency, and recognise which steps must finish before the next can start.",
+          "Skills: define the result, break work down, estimate time, schedule and adjust when progress changes.",
+          "Attitude: respect deadlines and appointments, warn the people involved early when a delay is likely and agree on a fix together."
         ],
         "outcomes": [
-          "Keep a time log and point to at least two places where time leaks away.",
-          "Sort next week's tasks with the Eisenhower matrix and the 80/20 rule.",
-          "Break a project into a task tree and plan backwards from the deadline, with buffer time.",
-          "Use a digital calendar, a task board and a free AI assistant to build and track a plan.",
-          "Apply at least two techniques for staying focused and beating procrastination."
+          "Identify a deadline, a duration and a fixed appointment.",
+          "Log 24 hours, find two periods you could change and explain why.",
+          "List at least six tasks, justify two priorities and one dependency.",
+          "Build a 7 day schedule with times, durations, resources, check points and buffer time.",
+          "Record the actual time of one task, compare it with the estimate and say what to change.",
+          "Revise the schedule while keeping the final deadline, update related tasks and draft a notice for the people affected to confirm."
         ],
         "sessions": [
           {
             "number": 1,
-            "title": "See your time clearly, choose the right work",
-            "focus": "Sketch last week's calendar and compare it with that of someone working in your field. Log the past 24 hours and find the leaks: optimistic estimates, multitasking, social media. Set a SMART goal for your project, sort next week's tasks with the Eisenhower matrix and the 80/20 rule. Break the project into a task tree and plan backwards from the deadline.",
-            "output": "A time log, next week's priority matrix, a task tree and backward planning milestones.",
-            "duration": "Session 1"
+            "title": "Setting priorities and planning the week",
+            "focus": "20 min: Analyse one late submission. 35 min: Log 24 hours, calculate available time and compare in pairs. 40 min: Choose the task and define the product, recipient and deadline. 10 min: Break. 45 min: Write task cards, link dependencies and sort them with the Eisenhower matrix. 65 min: Plan backwards from day 7 with work, review and buffer time. 25 min: A partner checks for clashes, travel time and resources.",
+            "output": "A 24 hour log, six or more tasks with two reasons for priority and a first 7 day schedule.",
+            "duration": "240 minutes"
           },
           {
             "number": 2,
-            "title": "Organise your calendar and keep the pace",
-            "focus": "Block time in Google Calendar, set up a task board in Google Tasks or Trello and ask a free AI assistant to draft a schedule and check for clashes. Try Pomodoro, doing the hardest task first, the two minute rule and if... then... plans in class. Finish a four week plan for your part of the project, including a fallback, and present it to your group.",
-            "output": "A weekly calendar, a task board and a personal four week plan.",
-            "duration": "Session 2"
+            "title": "Tracking progress and adjusting the plan",
+            "focus": "20 min: Choose a piece of work you can do in class and its completion criteria. 45 min: Each person works for 15 minutes while a partner times it, then both compare with the estimate. 30 min: Update a three column board, To do, Doing, Done, and flag delays. 10 min: Break. 45 min: Handle a setback, revise the schedule and keep the deadline. 35 min: Role play the person receiving the notice, check feasibility and reply. 40 min: Self assess against the criteria, revise and submit the plan. 15 min: Explain one decision and what would happen if you kept the old schedule.",
+            "output": "A three status board, a revised schedule, a change notice and a plan with both versions.",
+            "duration": "240 minutes"
           }
         ],
         "teachingApproach": [
-          "Everyone works on the same real project in both sessions, so every exercise is something you can take home and use.",
-          "You learn in groups, but each person plans their own part and is graded individually.",
-          "Only free tools that run on a phone, so you can keep using them after the course."
+          "Everyone uses the same real task in both sessions, so every plan is usable afterwards.",
+          "Work in pairs so partners check each other's schedules, but each person submits and is graded individually.",
+          "Only organising skills are graded, not the artistic quality of the specialist work."
         ],
         "assessment": [
           {
-            "name": "Session 1 exercises",
-            "weight": "20 points",
-            "description": "Time log and next week's priority matrix."
+            "name": "Goal",
+            "description": "An observable result and a clear deadline."
           },
           {
-            "name": "Project exercises",
-            "weight": "30 points",
-            "description": "Task tree, backward plan, weekly calendar and task board."
+            "name": "Breakdown",
+            "description": "Six tasks, a clear owner and result for each, correct dependencies."
           },
           {
-            "name": "Four week plan",
-            "weight": "40 points",
-            "description": "A complete personal plan and its presentation."
+            "name": "Priorities",
+            "description": "Name two priority tasks and justify each."
           },
           {
-            "name": "Participation",
-            "weight": "10 points",
-            "description": "Punctuality, discussion and support for the group."
-          }
-        ],
-        "projectRubric": [
-          {
-            "name": "Clear, measurable goal",
-            "weight": "15%"
+            "name": "7 day schedule",
+            "description": "Complete time slots, no clashes, enough resources per slot, buffer time."
           },
           {
-            "name": "Complete task tree with small enough steps",
-            "weight": "20%"
+            "name": "Progress",
+            "description": "A check point and a comparison of estimate and actual time."
           },
           {
-            "name": "Backward plan and estimates with buffer",
-            "weight": "25%"
+            "name": "Adjustment",
+            "description": "Show the impact, revise realistically, keep the deadline, send a notice asking for confirmation."
           },
           {
-            "name": "Weekly calendar and task board ready to use",
-            "weight": "25%"
-          },
-          {
-            "name": "Plan for clashes and delays",
-            "weight": "15%"
+            "name": "Presentation",
+            "description": "Compare the old and new schedules for the same task."
           }
         ]
       },
@@ -2446,27 +2433,27 @@
           "short": "PERFORMING ARTS",
           "title": "Prepare a role or stage a piece",
           "subtitle": "For actors, directors and people in theatre and film with rehearsals or auditions coming up.",
-          "task": "Choose a role, a piece or a self-tape that must be ready within four weeks.",
+          "task": "Choose a role, a piece or a self-tape due within about a week.",
           "workflow": "Count back from opening night or the submission date. Separate learning lines, rehearsals, costume and test shoots, then check them against the company's rehearsal schedule.",
-          "product": "A task tree, a backward plan to opening night and a four week personal rehearsal schedule.",
+          "product": "A task list, a 7 day backward plan to the rehearsal or deadline and a schedule revised after the trial.",
           "tools": "Use the rehearsal schedule and call sheet templates in Learner support."
         },
         {
           "short": "STUDENTS, VOCATIONAL",
           "title": "Finish a project on time",
           "subtitle": "For anyone with a big assignment or exam coming up alongside a part time job.",
-          "task": "Choose a project or exam with a deadline within four weeks.",
+          "task": "Choose a project, practical or test due next week.",
           "workflow": "Log your time for three days, find the slots that are really free, then put tasks into the calendar instead of just listing them.",
-          "product": "A weekly calendar, a task board and a four week plan for the project.",
+          "product": "A 7 day schedule, a three status board and a revised schedule for the project.",
           "tools": "Use the worksheets in Learner support."
         },
         {
           "short": "PROFESSIONALS, COMPANIES",
           "title": "Keep a multi person workload on track",
           "subtitle": "For working professionals or in-house teams running a stretch of work that involves several people.",
-          "task": "Choose a piece of team work, such as an event, a quarterly report or a launch.",
+          "task": "Choose a piece of team work due within the week, such as a small event or a report.",
           "workflow": "Split tasks by owner, set check points along the way and agree how to flag delays.",
-          "product": "A shared team task board and a four week plan with check points.",
+          "product": "A shared team board, a 7 day schedule with check points and a change notice.",
           "tools": "Use the worksheets in Learner support."
         }
       ],
@@ -2477,7 +2464,7 @@
           "language": "Tiếng Việt",
           "type": "Author's handout · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "A 10 page Vietnamese handout: why time runs short, the 24 hour time log, SMART goals, the Eisenhower matrix, task trees, backward planning, drafting a schedule with an AI assistant, time blocking, task boards, four ways to get started and the 4 week plan. Written with AI support, then checked and fully edited by the author.",
+          "description": "A 10 page Vietnamese handout: why time runs short, the 24 hour time log, SMART goals, the Eisenhower matrix, task trees, backward planning, drafting a schedule with an AI assistant, time blocking, task boards, four ways to get started, tracking progress, revising the schedule and the 7 day plan. Written with AI support, then checked and fully edited by the author.",
           "access": "Read online",
           "preview": true
         },
@@ -2538,7 +2525,7 @@
           "id": "m10-worksheets",
           "title": "Worksheets and plan template",
           "category": "Class materials",
-          "description": "Time log, priority matrix, task tree, backward plan and the four week plan template.",
+          "description": "A 24 hour log, task and priority cards, a 7 day schedule template, a progress board and a change notice template.",
           "status": "enrolled"
         },
         {
@@ -2553,8 +2540,8 @@
         },
         {
           "id": "m10-rubric",
-          "title": "Four week plan rubric",
-          "description": "Criteria to check your plan before you hand it in.",
+          "title": "20 point marking rubric",
+          "description": "Seven criteria, 0.5 points per item, to check your 7 day plan before submitting.",
           "category": "Assessment",
           "status": "enrolled"
         },
@@ -2562,7 +2549,7 @@
           "id": "consult",
           "title": "Talk to the lecturer",
           "category": "Class materials",
-          "description": "When asking for feedback, include the project you chose and your current schedule."
+          "description": "When asking for feedback, include the task you chose and your current 7 day schedule."
         }
       ],
       "slides": [],
@@ -2579,7 +2566,7 @@
           "name": "Short",
           "audience": "College and university students, vocational learners or working professionals",
           "duration": "2 sessions, one day",
-          "focus": "See your time clearly and choose the right work, then build a weekly calendar, a task board and a four week plan for a real project."
+          "focus": "Analyse your time budget, break the work down and build a 7 day schedule, then try it, track progress and revise it for a real task."
         },
         {
           "id": "B",
@@ -2597,6 +2584,174 @@
         }
       ],
       "sessionPlanNote": "The plan below is the short two session format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+    },
+    "lang-nghe-thau-hieu": {
+      "title": "Listening and Understanding",
+      "shortTitle": "Listening and Understanding",
+      "category": "Personal Skills",
+      "subtitle": "Ask before you act, hear feedback through to the end, understand what people actually need and confirm it in a clear message.",
+      "description": "A brief like “send the short version early” can be read three ways. Practise separating what the speaker confirmed from what you assumed, asking clarifying questions, taking feedback and complaints, then handing work over without gaps.",
+      "lectureAccess": {
+        "title": "Lectures for enrolled learners",
+        "message": "The lecturer will post the lecture materials and tell each class how to access them.",
+        "action": "Contact the lecturer"
+      },
+      "duration": "2, 4 or 6 sessions",
+      "format": "1 to 3 days in person",
+      "method": "Role play on work situations",
+      "lockedMessage": "Contact the administrator to request access.",
+      "audienceLabel": "For students, working professionals and companies",
+      "syllabus": {
+        "overview": "Each session lasts 240 minutes, including a 10-minute break. You start from a vague brief and keep asking until you know who receives the work, which version and by when. Session two moves on to listening to a complaining customer, checking AI-generated notes against what was actually said and writing a handover message.\n\nEach learner submits one worksheet with notes from the conversation, a reply before and after correction, the observer's comments and a message confirming the work. The short format is 2 sessions in one day.",
+        "objectives": [
+          "Knowledge: tell what the speaker confirmed from what the listener assumed, and recognise how time pressure, position and online channels affect what we take in.",
+          "Skills: clarify a brief, take feedback, listen to a complaining customer and write up what was agreed for handover.",
+          "Attitude: respect turns, privacy and the limits of your role, and admit when you misunderstood, including with a manager."
+        ],
+        "outcomes": [
+          "Name two behaviours that block listening and what they cost when taking a brief or feedback.",
+          "Record two details you heard and one point that has not been confirmed.",
+          "Ask an open question about the intended result and a specific question about the section, detail or version to change.",
+          "Restate the main point, ask about concerns and invite the speaker to correct you.",
+          "When there is disagreement, acknowledge the impact, ask about needs and state what you can help with.",
+          "Revise your reply after correction and write a message naming the task, owner, deadline and what still needs approval."
+        ],
+        "teachingApproach": [
+          "Learn through role play: the speaker holds back some information and only shares it when asked the right question.",
+          "An observer records listening behaviour, so everyone gets specific feedback after each round.",
+          "Practise with simulated material, never with real personal data of customers or colleagues."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "Listening when taking a brief and receiving feedback",
+            "focus": "20 min: Hear the brief “send the short version early” and take notes. 35 min: Compare interpretations of the recipient and deadline. 40 min: Clarify a group assignment from the lecturer's feedback. 10 min: Break. 45 min: Practise asking a manager about the result and approval criteria. 65 min: Groups of three rotate between giving feedback, receiving it and observing. 25 min: Rewrite the brief for the manager to check.",
+            "output": "First notes, two questions, an observation sheet and a confirmation message.",
+            "duration": "240 minutes"
+          },
+          {
+            "number": 2,
+            "title": "Listening to customers and confirming the work",
+            "focus": "20 min: Hear a complaint and separate facts, impact and assumptions. 45 min: Role play a customer who received the wrong file; ask about needs before promising a fix. 30 min: Handle sensitive feedback in a group and choose the channel. 10 min: Break. 45 min: Individual assessment by worksheet, 15 minutes per round. 35 min: Check AI notes against the customer's words. 40 min: Write a handover message, have a partner check it, submit the worksheet. 15 min: Name one habit you will change at work.",
+            "output": "A revised reply, corrected AI notes and an individual worksheet.",
+            "duration": "240 minutes"
+          }
+        ],
+        "assessment": [
+          {
+            "name": "Attention",
+            "description": "Let the speaker finish and encourage them to continue at the right moment."
+          },
+          {
+            "name": "Information",
+            "description": "Record two details correctly, separate requests from assumptions, name what to ask."
+          },
+          {
+            "name": "Questions",
+            "description": "Use an open question, a clarifying question and neutral wording."
+          },
+          {
+            "name": "Understanding",
+            "description": "Summarise accurately, acknowledge impact, ask about needs, invite correction."
+          },
+          {
+            "name": "Adjustment",
+            "description": "State what was corrected and respond to the need just confirmed."
+          },
+          {
+            "name": "Handover",
+            "description": "Name the task, owner, deadline and what still needs approval."
+          },
+          {
+            "name": "Limits",
+            "description": "Promise nothing beyond your authority and disclose no private information."
+          }
+        ]
+      },
+      "references": [
+        {
+          "id": "mon11-tai-lieu-tac-gia",
+          "title": "Listening to Get the Work and the Person Right",
+          "type": "Author's handout · PDF",
+          "description": "A 7 page Vietnamese handout: purpose and barriers of listening, words versus assumptions, open and clarifying questions, restating, taking feedback, listening to complaints, checking AI-generated notes and handover messages. Written with AI support, then checked and fully edited by the author.",
+          "access": "Read online"
+        },
+        {
+          "id": "dinh-thi-sen-2026",
+          "type": "Journal article · PDF",
+          "description": "Distinguishes hearing, listening and listening comprehension, with implications for training students' listening.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "rogers-farson-active-listening",
+          "type": "Classic paper · PDF",
+          "description": "The paper that introduced active listening: hear both meaning and feeling, reflect back to check understanding, applied to manager and employee relationships.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "umn-listening-understanding",
+          "type": "Open textbook · Web",
+          "description": "Section 3.5 on listening for understanding at work: focus, accept the message without necessarily agreeing, be patient and ask back.",
+          "access": "For enrolled learners"
+        },
+        {
+          "id": "wef-future-jobs-2025-skills",
+          "type": "Report · Web",
+          "description": "A survey of over 1,000 employers; about half see empathy and active listening as a core skill for workers.",
+          "access": "For enrolled learners"
+        }
+      ],
+      "support": [
+        {
+          "id": "outline-11",
+          "title": "Outline for three course lengths",
+          "category": "Course information",
+          "description": "Plans for 2, 4 and 6 sessions, learning outcomes, assessment and the full reading list."
+        },
+        {
+          "id": "m11-worksheets",
+          "title": "Listening worksheet",
+          "category": "Class materials",
+          "description": "A sheet for details, assumptions, questions, summary and the handover message, with role play cases that give the speaker private information."
+        },
+        {
+          "id": "m11-rubric",
+          "title": "20 point marking rubric",
+          "category": "Assessment",
+          "description": "Seven criteria, 0.5 points per item, to check your worksheet before submitting."
+        },
+        {
+          "id": "consult",
+          "title": "Talk to the lecturer",
+          "category": "Professional exchange",
+          "description": "Send a situation you face when taking a brief or feedback to get suggestions on how to ask back.",
+          "label": "Connect on Zalo"
+        }
+      ],
+      "formats": [
+        {
+          "id": "A",
+          "name": "Short format",
+          "audience": "School, vocational, college or university students, or working professionals",
+          "duration": "2 sessions, about 1 day",
+          "focus": "One session on listening when taking a brief and receiving feedback, one on listening to customers and confirming the work."
+        },
+        {
+          "id": "B",
+          "name": "Standard format",
+          "audience": "Students, working professionals or in-house training",
+          "duration": "4 sessions, about 2 days",
+          "focus": "Adds listening in meetings, taking minutes, messaging and video calls, listening across generations and a review after one week."
+        },
+        {
+          "id": "C",
+          "name": "Extended format",
+          "audience": "In-house corporate training",
+          "duration": "6 sessions, about 3 days",
+          "focus": "Listening as a manager: giving briefs, one to one feedback, difficult complaints and a third day on a real case from your team."
+        }
+      ],
+      "sessionPlanNote": "The plan below is the short 2-session format. Detailed plans for all three formats are in the outline for enrolled learners."
     }
   }
 }

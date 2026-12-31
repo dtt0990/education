@@ -2742,8 +2742,8 @@
       "status": "open",
       "title": "Kỹ năng tổ chức công việc và quản lý thời gian",
       "shortTitle": "Tổ chức công việc và quản lý thời gian",
-      "subtitle": "Lịch tập dồn, việc nhận thêm, hạn nộp chồng lên nhau. Bạn sẽ nhìn rõ thời gian của mình đang đi đâu, chọn đúng việc cần làm trước và biến một dự án thật thành lịch làm được.",
-      "description": "Môn học xoay quanh một dự án có thật của bạn: chuẩn bị một vai, dàn dựng một tiết mục, hoàn thành một đồ án hay một đợt việc ở cơ quan. Trong hai buổi, bạn ghi lại cách mình dùng thời gian, sắp thứ tự ưu tiên, chia dự án thành việc nhỏ, lập lịch ngược từ ngày phải xong và thử các cách giữ tập trung.",
+      "subtitle": "Lịch tập dồn, việc nhận thêm, hạn nộp chồng lên nhau. Bạn sẽ nhìn rõ quỹ thời gian của mình, chia một nhiệm vụ thật thành việc nhỏ, lập lịch 07 ngày và biết sửa lịch khi tiến độ thay đổi.",
+      "description": "Môn học xoay quanh một nhiệm vụ học tập hoặc dự án chuyên ngành có thật của bạn. Trong hai buổi, bạn ghi lại một ngày 24 giờ, chia nhiệm vụ thành các bước, xếp ưu tiên, lập lịch ngược 07 ngày, rồi làm thử một phần việc, so với dự kiến và sửa lịch khi có thay đổi.",
       "category": "Học tập và phát triển nghề nghiệp",
       "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
@@ -2752,113 +2752,108 @@
       "coverImage": "assets/images/course10-cover.webp",
       "accent": "orange",
       "tracksTitle": "Chọn dự án thực hành phù hợp với bạn",
-      "tracksIntro": "Mỗi nhóm có một kiểu lịch khác nhau. Chọn dự án gần với việc bạn đang làm trong vài tuần tới.",
+      "tracksIntro": "Mỗi nhóm có một kiểu lịch khác nhau. Chọn nhiệm vụ gần với việc bạn đang làm trong tuần tới.",
       "syllabus": {
-        "overview": "Bạn mang đến lớp một việc phải xong trong khoảng bốn tuần tới. Đó có thể là một vai cho buổi casting, một tiểu phẩm cho buổi báo cáo, một đồ án môn học hay một đợt việc ở cơ quan. Nếu chưa có, bạn chọn một tình huống mô phỏng phù hợp với ngành đang học.\n\nBuổi đầu giúp bạn nhìn rõ thời gian đang đi đâu và chọn đúng việc cần làm trước. Buổi hai biến lựa chọn đó thành lịch tuần, bảng việc và một kế hoạch 4 tuần mà bạn mang về dùng ngay. Ở mức ngắn, môn học gồm 2 buổi trong một ngày.",
+        "overview": "Bạn mang đến lớp một nhiệm vụ học tập hoặc dự án chuyên ngành có hạn nộp trong khoảng một tuần tới. Đó có thể là một vai cần chuẩn bị, một tiểu phẩm cho buổi báo cáo, một đồ án môn học hay một phần việc ở cơ quan.\n\nBuổi đầu giúp bạn phân tích quỹ thời gian, chia nhiệm vụ thành các bước và lập lịch 07 ngày. Buổi hai bạn làm thử một phần việc, so thời gian thực tế với dự kiến, sửa lịch khi có sự cố và thông báo thay đổi cho người liên quan. Mỗi buổi kéo dài 240 phút, gồm 10 phút nghỉ. Mỗi người nộp một kế hoạch cá nhân 07 ngày gồm lịch ban đầu, kết quả làm thử, lịch đã sửa và lý do thay đổi.",
         "objectives": [
-          "Hiểu vì sao mình hay thiếu thời gian và nhận ra chỗ thời gian bị rò rỉ.",
-          "Biết chọn việc quan trọng trước việc gấp và nói không khi lịch bị trùng.",
-          "Biết chia một dự án thành việc nhỏ, lập lịch và giữ nhịp làm theo lịch đó."
+          "Kiến thức: phân biệt thời lượng với thời hạn, mức độ quan trọng với tính khẩn cấp, nhận biết những việc phải xong trước khi chuyển sang bước tiếp theo.",
+          "Kỹ năng: xác định kết quả cần đạt, chia nhỏ công việc, ước lượng thời gian, lập lịch và điều chỉnh khi tiến độ thay đổi.",
+          "Thái độ: tôn trọng thời hạn và lịch hẹn, chủ động báo cho người liên quan khi có nguy cơ trễ hạn và cùng thống nhất cách xử lý."
         ],
         "outcomes": [
-          "Ghi nhật ký thời gian và chỉ ra ít nhất hai chỗ thời gian bị rò rỉ.",
-          "Sắp xếp việc của tuần tới bằng ma trận Eisenhower và quy tắc 80/20.",
-          "Chia dự án thành cây việc và lập lịch ngược từ ngày phải hoàn thành, có thời gian dự phòng.",
-          "Dùng lịch số, bảng việc và trợ lý AI miễn phí để lập và theo dõi kế hoạch.",
-          "Áp dụng ít nhất hai cách giữ tập trung và chống trì hoãn."
+          "Chỉ ra một hạn chót, một khoảng thời gian cần dùng và một lịch hẹn cố định.",
+          "Ghi lại 24 giờ, tìm hai khoảng có thể điều chỉnh và nêu nguyên nhân.",
+          "Liệt kê ít nhất sáu việc, giải thích hai ưu tiên và một quan hệ trước sau.",
+          "Lập lịch 07 ngày có giờ, thời lượng, nguồn lực, mốc kiểm tra và thời gian dự phòng.",
+          "Ghi thời gian thực tế của một việc, so với dự kiến và nêu điều cần sửa.",
+          "Sửa lịch nhưng giữ hạn cuối, sửa các việc liên quan và soạn thông báo để người bị ảnh hưởng xác nhận."
         ],
         "sessions": [
           {
             "number": 1,
-            "title": "Nhìn rõ thời gian, chọn đúng việc",
-            "focus": "Điền nhanh lịch tuần trước của mình và so với lịch của một người đang làm nghề. Ghi nhật ký thời gian 24 giờ gần nhất, tìm chỗ bị rò rỉ: ước lượng quá lạc quan, làm nhiều việc cùng lúc, mạng xã hội. Đặt mục tiêu SMART cho dự án, sắp việc tuần tới bằng ma trận Eisenhower và quy tắc 80/20. Chia dự án thành cây việc và lập lịch ngược từ ngày phải xong.",
-            "output": "Nhật ký thời gian, ma trận việc tuần tới, cây việc và các mốc lịch ngược.",
-            "duration": "Buổi 1"
+            "title": "Xác định ưu tiên và lập kế hoạch tuần",
+            "focus": "20 phút. Phân tích một lần nộp bài trễ. 35 phút. Ghi nhật ký 24 giờ, tính giờ khả dụng và đối chiếu theo cặp. 40 phút. Chọn nhiệm vụ, xác định sản phẩm, người nhận và hạn nộp. 10 phút. Nghỉ. 45 phút. Viết thẻ nhiệm vụ, nối các việc phụ thuộc rồi phân loại ưu tiên bằng ma trận Eisenhower. 65 phút. Lập lịch ngược từ ngày thứ 7, xếp giờ làm, giờ kiểm tra và dự phòng. 25 phút. Bạn học kiểm tra giờ trùng, thời gian di chuyển và nguồn lực.",
+            "output": "Phiếu 24 giờ, danh sách sáu việc trở lên có hai lý do ưu tiên và lịch 07 ngày lần đầu.",
+            "duration": "240 phút"
           },
           {
             "number": 2,
-            "title": "Tổ chức lịch và giữ nhịp",
-            "focus": "Chặn khung giờ trên Google Calendar, dựng bảng việc trên Google Tasks hoặc Trello, nhờ trợ lý AI miễn phí dựng lịch nháp và soát lịch trùng. Thử Pomodoro, làm việc khó nhất trước, quy tắc 2 phút và câu nếu... thì... ngay trên lớp. Hoàn thiện kế hoạch 4 tuần cho phần việc của mình, có phương án dự phòng, rồi trình bày với nhóm.",
-            "output": "Lịch tuần, bảng việc và kế hoạch 4 tuần cá nhân.",
-            "duration": "Buổi 2"
+            "title": "Theo dõi tiến độ và điều chỉnh kế hoạch",
+            "focus": "20 phút. Chọn phần việc làm được tại lớp và tiêu chí hoàn thành. 45 phút. Mỗi người làm một phần việc trong 15 phút, bạn cùng cặp ghi thời gian, cả hai đối chiếu với dự kiến. 30 phút. Cập nhật bảng ba cột Chưa làm, Đang làm, Đã xong, đánh dấu việc bị chậm. 10 phút. Nghỉ. 45 phút. Xử lý tình huống phát sinh, sửa lịch và giữ hạn nộp. 35 phút. Đóng vai người nhận tin, kiểm tra tính khả thi và phản hồi. 40 phút. Tự chấm theo tiêu chí, sửa và nộp kế hoạch. 15 phút. Giải thích một quyết định và hệ quả nếu giữ lịch cũ.",
+            "output": "Bảng ba trạng thái, lịch đã sửa, thông báo thay đổi lịch và kế hoạch đủ hai phiên bản.",
+            "duration": "240 phút"
           }
         ],
         "teachingApproach": [
-          "Mỗi người dùng cùng một dự án thật cho cả hai buổi, nên bài tập nào cũng mang về dùng được.",
-          "Học theo nhóm, nhưng mỗi người lập kế hoạch cho phần việc của mình và nhận điểm riêng.",
-          "Chỉ dùng công cụ miễn phí chạy trên điện thoại để bạn dùng tiếp sau khóa học."
+          "Mỗi người dùng cùng một nhiệm vụ thật cho cả hai buổi, nên kế hoạch nào cũng mang về dùng được.",
+          "Làm theo cặp để bạn học kiểm tra lịch của nhau, nhưng mỗi người nộp kế hoạch riêng và nhận điểm riêng.",
+          "Chỉ chấm kỹ năng tổ chức công việc, không chấm chất lượng nghệ thuật của sản phẩm chuyên ngành."
         ],
         "assessment": [
           {
-            "name": "Bài thực hành buổi 1",
-            "weight": "20 điểm",
-            "description": "Nhật ký thời gian và ma trận việc tuần tới."
+            "name": "Mục tiêu",
+            "weight": "1,0 điểm",
+            "description": "Kết quả quan sát được, thời hạn rõ ràng."
           },
           {
-            "name": "Bài thực hành dự án",
-            "weight": "30 điểm",
-            "description": "Cây việc, lịch ngược, lịch tuần và bảng việc."
+            "name": "Phân chia",
+            "weight": "2,0 điểm",
+            "description": "Đủ sáu việc, rõ người thực hiện, có kết quả từng việc, đúng quan hệ trước sau."
           },
           {
-            "name": "Kế hoạch 4 tuần",
-            "weight": "40 điểm",
-            "description": "Kế hoạch cá nhân hoàn chỉnh và phần trình bày."
+            "name": "Ưu tiên",
+            "weight": "1,5 điểm",
+            "description": "Nêu hai việc ưu tiên và giải thích lý do cho từng việc."
           },
           {
-            "name": "Tham gia",
-            "weight": "10 điểm",
-            "description": "Đúng giờ, thảo luận và hỗ trợ nhóm."
+            "name": "Lịch 07 ngày",
+            "weight": "2,0 điểm",
+            "description": "Đủ khung giờ, không trùng lịch, đủ nguồn lực theo ca, có thời gian dự phòng."
+          },
+          {
+            "name": "Tiến độ",
+            "weight": "1,0 điểm",
+            "description": "Có mốc kiểm tra, có so sánh dự kiến với thực tế."
+          },
+          {
+            "name": "Điều chỉnh",
+            "weight": "2,0 điểm",
+            "description": "Chỉ ra ảnh hưởng, sửa lịch khả thi, giữ hạn cuối, có thông báo yêu cầu xác nhận."
+          },
+          {
+            "name": "Trình bày",
+            "weight": "0,5 điểm",
+            "description": "Đối chiếu được lịch cũ và lịch mới trên cùng nhiệm vụ."
           }
         ],
-        "projectRubric": [
-          {
-            "name": "Mục tiêu rõ và đo được",
-            "weight": "15%"
-          },
-          {
-            "name": "Cây việc đầy đủ, đủ nhỏ để làm",
-            "weight": "20%"
-          },
-          {
-            "name": "Lịch ngược và ước lượng có dự phòng",
-            "weight": "25%"
-          },
-          {
-            "name": "Lịch tuần và bảng việc dùng được ngay",
-            "weight": "25%"
-          },
-          {
-            "name": "Phương án khi lịch bị trùng hoặc trễ",
-            "weight": "15%"
-          }
-        ]
+        "projectRubric": []
       },
       "tracks": [
         {
           "short": "NGHỆ THUẬT BIỂU DIỄN",
           "title": "Chuẩn bị một vai hoặc dàn dựng một tiết mục",
           "subtitle": "Dành cho diễn viên, đạo diễn và người làm sân khấu, điện ảnh đang có lịch tập hoặc casting sắp tới.",
-          "task": "Chọn một vai, một tiết mục hoặc một bản self-tape phải xong trong bốn tuần.",
+          "task": "Chọn một vai, một tiết mục hoặc một bản self-tape có hạn trong khoảng một tuần.",
           "workflow": "Đếm ngược từ ngày công diễn hay ngày nộp, tách việc học thoại, tập, phục trang, quay thử. Đối chiếu với lịch tập của đoàn.",
-          "product": "Cây việc, lịch ngược đến ngày công diễn và lịch tập cá nhân 4 tuần.",
+          "product": "Danh sách việc, lịch ngược 07 ngày đến buổi tập hoặc buổi nộp, lịch đã sửa sau khi làm thử.",
           "tools": "Dùng mẫu lịch tập và bảng gọi diễn viên trong mục Hỗ trợ học viên."
         },
         {
           "short": "SINH VIÊN, TRƯỜNG NGHỀ",
           "title": "Hoàn thành một đồ án đúng hạn",
           "subtitle": "Dành cho bạn đang có đồ án, bài thực hành lớn hoặc kỳ thi sắp tới, xen với việc làm thêm.",
-          "task": "Chọn một đồ án hoặc kỳ thi có hạn chót trong vòng bốn tuần.",
+          "task": "Chọn một đồ án, bài thực hành hoặc bài kiểm tra có hạn nộp trong tuần tới.",
           "workflow": "Ghi nhật ký thời gian ba ngày, tìm khung giờ trống thật sự, rồi đặt việc vào lịch thay vì chỉ ghi danh sách.",
-          "product": "Lịch tuần, bảng việc và kế hoạch 4 tuần cho đồ án.",
+          "product": "Lịch 07 ngày, bảng ba trạng thái và lịch đã sửa cho đồ án.",
           "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
         },
         {
           "short": "NGƯỜI ĐI LÀM, DOANH NGHIỆP",
           "title": "Giữ nhịp một đợt việc nhiều đầu mối",
           "subtitle": "Dành cho người đi làm hoặc nhóm nội bộ đang chạy một đợt việc có nhiều người tham gia.",
-          "task": "Chọn một đợt việc của bộ phận, ví dụ một sự kiện, một báo cáo quý hay một lần ra mắt.",
+          "task": "Chọn một phần việc của bộ phận có hạn trong tuần, ví dụ chuẩn bị một sự kiện nhỏ hay một báo cáo.",
           "workflow": "Chia việc theo người phụ trách, đặt mốc kiểm tra giữa chừng và thống nhất cách báo khi trễ.",
-          "product": "Bảng việc chung của nhóm và kế hoạch 4 tuần có mốc kiểm tra.",
+          "product": "Bảng việc chung của nhóm, lịch 07 ngày có mốc kiểm tra và thông báo thay đổi lịch.",
           "tools": "Dùng bộ phiếu trong mục Hỗ trợ học viên."
         }
       ],
@@ -2869,7 +2864,7 @@
           "language": "Tiếng Việt",
           "type": "Tài liệu biên soạn · PDF",
           "publisher": "Đoàn Tuấn Thanh · 2026",
-          "description": "Tài liệu 10 trang: vì sao ta thiếu thời gian, nhật ký 24 giờ, mục tiêu SMART, ma trận Eisenhower, cây việc, lịch ngược, nhờ AI dựng lịch nháp, chặn khung giờ, bảng việc, bốn cách bắt đầu việc và kế hoạch 4 tuần. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "description": "Tài liệu 10 trang: vì sao ta thiếu thời gian, nhật ký 24 giờ, mục tiêu SMART, ma trận Eisenhower, cây việc, lịch ngược, nhờ AI dựng lịch nháp, chặn khung giờ, bảng việc, bốn cách bắt đầu việc, theo dõi tiến độ, sửa lịch và kế hoạch 07 ngày. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
           "access": "Đọc trực tuyến",
           "preview": true,
           "url": "assets/resources/MON10_TAI_LIEU_THAM_KHAO.pdf"
@@ -2931,7 +2926,7 @@
           "id": "m10-worksheets",
           "title": "Phiếu thực hành và mẫu kế hoạch",
           "category": "Học liệu của lớp",
-          "description": "Nhật ký thời gian, ma trận việc, cây việc, lịch ngược và mẫu kế hoạch 4 tuần.",
+          "description": "Phiếu 24 giờ, thẻ nhiệm vụ và ưu tiên, mẫu lịch 07 ngày, bảng theo dõi tiến độ và mẫu thông báo thay đổi lịch.",
           "status": "enrolled"
         },
         {
@@ -2946,8 +2941,8 @@
         },
         {
           "id": "m10-rubric",
-          "title": "Tiêu chí chấm kế hoạch 4 tuần",
-          "description": "Bảng tiêu chí để tự kiểm tra kế hoạch trước khi nộp.",
+          "title": "Tiêu chí chấm 20 ý",
+          "description": "Bảy tiêu chí, mỗi ý 0,5 điểm, để tự kiểm tra kế hoạch 07 ngày trước khi nộp.",
           "category": "Đánh giá",
           "status": "enrolled"
         },
@@ -2955,7 +2950,7 @@
           "id": "consult",
           "title": "Trao đổi với giảng viên",
           "category": "Học liệu của lớp",
-          "description": "Khi xin góp ý, gửi kèm dự án bạn đã chọn và lịch hiện tại của bạn."
+          "description": "Khi xin góp ý, gửi kèm nhiệm vụ bạn đã chọn và lịch 07 ngày hiện tại."
         }
       ],
       "slides": [],
@@ -2972,7 +2967,7 @@
           "name": "Mức ngắn",
           "audience": "Sinh viên cao đẳng, đại học, học viên trường nghề hoặc người đi làm",
           "duration": "2 buổi, tương đương 1 ngày",
-          "focus": "Nhìn rõ thời gian và chọn đúng việc, rồi lập lịch tuần, bảng việc và kế hoạch 4 tuần cho một dự án thật."
+          "focus": "Phân tích quỹ thời gian, chia việc và lập lịch 07 ngày, rồi làm thử, theo dõi tiến độ và sửa lịch cho một nhiệm vụ thật."
         },
         {
           "id": "B",
@@ -2987,6 +2982,219 @@
           "audience": "Đào tạo nội bộ doanh nghiệp",
           "duration": "6 buổi, tương đương 3 ngày",
           "focus": "Tổ chức công việc cho cả bộ phận: quy trình nhận việc, ưu tiên khi nhiều cấp giao, ngày thứ ba lập kế hoạch cho một đợt việc thật của doanh nghiệp."
+        }
+      ],
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+    },
+    {
+      "id": "lang-nghe-thau-hieu",
+      "number": "11",
+      "status": "open",
+      "title": "Kỹ năng lắng nghe và thấu hiểu",
+      "shortTitle": "Lắng nghe và thấu hiểu",
+      "subtitle": "Hỏi rõ trước khi làm, nghe hết góp ý, hiểu điều người khác thật sự cần và xác nhận lại bằng một tin nhắn rõ ràng.",
+      "description": "Một câu giao việc như “gửi sớm bản gọn” có thể được hiểu theo ba cách. Bạn sẽ tập tách điều người nói đã xác nhận khỏi điều mình tự suy đoán, đặt câu hỏi làm rõ, tiếp nhận góp ý và phàn nàn, rồi bàn giao công việc không để sót.",
+      "category": "Kỹ năng cá nhân",
+      "duration": "2 · 4 · 6 buổi",
+      "format": "Từ 1 đến 3 ngày học trực tiếp",
+      "method": "Đóng vai theo tình huống công việc",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
+      "coverImage": "assets/images/course11-cover.webp",
+      "accent": "blue",
+      "lockedMessage": "Nội dung hiện đang tạm khóa, liên hệ quản trị viên để mở.",
+      "syllabus": {
+        "overview": "Mỗi buổi kéo dài 240 phút, gồm 10 phút nghỉ. Bạn bắt đầu từ một lời giao việc mơ hồ, tập hỏi lại cho đến khi biết rõ ai nhận, nhận bản nào và hạn lúc nào. Buổi hai chuyển sang lắng nghe khách hàng phàn nàn, đối chiếu ghi chú do AI tạo với lời gốc và viết tin nhắn bàn giao.\n\nMỗi người nộp một phiếu thực hành gồm ghi chép sau cuộc trao đổi, lời đáp trước và sau khi được đính chính, nhận xét của người quan sát và một tin nhắn xác nhận công việc. Ở mức ngắn, môn học gồm 2 buổi trong một ngày.",
+        "objectives": [
+          "Kiến thức: phân biệt điều người nói đã xác nhận với điều người nghe suy đoán, nhận biết tác động của áp lực thời gian, vị trí công việc và cách trao đổi trực tuyến đến việc tiếp nhận thông tin.",
+          "Kỹ năng: hỏi rõ yêu cầu khi nhận việc, tiếp nhận góp ý, lắng nghe khi khách hàng phàn nàn và viết lại nội dung đã thống nhất để bàn giao.",
+          "Thái độ: tôn trọng lượt lời, quyền riêng tư và giới hạn trách nhiệm, sẵn sàng nhận mình đã hiểu sai, kể cả khi trao đổi với cấp trên."
+        ],
+        "outcomes": [
+          "Nêu hai hành vi cản trở việc nghe và hệ quả khi nhận việc hoặc nghe góp ý.",
+          "Ghi hai chi tiết đã nghe và một điều chưa được xác nhận.",
+          "Hỏi mở về kết quả mong muốn và hỏi cụ thể đoạn, chi tiết hoặc phiên bản cần sửa.",
+          "Diễn đạt lại ý chính, hỏi về mối quan tâm và mời người nói sửa lại.",
+          "Khi có bất đồng, ghi nhận ảnh hưởng, hỏi nhu cầu và nêu phạm vi mình có thể hỗ trợ.",
+          "Sửa lời đáp theo đính chính và viết tin nhắn nêu việc, người phụ trách, thời hạn và phần chờ duyệt."
+        ],
+        "sessions": [
+          {
+            "number": 1,
+            "title": "Nghe khi nhận việc và tiếp nhận góp ý",
+            "focus": "20 phút. Nghe lời giao việc “gửi sớm bản gọn” và ghi lại. 35 phút. So cách hiểu về người nhận và hạn giao. 40 phút. Hỏi lại yêu cầu bài nhóm từ phản hồi của giảng viên. 10 phút. Nghỉ. 45 phút. Luyện hỏi quản lý về kết quả và tiêu chí duyệt. 65 phút. Nhóm ba người luân phiên vai người góp ý, người nhận góp ý và người quan sát. 25 phút. Viết lại yêu cầu để quản lý kiểm tra.",
+            "output": "Ghi chép ban đầu, hai câu hỏi, phiếu quan sát và tin nhắn xác nhận.",
+            "duration": "240 phút"
+          },
+          {
+            "number": 2,
+            "title": "Lắng nghe khách hàng và xác nhận công việc",
+            "focus": "20 phút. Nghe phản ánh, tách sự việc, ảnh hưởng và suy đoán. 45 phút. Đóng vai khách báo nhận nhầm tệp, hỏi nhu cầu trước khi hứa xử lý. 30 phút. Xử lý góp ý nhạy cảm trong nhóm và chọn kênh trao đổi. 10 phút. Nghỉ. 45 phút. Đánh giá cá nhân theo phiếu, mỗi lượt 15 phút. 35 phút. Đối chiếu ghi chú AI với lời khách. 40 phút. Viết tin nhắn bàn giao, nhờ bạn kiểm tra rồi nộp phiếu. 15 phút. Nêu một thói quen sẽ sửa khi đi làm.",
+            "output": "Lời đáp đã sửa, bản đính chính ghi chú AI và phiếu thực hành cá nhân.",
+            "duration": "240 phút"
+          }
+        ],
+        "teachingApproach": [
+          "Học qua đóng vai: người nói giữ một phần thông tin riêng và chỉ tiết lộ khi được hỏi đúng.",
+          "Có người quan sát ghi lại hành vi nghe, nên mỗi người nhận được góp ý cụ thể sau từng lượt.",
+          "Thực hành với tư liệu giả định, không dùng thông tin cá nhân thật của khách hàng hay đồng nghiệp."
+        ],
+        "assessment": [
+          {
+            "name": "Chú ý",
+            "weight": "1,0 điểm",
+            "description": "Để người nói nói hết ý, khuyến khích họ nói tiếp đúng lúc."
+          },
+          {
+            "name": "Thông tin",
+            "weight": "2,0 điểm",
+            "description": "Ghi đúng hai chi tiết, tách yêu cầu khỏi suy đoán, nêu điều cần hỏi."
+          },
+          {
+            "name": "Câu hỏi",
+            "weight": "1,5 điểm",
+            "description": "Có câu hỏi mở, câu hỏi làm rõ và lời lẽ trung tính."
+          },
+          {
+            "name": "Thấu hiểu",
+            "weight": "2,0 điểm",
+            "description": "Tóm tắt đúng, ghi nhận ảnh hưởng, hỏi nhu cầu, mời người nói đính chính."
+          },
+          {
+            "name": "Điều chỉnh",
+            "weight": "1,0 điểm",
+            "description": "Nêu đúng điều được sửa, đáp lại phù hợp với nhu cầu vừa xác nhận."
+          },
+          {
+            "name": "Bàn giao",
+            "weight": "2,0 điểm",
+            "description": "Nêu việc, người phụ trách, thời hạn và nội dung chờ duyệt."
+          },
+          {
+            "name": "Giới hạn",
+            "weight": "0,5 điểm",
+            "description": "Không hứa vượt thẩm quyền, không tiết lộ thông tin riêng."
+          }
+        ],
+        "projectRubric": []
+      },
+      "slides": [],
+      "references": [
+        {
+          "id": "mon11-tai-lieu-tac-gia",
+          "title": "Nghe để hiểu đúng việc, đúng người",
+          "language": "Tiếng Việt",
+          "type": "Tài liệu biên soạn · PDF",
+          "publisher": "Đoàn Tuấn Thanh · 2026",
+          "description": "Tài liệu 7 trang: mục đích và rào cản khi nghe, lời nói và suy đoán, câu hỏi mở và câu hỏi làm rõ, diễn đạt lại, tiếp nhận góp ý, lắng nghe khách hàng phàn nàn, kiểm tra ghi chú do AI tạo và tin nhắn bàn giao. Nội dung được xây dựng có sự hỗ trợ từ AI, đã được tác giả kiểm tra và biên tập lại hoàn chỉnh.",
+          "url": "assets/resources/MON11_TAI_LIEU_THAM_KHAO.pdf",
+          "access": "Đọc trực tuyến",
+          "preview": true
+        },
+        {
+          "id": "dinh-thi-sen-2026",
+          "title": "Nghe hiểu học thuật trong bối cảnh giáo dục đại học Việt Nam: tổng quan lý thuyết và hàm ý sư phạm",
+          "language": "Tiếng Việt",
+          "type": "Bài báo khoa học · PDF",
+          "publisher": "Đinh Thị Sen, Trường Đại học Nha Trang · Tạp chí Giáo dục và Xã hội · số 117, 2026",
+          "description": "Phân biệt nghe, lắng nghe và nghe hiểu, cùng các hàm ý cho việc rèn kỹ năng nghe của sinh viên.",
+          "url": "https://vjol.info.vn/giaoducvaxahoi/article/download/140447/114821/",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "rogers-farson-active-listening",
+          "title": "Active Listening",
+          "language": "English",
+          "type": "Bài viết kinh điển · PDF",
+          "publisher": "Carl R. Rogers, Richard E. Farson · 1957 · bản đăng lại của Gordon Training International",
+          "description": "Bài viết đặt nền cho khái niệm lắng nghe tích cực: nghe cả ý và cảm xúc, phản hồi lại để kiểm tra cách hiểu, áp dụng trong quan hệ cấp trên và nhân viên.",
+          "url": "https://www.gordontraining.com/wp-content/uploads/Active_Listening.pdf",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "umn-listening-understanding",
+          "title": "Listening and Reading for Understanding",
+          "language": "English",
+          "type": "Giáo trình mở · Web",
+          "publisher": "Business Communication for Success, University of Minnesota · giấy phép CC BY-NC-SA",
+          "description": "Mục 3.5 về cách nghe để hiểu trong giao tiếp công việc: tập trung, chấp nhận thông điệp dù chưa đồng ý, kiên nhẫn và hỏi lại.",
+          "url": "https://opentext.ku.edu/businessspeaking/chapter/3-5-listening-and-reading-for-understanding/",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        },
+        {
+          "id": "wef-future-jobs-2025-skills",
+          "title": "The Future of Jobs Report 2025, chương 3: Skills outlook",
+          "language": "English",
+          "type": "Báo cáo · Web",
+          "publisher": "World Economic Forum · 2025",
+          "description": "Khảo sát hơn 1.000 doanh nghiệp, trong đó khoảng một nửa coi thấu cảm và lắng nghe tích cực là kỹ năng cốt lõi của người lao động.",
+          "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/",
+          "access": "Dành cho học viên tham gia khóa học",
+          "locked": true
+        }
+      ],
+      "support": [
+        {
+          "id": "outline-11",
+          "title": "Đề cương ba mức thời lượng",
+          "category": "Thông tin môn học",
+          "description": "Kế hoạch cho ba mức 2 buổi, 4 buổi và 6 buổi, chuẩn đầu ra, cách đánh giá và danh mục tài liệu tham khảo đầy đủ.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m11-worksheets",
+          "title": "Phiếu thực hành lắng nghe",
+          "category": "Học liệu của lớp",
+          "description": "Phiếu ghi chi tiết, suy đoán, câu hỏi, tóm tắt và tin nhắn bàn giao, kèm các tình huống đóng vai có thông tin riêng cho người nói.",
+          "status": "enrolled"
+        },
+        {
+          "id": "m11-rubric",
+          "title": "Tiêu chí chấm 20 ý",
+          "category": "Đánh giá",
+          "description": "Bảng chấm bảy tiêu chí, mỗi ý 0,5 điểm, dùng để tự kiểm tra trước khi nộp phiếu.",
+          "status": "enrolled"
+        },
+        {
+          "id": "consult",
+          "title": "Kết nối với giảng viên",
+          "category": "Trao đổi chuyên môn",
+          "description": "Gửi tình huống bạn đang gặp khi nhận việc hoặc nhận góp ý để được gợi ý cách hỏi lại.",
+          "status": "contact",
+          "label": "Kết nối qua Zalo",
+          "icon": "message-circle"
+        }
+      ],
+      "tracks": [],
+      "lectureAccess": {
+        "mode": "enrolled_only",
+        "title": "Dành cho học viên tham gia học",
+        "message": "Giảng viên sẽ cập nhật bài giảng và thông báo cách truy cập cho từng lớp.",
+        "action": "Trao đổi với giảng viên"
+      },
+      "formats": [
+        {
+          "id": "A",
+          "name": "Mức ngắn",
+          "audience": "Học sinh, sinh viên trung cấp, cao đẳng, đại học hoặc người đi làm",
+          "duration": "2 buổi, tương đương 1 ngày",
+          "focus": "Một buổi nghe khi nhận việc và tiếp nhận góp ý, một buổi lắng nghe khách hàng và xác nhận công việc."
+        },
+        {
+          "id": "B",
+          "name": "Mức chuẩn",
+          "audience": "Sinh viên, người đi làm hoặc đào tạo nội bộ doanh nghiệp",
+          "duration": "4 buổi, tương đương 2 ngày",
+          "focus": "Thêm phần nghe trong cuộc họp, ghi biên bản, trao đổi qua tin nhắn và gọi video, nghe người khác thế hệ và luyện lại sau một tuần."
+        },
+        {
+          "id": "C",
+          "name": "Mức mở rộng",
+          "audience": "Đào tạo nội bộ doanh nghiệp",
+          "duration": "6 buổi, tương đương 3 ngày",
+          "focus": "Lắng nghe trong vai trò quản lý: giao việc, góp ý một kèm một, xử lý phàn nàn khó và ngày thứ ba luyện trên tình huống thật của bộ phận."
         }
       ],
       "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
