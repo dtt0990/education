@@ -240,7 +240,7 @@
     "institutions": [
       {
         "name": "Ho Chi Minh City College of Culture and Arts",
-        "note": "Partner institution for the course Applying Technology in the AI Era."
+        "note": ""
       },
       {
         "name": "Ho Chi Minh City College of Economics and Technology",
@@ -272,7 +272,7 @@
       "format": "2 in-person sessions",
       "method": "20% theory · 80% practice",
       "classSize": "",
-      "audienceLabel": "A dedicated module for students of Ho Chi Minh City College of Culture and Arts",
+      "audienceLabel": "For students, working professionals and companies",
       "syllabus": {
         "overview": "This module shows students what generative AI can and cannot do, and how to use it in the right places in study, creative work and professional tasks.\n\nStudents work through a full process: define the task, prepare materials, brief the AI, compare options, verify, edit and finish a piece of work in their field. At the end, each student submits one piece of work with a practice portfolio and presents how they made it.",
         "objectives": [
@@ -791,7 +791,8 @@
           "ten": "Photography, Painting, Fashion Design, Industrial Design",
           "khoa": true
         }
-      ]
+      ],
+      "schoolNote": "A dedicated module for students of Ho Chi Minh City College of Culture and Arts"
     },
     "advanced-communication": {
       "title": "Advanced Communication Skills",
@@ -2583,7 +2584,8 @@
           "focus": "Organising work for a whole department: taking on requests, setting priorities when several managers assign work, and a third day planning a real piece of company work."
         }
       ],
-      "sessionPlanNote": "The plan below is the short two session format. Detailed plans for all three formats are in the syllabus for enrolled learners."
+      "sessionPlanNote": "The plan below is the short two session format. Detailed plans for all three formats are in the syllabus for enrolled learners.",
+      "schoolNote": "A dedicated module for students of Ho Chi Minh City College of Culture and Arts"
     },
     "lang-nghe-thau-hieu": {
       "title": "Listening and Understanding",

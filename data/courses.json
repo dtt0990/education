@@ -59,7 +59,7 @@
       {
         "name": "Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
         "logo": "assets/images/logo-cd-van-hoa-nghe-thuat-tphcm.png",
-        "note": "Đơn vị triển khai môn Kỹ năng ứng dụng công nghệ trong thời đại AI."
+        "note": ""
       },
       {
         "name": "Trường Cao đẳng Kinh tế Kỹ thuật TP.HCM",
@@ -793,7 +793,7 @@
         }
       ],
       "lockedMessage": "Nội dung hiện đang tạm khóa, liên hệ quản trị viên để mở.",
-      "audienceLabel": "Xây dựng chuyên đề riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM",
+      "audienceLabel": "Dành cho học sinh, sinh viên, người đi làm và doanh nghiệp",
       "lectureAccess": {
         "mode": "enrolled_only",
         "title": "Dành cho học viên tham gia học",
@@ -830,7 +830,8 @@
           "ten": "Nhiếp ảnh, Hội họa, Thiết kế thời trang, Thiết kế công nghiệp",
           "khoa": true
         }
-      ]
+      ],
+      "schoolNote": "Xây dựng chuyên đề riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM"
     },
     {
       "id": "advanced-communication",
@@ -1571,7 +1572,7 @@
       "shortTitle": "Thuyết trình và Đàm phán thương mại",
       "subtitle": "Trình bày đề xuất hợp tác và thương lượng điều khoản.",
       "description": "Bạn sẽ thử thuyết phục một doanh nghiệp tài trợ cho ngày hội nghề nghiệp, sau đó thương lượng về ngân sách, gian hàng và quyền lợi truyền thông.",
-      "status": "open",
+      "status": "locked",
       "category": "Kỹ năng nghề nghiệp",
       "duration": "2 · 4 · 6 buổi",
       "format": "Từ 1 đến 3 ngày học trực tiếp",
@@ -2404,7 +2405,7 @@
     {
       "id": "marketing-ban-than",
       "number": "07",
-      "status": "open",
+      "status": "locked",
       "title": "Kỹ năng marketing bản thân và định hướng nghề nghiệp",
       "shortTitle": "Marketing bản thân",
       "subtitle": "Chọn một cơ hội bạn thật sự muốn thử. Từ những việc đã làm, bạn sẽ tìm cách giới thiệu mình với người tuyển chọn và quyết định nên luyện thêm điều gì trong 30 ngày tới.",
@@ -2984,7 +2985,8 @@
           "focus": "Tổ chức công việc cho cả bộ phận: quy trình nhận việc, ưu tiên khi nhiều cấp giao, ngày thứ ba lập kế hoạch cho một đợt việc thật của doanh nghiệp."
         }
       ],
-      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên."
+      "sessionPlanNote": "Kế hoạch dưới đây là mức ngắn 2 buổi. Kế hoạch chi tiết của cả ba mức có trong đề cương dành cho học viên.",
+      "schoolNote": "Xây dựng chuyên đề riêng cho sinh viên Trường Cao đẳng Văn hóa Nghệ thuật TP.HCM"
     },
     {
       "id": "lang-nghe-thau-hieu",
