@@ -230,6 +230,7 @@ function hero(c, s) {
    <h1>${esc(c.title)}</h1>
    ${c.subtitle ? `<p class="ch-lead">${esc(c.subtitle)}</p>` : ''}
    ${c.audienceLabel ? `<p class="ch-aud">${esc(c.audienceLabel)}</p>` : ''}
+   ${c.schoolNote ? `<p class="ch-aud">${esc(c.schoolNote)}</p>` : ''}
    <p class="ch-desc">${esc(c.description || c.syllabus?.overview || '')}</p>
    <div class="row ch-act"><a class="btn pri" href="${secUrl(c,'syllabus')}">${esc(t('startS'))} →</a><a class="btn" href="${secUrl(c,'slides')}">${esc(t('startL'))}</a></div>
   </div>
